@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-11-29 -->
+<!-- Last updated: 2026-11-30 -->
 
 # State of AI
 
@@ -45,7 +45,7 @@
 | Codex CLI | OpenAI | v0.172.0 adds thread links, slash-command Tab completion and task-group navigation _(as of 2026-11-24)_ |
 | OpenCode | anomalyco | v2.4.2: GPT-6.2 prompt for Sol/Astra, image/video tools in Code Mode; 2.4.0 added a browser and cron automations _(as of 2026-11-28)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.7.0, Cline 4.1.27, Qwen Code 0.29.0, OpenHands 1.46.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.117, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-11-29)_ |
+| Also current | various | Pi 1.7.0, Cline 4.1.27, Qwen Code 0.29.0, OpenHands 1.47.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.117, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-11-30)_ |
 | Microsoft Copilot | Microsoft | Split into Home, Code and Autopilot; Autopilot rides OpenClaw with its own cloud computer, billed in Copilot Credits _(as of 2026-11-10)_ |
 
 ## Infrastructure / inference
@@ -74,7 +74,7 @@
 
 ## Community / industry trends
 
-- Jensen Huang quit as Nvidia CEO after 33 years; CFO Colette Kress is interim; board accepted Nov 11 _(as of 2026-11-15)_
+- Jensen Huang reinstated as Nvidia CEO by a unanimous board vote 11 days after his Nov 11 resignation _(as of 2026-11-30)_
 - ChatGPT merges Chat and Work in December; Plus, Pro and Business share one ChatGPT-and-Codex token budget; Unlimited Instant exempt _(as of 2026-11-24)_
 - Anthropic IPO priced at $83, raising over $80B, the largest listing on record; seven co-founders each sell 3,378,378 shares, about $250M at the $74 midpoint _(as of 2026-11-21)_
 - Claude plugins merge connectors and skills: 10,000+ tools on Free, Pro, Max and Ultra; Team/Enterprise coming _(as of 2026-11-26)_
