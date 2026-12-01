@@ -1,0 +1,898 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T13:03:58.253107+00:00",
+  "weights": {
+    "cross_score": 2.0,
+    "recency_decay": 1.0,
+    "origin_weight": 1.0,
+    "taste_score": 1.75,
+    "cooldown_penalty": 1.0,
+    "domain_saturation_penalty": 1.0,
+    "repick_bonus": 5.0,
+    "non_release_bonus": 1.0,
+    "patch_release_penalty": 0.5,
+    "has_concrete_fact": 0.0,
+    "novelty_score": 0.0,
+    "topic_match": 1.0,
+    "creator_weight": 1.0,
+    "uniqueness": 0.4,
+    "topic_importance": 1.25,
+    "fetch_fail_penalty": 1.0,
+    "ungrounded_penalty": 1.75,
+    "broken_newsletter_title_penalty": 2.0,
+    "topic_repeat_penalty": 0.5,
+    "story_heat": 0.75,
+    "attention": 0.5
+  },
+  "weights_overridden": [
+    "taste_score",
+    "topic_importance",
+    "ungrounded_penalty",
+    "uniqueness"
+  ],
+  "section_limits": {
+    "claude-code": 3,
+    "ai-world": 5,
+    "youtube": 3,
+    "reddit": 5,
+    "community": 5,
+    "newsletters": 3
+  },
+  "candidate_multiplier": 1,
+  "sections": {
+    "claude-code": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "c13aec133dbe66c35f8a0b26347b80689152204d",
+          "title": "v2.1.333",
+          "canonical_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "score": 7.761,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8837,
+            "uniqueness": 0.8837,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1163,
+            "topic_match": 0.7,
+            "creator_weight": 1.0,
+            "taste_score": 0.69,
+            "taste_raw": 0.69,
+            "taste_reason": "jev score 0.69",
+            "total": 7.761
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.69×1.75=1.2075"
+        },
+        {
+          "rank": 2,
+          "id": "7d2ca2b8649f4f28380e9a4796d2a5aae901e915",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "canonical_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "score": 7.4787,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6279,
+            "uniqueness": 0.6279,
+            "uniqueness_sim_published": 0.1875,
+            "uniqueness_sim_state": 0.3721,
+            "topic_match": 0.8,
+            "taste_score": 0.53,
+            "taste_raw": 0.53,
+            "taste_reason": "jev score 0.53",
+            "non_release_bonus": 1.0,
+            "total": 7.4787
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 3,
+          "id": "2a1349afd5063c280f3f220ded067306601cd8ff",
+          "title": "v2.4.3",
+          "canonical_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+          "score": 6.3152,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8637,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8788,
+            "uniqueness": 0.8788,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1212,
+            "topic_match": 0.8,
+            "creator_weight": 0.6,
+            "taste_score": 0.4,
+            "taste_raw": 0.4,
+            "taste_reason": "jev score 0.40",
+            "patch_release_penalty": -1.0,
+            "total": 6.3152
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.8637×1=0.8637; penalties: patch_release -1×0.5=-0.5"
+        }
+      ],
+      "rejected": [],
+      "dropped": [
+        {
+          "id": "868fd5bd70d4e0b5051e64c06314dd075dcab2cb",
+          "title": "Release v0.29.1",
+          "reason": "release_cooldown"
+        },
+        {
+          "id": "9f0c6cc21088cbc2175a2946683e841dd0e4c335",
+          "title": "Qwen Code Desktop v0.29.1",
+          "reason": "title_dup_published",
+          "matched_title": "Qwen Code Desktop v0.29.0",
+          "jaccard": 1.0
+        }
+      ]
+    },
+    "ai-world": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "0bd3c456b0ee2c4f16eeae0cb26f1f4f56f5c2d9",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "canonical_url": "https://allenai.org/blog/olmicro",
+          "score": 6.9911,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9667,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8462,
+            "uniqueness": 0.8462,
+            "uniqueness_sim_published": 0.0833,
+            "uniqueness_sim_state": 0.1538,
+            "topic_match": 0.5,
+            "creator_weight": 0.1,
+            "taste_score": 0.68,
+            "taste_raw": 0.68,
+            "taste_reason": "jev score 0.68",
+            "story_heat": 0.5279,
+            "story_sources": 2,
+            "total": 6.9911
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.68×1.75=1.19"
+        },
+        {
+          "rank": 2,
+          "id": "4c2f3d837df99e557526bf522e9ddd1ad3830922",
+          "title": "Introducing Mistral Multimodal Embed",
+          "canonical_url": "https://mistral.ai/news/mistral-multimodal-embed",
+          "score": 6.0739,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7222,
+            "uniqueness": 0.7222,
+            "uniqueness_sim_published": 0.0909,
+            "uniqueness_sim_state": 0.2778,
+            "topic_match": 0.2,
+            "taste_score": 0.62,
+            "taste_raw": 0.62,
+            "taste_reason": "jev score 0.62",
+            "total": 6.0739
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.62×1.75=1.085"
+        },
+        {
+          "rank": 3,
+          "id": "67f92cf63d2479d379ceebe448aec839937c0404",
+          "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+          "canonical_url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+          "score": 6.0159,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7209,
+            "uniqueness": 0.7209,
+            "uniqueness_sim_published": 0.1333,
+            "uniqueness_sim_state": 0.2791,
+            "topic_match": 0.7,
+            "creator_weight": 0.25,
+            "taste_score": 0.73,
+            "taste_raw": 0.73,
+            "taste_reason": "jev score 0.73",
+            "total": 6.0159,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.73×1.75=1.2775; penalties: domain_saturation -1×1=-1"
+        },
+        {
+          "rank": 4,
+          "id": "b627dad8f3a79d8034f2fe2ddf7da276e66e89fa",
+          "title": "Greater Zurich: A frontier lab for physical AI",
+          "canonical_url": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+          "score": 5.9833,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.9459,
+            "uniqueness": 0.9333,
+            "uniqueness_sim_published": 0.0667,
+            "uniqueness_sim_state": 0.0541,
+            "topic_match": 0.2,
+            "taste_score": 0.52,
+            "taste_raw": 0.52,
+            "taste_reason": "jev score 0.52",
+            "total": 5.9833
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 5,
+          "id": "fae327530c38c34ca2c87333509a86f755f166fb",
+          "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+          "canonical_url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
+          "score": 5.856,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8889,
+            "uniqueness": 0.8462,
+            "uniqueness_sim_published": 0.1538,
+            "uniqueness_sim_state": 0.1111,
+            "topic_match": 0.7,
+            "creator_weight": 0.25,
+            "taste_score": 0.61,
+            "taste_raw": 0.61,
+            "taste_reason": "jev score 0.61",
+            "total": 5.856,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.61×1.75=1.0675; penalties: domain_saturation -1×1=-1"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "a4db7697599cd66aa7be00b68848c0e6bc5868b0",
+          "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+          "canonical_url": "https://theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "score": 5.295,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8125,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.1875,
+            "topic_match": 0.2,
+            "creator_weight": -0.1,
+            "taste_score": 0.5,
+            "taste_raw": 0.5,
+            "taste_reason": "jev score 0.50",
+            "total": 5.295,
+            "domain_saturation_penalty": -0.5
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: domain_saturation -0.5×1=-0.5, creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "65db090a116598d2b58c63632a337bacd498cdf7",
+          "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "0489663c74d11165f69e329e634b5b90fc8b9b90",
+          "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "f068dbb1a35a8c9b67b840d3c6b859893f0d6a3b",
+          "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "a852a8e7390b0ef8e94fd399a2283673d989f798",
+          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "efc2e26aba94912c7ff529879799a87124823526",
+          "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "9c2950516e79173b6e4d750b10d77dc0acacef25",
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "2d66b9a2f223d46eb3cc9cd0200e8412ce3242d4",
+          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "1cbafb2225ea483dcec3c9f83b6ac6dc62eff952",
+          "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "964c87b5f05255b64eaa1c4e8eafb49d409372d4",
+          "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "51c822d383ea97341044127c7b91cb18a3a6d60b",
+          "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "356e5a9fe234239275963358bfbd083780d7a3bc",
+          "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "fbf41e8b3541d7cd11f319c6844ab71e3ddbd65f",
+          "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        }
+      ]
+    },
+    "youtube": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "86ad71c0371f0de19be3b2e1acc9bfa123a13d69",
+          "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+          "canonical_url": "https://youtube.com/watch?v=CPFzXqnxIfk",
+          "score": 6.747,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7895,
+            "uniqueness": 0.7895,
+            "uniqueness_sim_published": 0.0667,
+            "uniqueness_sim_state": 0.2105,
+            "topic_match": 0.7,
+            "creator_weight": 0.2,
+            "taste_score": 0.6,
+            "taste_raw": 0.6,
+            "taste_reason": "jev score 0.60",
+            "attention": 0.9624,
+            "total": 6.747
+          },
+          "explanation": "cross 1×2=2 + taste 0.6×1.75=1.05 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 2,
+          "id": "7f8a5205128c87857344c03b5aa1d8e863d7cd81",
+          "title": "Gemini Neon + Code Mode: 95% Fewer Tokens",
+          "canonical_url": "https://youtube.com/watch?v=mvqsiQk5iqQ",
+          "score": 6.5606,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7963,
+            "uniqueness": 0.6667,
+            "uniqueness_sim_published": 0.3333,
+            "uniqueness_sim_state": 0.2037,
+            "topic_match": 0.7,
+            "taste_score": 0.64,
+            "taste_raw": 0.64,
+            "taste_reason": "jev score 0.64",
+            "attention": 0.9479,
+            "total": 6.5606
+          },
+          "explanation": "cross 1×2=2 + taste 0.64×1.75=1.12 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 3,
+          "id": "fbb1a0c34d82b8e5b836e02f22742ef7b2c33294",
+          "title": "Stop Copying Tools Between AI Agents: Build an MCP Server | Episode 4",
+          "canonical_url": "https://youtube.com/watch?v=3xhoHELeSbw",
+          "score": 6.1329,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8936,
+            "uniqueness": 0.8462,
+            "uniqueness_sim_published": 0.1538,
+            "uniqueness_sim_state": 0.1064,
+            "topic_match": 0.7,
+            "taste_score": 0.54,
+            "taste_raw": 0.54,
+            "taste_reason": "jev score 0.54",
+            "attention": 0.2989,
+            "total": 6.1329
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "d50b7d92bd3a183092bc246eeb44b55527e9d165",
+          "title": "Modders Used AI to Reverse-Engineer NVIDIA's Secret GPU Driver",
+          "canonical_url": "https://youtube.com/watch?v=0DvAjFeD4hM",
+          "score": 5.7795,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.88,
+            "uniqueness": 0.88,
+            "uniqueness_sim_published": 0.0769,
+            "uniqueness_sim_state": 0.12,
+            "taste_score": 0.53,
+            "taste_raw": 0.53,
+            "taste_reason": "jev score 0.53",
+            "attention": 1.0,
+            "total": 5.7795
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "18d1b7ac53db58ea23c98ef5abea8ccac9ef34f6",
+          "title": "5 MCP Servers That Turn Claude Code into a Senior Dev",
+          "canonical_url": "https://youtube.com/watch?v=MgkCkO9YRLY",
+          "score": 5.6314,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7933,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7778,
+            "uniqueness": 0.7692,
+            "uniqueness_sim_published": 0.2308,
+            "uniqueness_sim_state": 0.2222,
+            "topic_match": 0.7,
+            "taste_score": 0.41,
+            "taste_raw": 0.41,
+            "taste_reason": "jev score 0.41",
+            "attention": 0.2258,
+            "total": 5.6314
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.7933×1=0.7933",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "b5f33663a2e12019bf25e8119b200802970293cf",
+          "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+          "canonical_url": "https://youtube.com/watch?v=5hhlNHRVxB4",
+          "score": 5.6153,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6667,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.9667,
+            "uniqueness": 0.9333,
+            "uniqueness_sim_published": 0.0667,
+            "uniqueness_sim_state": 0.0333,
+            "creator_weight": 0.2,
+            "taste_score": 0.54,
+            "taste_raw": 0.54,
+            "taste_reason": "jev score 0.54",
+            "attention": 0.8606,
+            "total": 5.6153
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.54×1.75=0.945",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "c2fc50f5292e54cc664e5d77754e53c0aa6d0403",
+          "title": "Your Local AI Gets Smarter While It Dreams (Using songe)",
+          "canonical_url": "https://youtube.com/watch?v=_slIAc-CU60",
+          "score": 5.505,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7247,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8868,
+            "uniqueness": 0.8868,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1132,
+            "topic_match": 0.2,
+            "taste_score": 0.54,
+            "taste_raw": 0.54,
+            "taste_reason": "jev score 0.54",
+            "attention": 0.5612,
+            "total": 5.505
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.54×1.75=0.945",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "0a1f837a524a2e0b74714db57cef0e44b80fd34b",
+          "title": "Best MCP Servers for Test Automation 2026 (Playwright MCP + More)",
+          "canonical_url": "https://youtube.com/watch?v=Ff1wBeo7mus",
+          "score": 5.2686,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5417,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.76,
+            "uniqueness": 0.76,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.24,
+            "topic_match": 0.7,
+            "taste_score": 0.31,
+            "taste_raw": 0.31,
+            "taste_reason": "jev score 0.31",
+            "attention": 0.3608,
+            "total": 5.2686
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + topic_match 0.7×1=0.7",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "9225125110c6be6de8e979c313f25f245a7b56ed",
+          "title": "Refact.ai – Open-Source AI Coding Agent, IDE Chat & Tool Integrations",
+          "canonical_url": "https://youtube.com/watch?v=QeudqT2XUSo",
+          "score": 5.1751,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.4415,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7451,
+            "uniqueness": 0.7451,
+            "uniqueness_sim_published": 0.25,
+            "uniqueness_sim_state": 0.2549,
+            "topic_match": 0.5,
+            "taste_score": 0.49,
+            "taste_raw": 0.49,
+            "taste_reason": "jev score 0.49",
+            "attention": 0.1561,
+            "total": 5.1751
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.49×1.75=0.8575",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "5b7f552c937567aacf108c489d3da9653df2cd6d",
+          "title": "Context Rot Is Mostly Solved. Except This One",
+          "canonical_url": "https://youtube.com/watch?v=N3lMEjynpr8",
+          "score": 5.0747,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6167,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.9,
+            "uniqueness": 0.9,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1,
+            "taste_score": 0.41,
+            "taste_raw": 0.41,
+            "taste_reason": "jev score 0.41",
+            "attention": 0.761,
+            "total": 5.0747
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.41×1.75=0.7175",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": []
+    },
+    "reddit": {
+      "picked": [],
+      "rejected": [],
+      "dropped": []
+    },
+    "community": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "88174a0783cc8954dd93cfc32e91947e560a98b3",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "canonical_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+          "score": 7.2181,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8864,
+            "uniqueness": 0.8864,
+            "uniqueness_sim_published": 0.0714,
+            "uniqueness_sim_state": 0.1136,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.57,
+            "taste_raw": 0.57,
+            "taste_reason": "jev score 0.57",
+            "attention": 0.9321,
+            "total": 7.2181
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 2,
+          "id": "6542b3c9f05974b471e427eece53d068eab3648b",
+          "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+          "canonical_url": "https://arxiv.org/abs/2611.33896",
+          "score": 6.9562,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9096,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8085,
+            "uniqueness": 0.8085,
+            "uniqueness_sim_published": 0.0769,
+            "uniqueness_sim_state": 0.1915,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.85,
+            "taste_raw": 0.85,
+            "taste_reason": "jev score 0.85",
+            "attention": 0.6715,
+            "total": 6.9562,
+            "domain_saturation_penalty": -0.5
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.85×1.75=1.4875; penalties: domain_saturation -0.5×1=-0.5"
+        },
+        {
+          "rank": 3,
+          "id": "90e72f2e69840b4ee59a7113d955fef3b765d7b9",
+          "title": "Verification-Driven Development: How Do You Know Your Agent Got It Right?",
+          "canonical_url": "https://hugobowne.substack.com/p/verification-driven-development-how",
+          "score": 6.3171,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 0.0,
+            "novelty_score": 0.8864,
+            "uniqueness": 0.8864,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.1136,
+            "topic_match": 0.5,
+            "taste_score": 0.55,
+            "taste_raw": 0.55,
+            "taste_reason": "jev score 0.55",
+            "total": 6.3171
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 4,
+          "id": "13fff7672570d2415e84887e63f96c118c82c329",
+          "title": "OpenAI Shares Perplexity As Measure of Intelligence",
+          "canonical_url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+          "score": 6.1775,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.2,
+            "topic_match": 0.5,
+            "taste_score": 0.49,
+            "taste_raw": 0.49,
+            "taste_reason": "jev score 0.49",
+            "total": 6.1775
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 5,
+          "id": "6a1f2bca415e79398df85d8b0b3d2690b04e71fe",
+          "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+          "canonical_url": "https://huggingface.co/papers/2611.41909",
+          "score": 4.56,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.963,
+            "uniqueness": 0.9375,
+            "uniqueness_sim_published": 0.0625,
+            "uniqueness_sim_state": 0.037,
+            "topic_match": 0.5,
+            "creator_weight": 0.1,
+            "taste_score": 0.62,
+            "taste_raw": 0.62,
+            "taste_reason": "jev score 0.62",
+            "total": 4.56,
+            "domain_saturation_penalty": -1.0,
+            "cooldown_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.62×1.75=1.085; penalties: cooldown -1×1=-1, domain_saturation -1×1=-1"
+        }
+      ],
+      "rejected": [],
+      "dropped": [
+        {
+          "id": "74e04cd4450469b85a911ce2f52efd0c6c548546",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image…",
+          "reason": "title_dup_published",
+          "matched_title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "jaccard": 1.0
+        },
+        {
+          "id": "1acec240583844811bed52317a2ac7e43d72b74b",
+          "title": "When Does Temporal Grounding Help Video Reasoning?",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "a8a39df343680b164cc2e79fcf54d660d08b454f",
+          "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "51ba7e3976525a765ff5f16d88e24d7ddc4d9d17",
+          "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "50902caa4db236749c53d93207f4f8774674908b",
+          "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        }
+      ]
+    },
+    "newsletters": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "eab412397fcbba1dadb7d7926a4bd29be4844734",
+          "title": "The Rundown: Anthropic CEO Dario Amodei part two of his “We Must Pace the Frontier” essay, laying out five new rules he…",
+          "canonical_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2?_bhlid=37785d80247b7d64318512bd5077912b959f1a59",
+          "score": 6.7575,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8571,
+            "uniqueness": 0.8571,
+            "uniqueness_sim_published": 0.087,
+            "uniqueness_sim_state": 0.1429,
+            "topic_match": 0.7,
+            "creator_weight": -0.1,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "story_heat": 0.7029,
+            "story_sources": 3,
+            "total": 6.7575
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: creator_weight -0.1×1=-0.1"
+        },
+        {
+          "rank": 2,
+          "id": "14f647bc323848710541391cd1a2ca1fea220a8f",
+          "title": "Kioxia and Nvidia test 144 SSDs as extended GPU memory in a GB200 NVL72 rack, about 1.1 PB of flash behind the HBM (2…",
+          "canonical_url": "https://trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits",
+          "score": 6.7075,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.825,
+            "uniqueness": 0.825,
+            "uniqueness_sim_published": 0.0556,
+            "uniqueness_sim_state": 0.175,
+            "topic_match": 0.8,
+            "creator_weight": -0.2,
+            "taste_score": 0.73,
+            "taste_raw": 0.73,
+            "taste_reason": "jev score 0.73",
+            "total": 6.7075
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.73×1.75=1.2775; penalties: creator_weight -0.2×1=-0.2"
+        },
+        {
+          "rank": 3,
+          "id": "0364407e6e399cbcd1a145361168dac6d76f5ca2",
+          "title": "Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover (19 minute read)",
+          "canonical_url": "https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover",
+          "score": 6.3326,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9949,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7317,
+            "uniqueness": 0.7317,
+            "uniqueness_sim_published": 0.1875,
+            "uniqueness_sim_state": 0.2683,
+            "topic_match": 0.8,
+            "creator_weight": -0.2,
+            "taste_score": 0.54,
+            "taste_raw": 0.54,
+            "taste_reason": "jev score 0.54",
+            "total": 6.3326
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9949×1=0.9949; penalties: creator_weight -0.2×1=-0.2"
+        }
+      ],
+      "rejected": [],
+      "dropped": []
+    }
+  }
+}
