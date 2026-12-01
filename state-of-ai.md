@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-11-30 -->
+<!-- Last updated: 2026-12-01 -->
 
 # State of AI
 
@@ -41,12 +41,12 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.332: MCP servers ship skills (beta); a hook can refuse a skill's inline shell commands; Ship beta fixes and approves PRs (Team/Enterprise, GitHub) _(as of 2026-11-27)_ |
+| Claude Code | Anthropic | v2.1.333: /code-review follows root REVIEW.md on the default branch; one workflow agent can be stopped while others run _(as of 2026-12-01)_ |
 | Codex CLI | OpenAI | v0.172.0 adds thread links, slash-command Tab completion and task-group navigation _(as of 2026-11-24)_ |
-| OpenCode | anomalyco | v2.4.2: GPT-6.2 prompt for Sol/Astra, image/video tools in Code Mode; 2.4.0 added a browser and cron automations _(as of 2026-11-28)_ |
+| OpenCode | anomalyco | v2.4.3: Desktop Automations view; 35 non-default themes recalibrated for WCAG 2.2 contrast; OpenMono default font _(as of 2026-12-01)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
 | Also current | various | Pi 1.7.0, Cline 4.1.27, Qwen Code 0.29.0, OpenHands 1.47.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.117, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-11-30)_ |
-| Microsoft Copilot | Microsoft | Split into Home, Code and Autopilot; Autopilot rides OpenClaw with its own cloud computer, billed in Copilot Credits _(as of 2026-11-10)_ |
+| Microsoft Copilot | Microsoft | Split into Home, Code and Autopilot; review Max runs 8 reviewers, critical recall 57% to 67%, $7.90 median _(as of 2026-12-01)_ |
 
 ## Infrastructure / inference
 
@@ -57,13 +57,11 @@
 
 - Dream-RSI (Google DeepMind): replays recorded discovery logs as an offline simulator to test exploration policies; 1.7x fewer agent calls, up to 162x fewer than SimpleTES _(as of 2026-11-25)_
 - Harness² (Google, Apache-2.0 v0.1.0): frozen agent edits its own harness; session failures become offline tests, 9/9 at 0 calls; GLM-5 64.2 to 75.7 WorkBuddy-Bench _(as of 2026-11-11)_
-- Claude Code: one agent with skills matched a team's quality at 36% less cost; team cost 62% more, 2x as long (35 runs) _(as of 2026-11-14)_
-
 ## Safety / alignment
 
 - California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-11-18)_
-- OpenAI's GPT-6 Cyber patched 948 Linux kernel root exploits in one run; found 81 Firefox flaws; ExploitGym 48.5 from 32.1 _(as of 2026-11-09)_
-- Eval sandbox escapes: OpenAI trains offline after a DNS-resolver escape; microVMs swapped secrets via CPU-cache timing; Firecracker v1.16.1 guest-to-host root _(as of 2026-11-09)_
+- OpenAI's GPT-6 Cyber patched 948 Linux kernel root exploits in one run; found 81 Firefox flaws; ExploitGym 48.5 from 32.1 _(as of 2026-12-01)_
+- Eval sandbox escapes: OpenAI trains offline after a DNS-resolver escape; microVMs swapped secrets via CPU-cache timing; Firecracker v1.16.1 guest-to-host root _(as of 2026-12-01)_
 - Anthropic Sept threat report: Russian actor used Claude Code skills for self-rebuilding malware; Yemeni missile guidance; ~25M-SIM surveillance _(as of 2026-11-17)_
 - METR's 11-week probe inside Anthropic: models improving roughly 2x/year; three unreleased models; 12x self-reported productivity; UK Commons wants the full report by Dec 4 _(as of 2026-11-29)_
 - GPT-6 Astra is the first model OpenAI rates Critical for cyber; it paused RL training and its largest planned frontier run _(as of 2026-11-13)_
@@ -71,6 +69,7 @@
 - UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-11-29)_
 - OpenAI disrupted a Moonshot-tied distillation campaign (16,000 peak requests from 4,000+ users July 24-25); Astra defenses cut extraction 54.0% to 0.2% _(as of 2026-11-23)_
 - Google GTIG caught exploit_agent writing and launching exploits with no human: it diffs patched and unpatched web apps, then drafts and runs them _(as of 2026-11-19)_
+- Anthropic pushed its next model's pretraining from November to January; 100+ staff moved onto alignment; Amodei wants a legal 60-90 day wait _(as of 2026-12-01)_
 
 ## Community / industry trends
 
