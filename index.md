@@ -26,7 +26,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <div class="cal-cell cal-blank"></div>
     <a class="cal-cell cal-filled" href="content/2026-12-01.html"><div class="cal-num">1</div><ul class="cal-highlights"><li>🛠 CC honors root REVIEW.md</li><li>✨ Ai2 Olmicro open models</li><li>💬 DoorDash cuts search costs</li><li>🛠 Copilot adds Max review tier</li><li>✨ Mistral Clipstral multimodal embed</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-02.html"><div class="cal-num">2</div><ul class="cal-highlights"><li>🛠 Qwen Code read-only Skills API</li><li>✨ Ai2 MolmoWeb 2 RL agents</li><li>💬 TorchTLX 1.5x Inductor fusion</li><li>🛠 Copilot CLI terminal session resume</li><li>✨ DR Tulu 2 nears 397B</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">3</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-03.html"><div class="cal-num">3</div><ul class="cal-highlights"><li>🛠 CC click-to-view file paths</li><li>✨ Ai2 Molmo 3 3D depth lead</li><li>💬 Mistral Keyrings watermarks output</li><li>🛠 Pi OpenRouter image generation</li><li>✨ Gemini 4 Live cuts audio latency</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">4</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">5</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">6</div></div>
