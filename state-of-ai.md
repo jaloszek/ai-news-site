@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-01 -->
+<!-- Last updated: 2026-12-03 -->
 
 # State of AI
 
@@ -13,8 +13,8 @@
 
 | Lab | Model | Released | Notable |
 |---|---|---|---|
-| Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-11-11)_ |
-| Anthropic | Claude Opus 5.5 | 2026-09-23 | Matches Fable 5.1, ~40% cheaper than Opus 5 at $4/$20/M; AA 58, behind Fable 5.2's 65; Sonnet 5.5 shipped 09-29 at $2/$10/M, Terminal-Bench 4.0 70.6 _(as of 2026-11-10)_ |
+| Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-03)_ |
+| Anthropic | Claude Opus 5.5 | 2026-09-23 | Matches Fable 5.1, ~40% cheaper than Opus 5 at $4/$20/M; AA 58, behind Fable 5.2's 65; Sonnet 5.5 shipped 09-29 at $2/$10/M, Terminal-Bench 4.0 70.6 _(as of 2026-12-03)_ |
 | OpenAI | GPT-6.2 Astra | 2026-11-18 | 20% below GPT-6: $8/$40/M, $0.40 cached; +5.5 on Agents' Last Exam vs Fable 5.2 at 5% of the cost; first OpenAI model rated High on self-improvement _(as of 2026-11-18)_ |
 | OpenAI | GPT-6.1 Terra | 2026-10-27 | $1/$5/M, $0.05 cached; AA 48 from 42; Terminal-Bench 4.0 50.3 from 21.5; Sol/Luna keep $2/$10, $0.10/$0.50 _(as of 2026-11-18)_ |
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-11-19)_ |
@@ -45,7 +45,7 @@
 | Codex CLI | OpenAI | v0.172.0 adds thread links, slash-command Tab completion and task-group navigation _(as of 2026-11-24)_ |
 | OpenCode | anomalyco | v2.4.3: Desktop Automations view; 35 non-default themes recalibrated for WCAG 2.2 contrast; OpenMono default font _(as of 2026-12-01)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.7.0, Cline 4.1.27, Qwen Code 0.29.0, OpenHands 1.47.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.117, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-11-30)_ |
+| Also current | various | Pi 1.7.0, Cline 4.1.27, Qwen Code 0.29.2, OpenHands 1.47.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.119-0, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-12-03)_ |
 | Microsoft Copilot | Microsoft | Split into Home, Code and Autopilot; review Max runs 8 reviewers, critical recall 57% to 67%, $7.90 median _(as of 2026-12-01)_ |
 
 ## Infrastructure / inference
@@ -56,7 +56,7 @@
 ## Agent patterns / frameworks
 
 - Dream-RSI (Google DeepMind): replays recorded discovery logs as an offline simulator to test exploration policies; 1.7x fewer agent calls, up to 162x fewer than SimpleTES _(as of 2026-11-25)_
-- Harness² (Google, Apache-2.0 v0.1.0): frozen agent edits its own harness; session failures become offline tests, 9/9 at 0 calls; GLM-5 64.2 to 75.7 WorkBuddy-Bench _(as of 2026-11-11)_
+- Harness² (Google, Apache-2.0 v0.1.0): frozen agent edits its own harness; session failures become offline tests, 9/9 at 0 calls; GLM-5 64.2 to 75.7 WorkBuddy-Bench _(as of 2026-12-03)_
 ## Safety / alignment
 
 - California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-11-18)_
