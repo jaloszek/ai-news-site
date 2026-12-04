@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-03 -->
+<!-- Last updated: 2026-12-04 -->
 
 # State of AI
 
@@ -30,28 +30,29 @@
 |---|---|---|
 | Kimi K3.1 Pro (Moonshot) | 2.8T MoE, 104B active | K3.1 Pro 4th on AA at 55, 3 behind Opus 5.5; 1M ctx; $2/$10, down from $3/$15; open weights shipped 11-04 _(as of 2026-11-28)_ |
 | Tencent Hy4 | 770B MoE / 49B active | Vision, tool calling, JSON; 1M ctx; $0.83/M input on Together _(as of 2026-11-22)_ |
-| Qwen3.8-27B | 27B dense | Weight edit cuts thinking 27-54%, LiveCodeBench v6 +13.0; Arete cuts propaganda 22% to 1%; DSpine 125 tok/s on RTX 3090 _(as of 2026-11-12)_ |
+| Qwen3.8-27B | 27B dense | Weight edit cuts thinking 27-54%, LiveCodeBench v6 +13.0; Arete cuts propaganda 22% to 1%; DSpine 125 tok/s on RTX 3090 _(as of 2026-12-04)_ |
 | LongCat-2.5 (Meituan) | 1.6T MoE | MIT weights; no Nvidia GPU, 194 Huawei Ascend Atlas A2; Terminal-Bench 2.1 88.4 vs Opus 5's 89.1 _(as of 2026-11-16)_ |
 | DeepSeek V4.1-Flash-1017 | 763B, 8B prefill / 16B decode | Open weights, MIT; 1M ctx; Terminal-Bench 4.0 42.3 from 31.2; DeepSWE v1.1 77.0 from 74.2; Maya GGUF 339.5GB IQ2_XXS _(as of 2026-11-14)_ |
 | Inkling 2 Mini (Thinking Machines) | 26.4B MoE / 3.4B active | Looped middle 12 layers; AA 20.1; leads sub-100B open on DeepSWE v1.1 at 48.2%; 32GB Mac via Ollama _(as of 2026-11-22)_ |
 | Le Chonk (Mistral) | 1T MoE / 49B active | Open weights; multimodal text+image; 1M ctx; FrontierCode 2.0 19.7% first open; 82% Cyber Index; Coding Agent Index 49.8% _(as of 2026-11-22)_ |
 | Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-11-27)_ |
+| Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-04)_ |
 
 ## Coding agents / harnesses
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.333: /code-review follows root REVIEW.md on the default branch; one workflow agent can be stopped while others run _(as of 2026-12-01)_ |
+| Claude Code | Anthropic | v2.1.335: remote MCP via `claude mcp add --web`, click-to-view paths, Interrupt hook; 2.1.333 /code-review follows REVIEW.md, one workflow agent stoppable _(as of 2026-12-04)_ |
 | Codex CLI | OpenAI | v0.172.0 adds thread links, slash-command Tab completion and task-group navigation _(as of 2026-11-24)_ |
 | OpenCode | anomalyco | v2.4.3: Desktop Automations view; 35 non-default themes recalibrated for WCAG 2.2 contrast; OpenMono default font _(as of 2026-12-01)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.7.0, Cline 4.1.27, Qwen Code 0.29.2, OpenHands 1.47.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.119-0, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-12-03)_ |
+| Also current | various | Pi 1.8.0, Cline 4.1.27, Qwen Code 0.29.2, OpenHands 1.47.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.119-0, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-12-04)_ |
 | Microsoft Copilot | Microsoft | Split into Home, Code and Autopilot; review Max runs 8 reviewers, critical recall 57% to 67%, $7.90 median _(as of 2026-12-01)_ |
 
 ## Infrastructure / inference
 
 - Nvidia's $12.93B Hugging Face buy faces a DOJ probe over open-model distribution _(as of 2026-11-22)_
-- Anthropic compute: $517B in 11 mo, trailing OpenAI's $750B thru 2030; AMD $5B/2GW MI450; Mythos moved Claude to AMD in 3 days _(as of 2026-11-12)_
+- Anthropic compute: $517B in 11 mo, trailing OpenAI's $750B thru 2030; AMD $5B/2GW MI450; Mythos moved Claude to AMD in 3 days _(as of 2026-12-04)_
 
 ## Agent patterns / frameworks
 
@@ -67,7 +68,6 @@
 - GPT-6 Astra is the first model OpenAI rates Critical for cyber; it paused RL training and its largest planned frontier run _(as of 2026-11-13)_
 - Prompt injection: Opus 5 hits 0% across 129 browser scenarios; Astra blocks 99.99% direct but 8.5% of document-embedded vs Opus 5's 4.8% _(as of 2026-11-13)_
 - UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-11-29)_
-- OpenAI disrupted a Moonshot-tied distillation campaign (16,000 peak requests from 4,000+ users July 24-25); Astra defenses cut extraction 54.0% to 0.2% _(as of 2026-11-23)_
 - Google GTIG caught exploit_agent writing and launching exploits with no human: it diffs patched and unpatched web apps, then drafts and runs them _(as of 2026-11-19)_
 - Anthropic pushed its next model's pretraining from November to January; 100+ staff moved onto alignment; Amodei wants a legal 60-90 day wait _(as of 2026-12-01)_
 
