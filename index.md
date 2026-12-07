@@ -30,7 +30,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-04.html"><div class="cal-num">4</div><ul class="cal-highlights"><li>🛠 CC Enterprise hooks push</li><li>✨ MiniMax-M4 memory-bound multimodal</li><li>💬 OpenEuroLLM ships Prelude 9B</li><li>🛠 Codex Cloud chats in CLI</li><li>✨ Hetzner launches European inference API</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-05.html"><div class="cal-num">5</div><ul class="cal-highlights"><li>✨ FLUX 3.1 tops Nano Banana</li><li>💬 AI rediscovers NSA crypto attack</li><li>🛠 GitHub's four AI code checkpoints</li><li>✨ OpenAI revenue stalls near $50B</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-06.html"><div class="cal-num">6</div><ul class="cal-highlights"><li>✨ StepFun Step 5 on Together</li><li>💬 748B DeepSeek fits one 4090</li><li>🛠 Qwen Code adds agent TLS</li><li>✨ METR explains perplexity trend break</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">7</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-07.html"><div class="cal-num">7</div><ul class="cal-highlights"><li>🛠 CC v2.1.337</li><li>✨ Minimax M4 ties Kimi K3.1 Pro as the top open</li><li>💬 Building the Open Intelligence Layer</li><li>🛠 Multiplayer Agents Everywhere you Work</li><li>✨ An OpenAI model could close a chapter</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">8</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">9</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">10</div></div>
