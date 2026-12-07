@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-06 -->
+<!-- Last updated: 2026-12-07 -->
 
 # State of AI
 
@@ -18,7 +18,7 @@
 | OpenAI | GPT-6.2 Astra | 2026-11-18 | 20% below GPT-6: $8/$40/M, $0.40 cached; +5.5 on Agents' Last Exam vs Fable 5.2 at 5% of the cost; first OpenAI model rated High on self-improvement _(as of 2026-11-18)_ |
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-11-19)_ |
 | Google | Gemini 4 Carbon | 2026-10-29 | GA; AA 59; MathArena 85.4% vs Fable 5.2 82.8%; $2/$10 intro, $4/$20 from 12-01 _(as of 2026-11-16)_ |
-| Google | Gemini 4 Hydrogen | 2026-11-13 | Replaces 3.8 Flash; AA 51 vs Argon's 50; $1.50/$7.50/M; Terminal-Bench 4.1 57% from 18.2% _(as of 2026-11-15)_ |
+| Google | Gemini 4 Hydrogen | 2026-11-13 | Replaces 3.8 Flash; AA 51 vs Argon's 50; $1.50/$7.50/M; Terminal-Bench 4.1 57% from 18.2% _(as of 2026-12-07)_ |
 | Alibaba | Qwen4-Max | 2026-11-17 | 2.4T MoE, 71B active; AA 43; 1M ctx; $1.50/$4.50/M _(as of 2026-11-17)_ |
 | Microsoft | MAI Code 2 | 2026-11-21 | 98% of GPT-6.1 Sol at 40% of the price; Cyber 2 Flash beats GPT-6 Astra at under 2% cost _(as of 2026-11-23)_ |
 | Z.ai | GLM-5.4 | 2026-11-26 | 750B; 28 layers run twice, claims 2-3T quality; no benchmarks; open weights later _(as of 2026-11-26)_ |
@@ -36,7 +36,7 @@
 | Le Chonk (Mistral) | 1T MoE / 49B active | Open weights; multimodal text+image; 1M ctx; FrontierCode 2.0 19.7% first open; 82% Cyber Index; Coding Agent Index 49.8% _(as of 2026-11-22)_ |
 | Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-11-27)_ |
 | Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-04)_ |
-| MiniMax M4 | 2.74T MoE / 66B active | Multimodal, 1M ctx, 4x KV-cache cut; Agent Arena top open model; $0.80/$3.10/M, weights due in weeks _(as of 2026-12-05)_ |
+| MiniMax M4 | 2.74T MoE / 66B active | Ties Kimi K3.1 Pro at 47 AA, $1.74/task vs $3.68; 1M ctx; $0.80/$3.10/M; open weights held back _(as of 2026-12-07)_ |
 
 ## Coding agents / harnesses
 
@@ -44,7 +44,7 @@
 |---|---|---|
 | Claude Code | Anthropic | v2.1.336: admins push hooks and a status line to managed orgs; Bedrock, Mantle, Google Cloud and Foundry take custom base URLs _(as of 2026-12-05)_ |
 | Codex CLI | OpenAI | v0.174.0 makes Cloud chats a CLI mode (`codex --cloud`) and docks a resizable task list beside the conversation _(as of 2026-12-05)_ |
-| OpenCode | anomalyco | v2.4.4: plugins answer model HTTP requests via session.http.request hooks; Settings opens in its own window _(as of 2026-12-05)_ |
+| OpenCode | anomalyco | v2.4.5: new sessions start from each MCP server's saved tool list; desktop questions take a click or key _(as of 2026-12-07)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
 | Also current | various | Pi 1.8.0, Cline 4.1.27, Qwen Code 0.29.4, OpenHands 1.49.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.122-0, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-12-06)_ |
 | Microsoft Copilot | Microsoft | Split into Home, Code and Autopilot; review Max runs 8 reviewers, critical recall 57% to 67%, $7.90 median _(as of 2026-12-01)_ |
