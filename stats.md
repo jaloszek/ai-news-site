@@ -4,16 +4,16 @@
 
 # AI News — Stats
 
-_Generated 2026-12-07 05:21 UTC. Snapshot of the daily ingestion + enrichment + publication pipeline._
+_Generated 2026-12-08 09:26 UTC. Snapshot of the daily ingestion + enrichment + publication pipeline._
 
 ## At a glance
 
-- **Discovery items (in retention window):** 2150
-- **Enriched:** 470 (21%)
-- **Taste-rated:** 466 (21%)
-- **Researched:** 329 (15%)
-- **Status (candidate / rejected / published / duplicate):** 609 / 1541 / 0 / 0
-- **Published bullets (all-time):** 4539 (last 7d: 137)
+- **Discovery items (in retention window):** 2129
+- **Enriched:** 460 (21%)
+- **Taste-rated:** 456 (21%)
+- **Researched:** 316 (14%)
+- **Status (candidate / rejected / published / duplicate):** 598 / 1531 / 0 / 0
+- **Published bullets (all-time):** 4556 (last 7d: 136)
 
 
 ## Ingestion & enrichment (last 7 days)
@@ -22,7 +22,8 @@ Daily throughput from scanners through the pipeline. **Enriched** = body written
 
 | Date | Scanned | Enriched | Taste-rated | Researched |
 |---|---:|---:|---:|---:|
-| 2026-12-07 | 90 | 27 (30%) | 27 (30%) | 17 (18%) |
+| 2026-12-08 | 210 | 35 (16%) | 35 (16%) | 19 (9%) |
+| 2026-12-07 | 90 | 27 (30%) | 27 (30%) | 18 (20%) |
 | 2026-12-06 | 83 | 26 (31%) | 26 (31%) | 17 (20%) |
 | 2026-12-05 | 126 | 32 (25%) | 28 (22%) | 23 (18%) |
 | 2026-12-04 | 89 | 27 (30%) | 27 (30%) | 18 (20%) |
@@ -37,6 +38,7 @@ What the picker actually shipped to the site, by section.
 
 | Date | Coding Agents | AI World | YouTube | Reddit | Community | Newsletters | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-08 | 3 | 5 | 3 | 0 | 5 | 1 | 17 |
 | 2026-12-07 | 2 | 5 | 3 | 0 | 5 | 3 | 18 |
 | 2026-12-06 | 2 | 5 | 3 | 0 | 5 | 2 | 17 |
 | 2026-12-05 | 2 | 5 | 3 | 0 | 5 | 2 | 17 |
@@ -44,7 +46,6 @@ What the picker actually shipped to the site, by section.
 | 2026-12-03 | 2 | 5 | 3 | 0 | 5 | 2 | 17 |
 | 2026-12-02 | 2 | 5 | 3 | 0 | 3 | 0 | 13 |
 | 2026-12-01 | 3 | 5 | 3 | 0 | 5 | 3 | 19 |
-| 2026-11-30 | 3 | 5 | 3 | 0 | 4 | 3 | 18 |
 
 
 ## Top creators (last 30 days)
@@ -53,21 +54,21 @@ Sources contributing the most items into the discovery pool. Subreddits dominate
 
 | Creator | Source | Items (30d) |
 |---|---|---:|
-| TLDR | `email` | 680 |
-| The Rundown AI | `email` | 398 |
-| TechCrunch AI | `rss` | 261 |
-| The Decoder | `rss` | 220 |
-| Hacker News (points) | `rss` | 200 |
-| The Verge AI | `rss` | 156 |
-| OpenClaw releases | `rss` | 119 |
-| Codex releases | `rss` | 118 |
+| TLDR | `email` | 731 |
+| The Rundown AI | `email` | 412 |
+| TechCrunch AI | `rss` | 266 |
+| The Decoder | `rss` | 221 |
+| Hacker News (points) | `rss` | 203 |
+| The Verge AI | `rss` | 153 |
+| Codex releases | `rss` | 127 |
+| OpenClaw releases | `rss` | 121 |
+| Hermes Agent releases | `rss` | 98 |
 | AlphaSignal | `email` | 96 |
-| Hermes Agent releases | `rss` | 89 |
 | OpenAI blog | `rss` | 76 |
-| HF Daily Papers | `rss` | 68 |
-| @emollick.bsky.social | `bsky` | 65 |
+| HF Daily Papers | `rss` | 73 |
+| Copilot CLI releases | `rss` | 67 |
 | Qwen Code releases | `rss` | 65 |
-| Copilot CLI releases | `rss` | 63 |
+| @emollick.bsky.social | `bsky` | 64 |
 
 
 ## Rejection reasons (all-time)
@@ -76,7 +77,7 @@ What got filtered out before reaching the picker. `stale` is the auto-reject for
 
 | Reason | Count |
 |---|---:|
-| `stale` | 67694 |
+| `stale` | 67354 |
 
 
 ---
