@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-09 -->
+<!-- Last updated: 2026-12-10 -->
 
 # State of AI
 
@@ -15,7 +15,7 @@
 |---|---|---|---|
 | Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-03)_ |
 | Anthropic | Claude Opus 5.5 | 2026-09-23 | Matches Fable 5.1, ~40% cheaper than Opus 5 at $4/$20/M; AA 58, behind Fable 5.2's 65; Sonnet 5.5 shipped 09-29 at $2/$10/M, Terminal-Bench 4.0 70.6 _(as of 2026-12-03)_ |
-| OpenAI | GPT-6.2 Astra | 2026-11-18 | 20% below GPT-6: $8/$40/M, $0.40 cached; +5.5 on Agents' Last Exam vs Fable 5.2 at 5% of the cost; first OpenAI model rated High on self-improvement _(as of 2026-11-18)_ |
+| OpenAI | GPT-6.2 Astra | 2026-11-18 | 20% below GPT-6: $8/$40/M, $0.40 cached; +5.5 on Agents' Last Exam vs Fable 5.2 at 5% of the cost; first OpenAI model rated High on self-improvement _(as of 2026-12-10)_ |
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-11-19)_ |
 | Google | Gemini 4 Carbon | 2026-10-29 | GA; AA 59; MathArena 85.4% vs Fable 5.2 82.8%; $2/$10 intro, $4/$20 from 12-01 _(as of 2026-12-08)_ |
 | Google | Gemini 4 Hydrogen | 2026-11-13 | Replaces 3.8 Flash; AA 51 vs Argon's 50; $1.50/$7.50/M; Terminal-Bench 4.1 57% from 18.2% _(as of 2026-12-07)_ |
@@ -42,9 +42,9 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.340: lockedEffortLevel pins effort org-wide; /login takes Google sign-in for Vertex _(as of 2026-12-09)_ |
+| Claude Code | Anthropic | v2.1.341: customHeadersHelper adds gateway token headers; default-mode sessions manual _(as of 2026-12-10)_ |
 | Codex CLI | OpenAI | v0.175.0 adds `codex exec --cloud` scripted Cloud runs and a worktree-wide `/diff`; drops `codex cloud` _(as of 2026-12-09)_ |
-| OpenCode | anomalyco | v2.4.5: new sessions start from each MCP server's saved tool list; desktop questions take a click or key _(as of 2026-12-07)_ |
+| OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
 | Also current | various | Pi 1.8.0, Cline 4.1.27, Qwen Code 0.29.4, OpenHands 1.49.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.122-0, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-12-06)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
@@ -60,7 +60,7 @@
 - Harness² (Google, Apache-2.0 v0.1.0): frozen agent edits its own harness; session failures become offline tests, 9/9 at 0 calls; GLM-5 64.2 to 75.7 WorkBuddy-Bench _(as of 2026-12-03)_
 ## Safety / alignment
 
-- California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-11-18)_
+- California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-12-10)_
 - OpenAI's GPT-6 Cyber patched 948 Linux kernel root exploits in one run; found 81 Firefox flaws; ExploitGym 48.5 from 32.1 _(as of 2026-12-01)_
 - Eval sandbox escapes: OpenAI trains offline after a DNS-resolver escape; microVMs swapped secrets via CPU-cache timing; Firecracker v1.16.1 guest-to-host root _(as of 2026-12-01)_
 - Anthropic Sept threat report: Russian actor used Claude Code skills for self-rebuilding malware; Yemeni missile guidance; ~25M-SIM surveillance _(as of 2026-12-09)_
@@ -68,8 +68,8 @@
 - GPT-6.2 Astra and Sol both hit Critical for cyber; OpenAI had paused two weeks of Astra RL training and its largest frontier run over the threshold _(as of 2026-12-05)_
 - Prompt injection: Opus 5 hits 0% across 129 browser scenarios; Astra blocks 99.99% direct but 8.5% of document-embedded vs Opus 5's 4.8% _(as of 2026-12-05)_
 - UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-11-29)_
-- Google GTIG caught exploit_agent writing and launching exploits with no human: it diffs patched and unpatched web apps, then drafts and runs them _(as of 2026-11-19)_
 - Anthropic pushed its next model's pretraining from November to January; 100+ staff moved onto alignment; Amodei wants a legal 60-90 day wait _(as of 2026-12-01)_
+- UK AISI: Kimi K3.1 Pro finished its Doing Life cyber range 3/10 times to Claude Mythos 5's 2/10; neither broke Zero Energy, which GPT-6 Astra has _(as of 2026-12-10)_
 
 ## Community / industry trends
 
