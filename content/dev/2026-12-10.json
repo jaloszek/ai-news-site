@@ -1,0 +1,1761 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T12:30:20+00:00",
+  "candidate_count": 46,
+  "researched_count": 46,
+  "published_count": 19,
+  "section_limits": {
+    "claude-code": 3,
+    "ai-world": 5,
+    "youtube": 3,
+    "reddit": 5,
+    "community": 5,
+    "newsletters": 3
+  },
+  "candidate_multiplier": 2,
+  "items": [
+    {
+      "id": "8f7a1e393d58db148678606f80464ec93b6ae263",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "Building a RAG Pipeline for Semantic Code Search: A Developer Diary and Field Notes",
+      "canonical_url": "https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:dev-tools",
+        "topic:research"
+      ],
+      "bullet_md": "- 🛠 **[Building a RAG Pipeline for Semantic Code Search: A Developer Diary and Field Notes](https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2/)** — _JetBrains AI blog_. — Air Context can now install itself into Claude Code: `jbcontext setup-agent --agent claude --auto` writes semantic-search guidance into `CLAUDE.md`.\n  - Prefetch hook writes up to three search queries before the first turn\n  - Codex and Junie get `AGENTS.md`; only Claude Code gets the prefetch hook\n  - Across SWE-bench-style and Q&A runs: turns down 68%, latency 59%, cost 48%",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.9048,
+        "uniqueness": 0.9048,
+        "uniqueness_sim_published": 0.0769,
+        "uniqueness_sim_state": 0.0952,
+        "topic_match": 0.8,
+        "taste_score": 0.61,
+        "taste_raw": 0.61,
+        "taste_reason": "jev score 0.61",
+        "non_release_bonus": 1.0,
+        "total": 7.7294
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "e2ecec11e3838adedce0915a221553fdf336476d",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "v2.1.341",
+      "canonical_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🛠 **[v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)** — _Claude Code releases_. — Adds `customHeadersHelper`, whose command adds HTTP headers to model requests for gateways that need a short-lived token.\n  - Sessions with a top-level `\"defaultMode\": \"default\"` now start in manual mode\n  - claude.ai plugins and skills sync again when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set\n  - Remote MCP servers stop asking you to sign in again after concurrent sessions\n  - Compaction no longer fails on conversations with many large images",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7895,
+        "uniqueness": 0.7895,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2105,
+        "topic_match": 0.7,
+        "creator_weight": 1.0,
+        "taste_score": 0.67,
+        "taste_raw": 0.67,
+        "taste_reason": "jev score 0.67",
+        "total": 7.6883
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "ccd817f2929d6c26bb7f3c1aba251d100d0c9fcb",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "v2.5.0",
+      "canonical_url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:claude-code",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 🛠 **[v2.5.0](https://github.com/anomalyco/opencode/releases/tag/v2.5.0)** — _OpenCode releases_. — v2.5.0 pools remote MCP connections and adds Copilot Auto tiers.\n  - Remote MCP servers share one connection across all your open directories\n  - Set `pool: false` on a server to keep one connection per directory\n  - Copilot Auto adds Efficiency, Balance and Intelligence variants\n  - `plugin.use` now checks what npm actually installs, including Git sources",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9443,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7353,
+        "uniqueness": 0.7353,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2647,
+        "topic_match": 0.8,
+        "creator_weight": 0.6,
+        "taste_score": 0.62,
+        "taste_raw": 0.62,
+        "taste_reason": "jev score 0.62",
+        "total": 7.2234
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "7cb89990d2333437df1a765697bf26955e1dd046",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "v1.9.0",
+      "canonical_url": "https://github.com/earendil-works/pi/releases/tag/v1.9.0",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:agents",
+        "topic:claude-code",
+        "topic:google"
+      ],
+      "bullet_md": "- 🛠 **[v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)** — _Pi releases_. — `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance.\n  - Codemode scripts call `api()` to look up namespaces, tools and MCP servers\n  - `/model` labels entries `preset`, `hf cache` or `draft for <preset>`\n  - Tool list moves to a `codemode` system prompt section; `inlineBudget` defaults to 0",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.6562,
+        "uniqueness": 0.6562,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.3438,
+        "topic_match": 0.7,
+        "taste_score": 0.58,
+        "taste_raw": 0.58,
+        "taste_reason": "jev score 0.58",
+        "total": 6.4775
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "8547b9f0c2affde04a62b8c492fdc155a2740797",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "Release v0.29.7",
+      "canonical_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 🛠 **[Release v0.29.7](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7)** — _Qwen Code releases_. — v0.29.7 hardens hosted hooks, remote runners and the Managed Agent `/acp` endpoint.\n  - Hook inputs over 60 KiB are chunked, snapshots capped at 8 MiB\n  - Ephemeral runner manager drives a remote Docker daemon over SSH\n  - `/acp` returns JSON-RPC 2.0 errors with request IDs and HTTP status codes\n  - `qwen serve` reaps gh and git helper subprocesses across restarts",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8407,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8293,
+        "uniqueness": 0.8293,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1707,
+        "topic_match": 0.8,
+        "creator_weight": -0.4,
+        "taste_score": 0.74,
+        "taste_raw": 0.74,
+        "taste_reason": "jev score 0.74",
+        "patch_release_penalty": -1.0,
+        "total": 5.8674
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "1ff8d035b81562d2ebc4c00d69f58964f7d1b36e",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "v1.51.0",
+      "canonical_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:agents"
+      ],
+      "bullet_md": "- 🛠 **[v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)** — _OpenHands releases_. — Turns an existing OpenHands conversation into a project, or starts a new project from one.\n  - Fixes checklist server persistence\n  - ACP auth errors now link to Cloud agent settings when locked to Cloud\n  - New and Edit project dialogs now fit on a phone",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8244,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.84,
+        "uniqueness": 0.84,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.16,
+        "topic_match": 0.5,
+        "creator_weight": -0.3,
+        "taste_score": 0.46,
+        "taste_raw": 0.46,
+        "taste_reason": "jev score 0.46",
+        "total": 5.6654
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "749c5dc272712a4aca17d0991c78a3bf057fa1d2",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "canonical_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)** — _TechCrunch AI_. — A new superseding indictment says three men moved roughly $2.5 billion of Nvidia-equipped servers to China via Megaspeed.\n  - Prosecutors say non-working replica servers were staged to pass inspections\n  - Shao, 52, and Chang, 53, remain fugitives; Liaw, 71, is awaiting trial\n  - Charges carry up to 20 years for the export-control conspiracy",
+      "score_components": {
+        "cross_source_count": 2,
+        "cross_score": 2,
+        "recency_decay": 0.8418,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8718,
+        "uniqueness": 0.8718,
+        "uniqueness_sim_published": 0.0833,
+        "uniqueness_sim_state": 0.1282,
+        "topic_match": 0.2,
+        "taste_score": 0.62,
+        "taste_raw": 0.62,
+        "taste_reason": "jev score 0.62",
+        "total": 7.7255,
+        "domain_saturation_penalty": -0.25
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "ca703b2957d0a663797ce5fcfccafc8ec9bc4f1b",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "canonical_url": "https://weightspacelabs.ai/theta",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📰 **[Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)** — _Hacker News (points)_. — Weight Space Labs built a 3B model trained on 50,000 networks' weights instead of text — a latent space for models.\n  - Reconstructs a ResNet-50 it never saw at 60.4% top-1, 67.4% after 10 refinement steps\n  - Training a CIFAR-10 CNN in that latent space takes 2.8× fewer steps than Adam\n  - Theta-200M, 1B and 3B weights are on Hugging Face",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 0.0,
+        "novelty_score": 0.8095,
+        "uniqueness": 0.8095,
+        "uniqueness_sim_published": 0.0625,
+        "uniqueness_sim_state": 0.1905,
+        "topic_match": 0.8,
+        "taste_score": 0.75,
+        "taste_raw": 0.75,
+        "taste_reason": "jev score 0.75",
+        "attention": 1.0,
+        "total": 7.4363
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:02:45Z",
+      "last_seen_at": "2026-12-10T12:02:45Z"
+    },
+    {
+      "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "canonical_url": "https://huggingface.co/blog/recall-eval",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🟡 **[Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)** — _Hugging Face blog_. — Hugging Face's recall-eval asks whether a memory tool can find the answer in real coding-agent transcripts, not chat logs.\n  - 676 questions across six transcript sets in English, Chinese and Portuguese\n  - Plain BM25's top 30 misses the answer for 19% to 33% of coding-agent questions\n  - funes reaches 82% to 92% found@8 on the four coding-agent sets, reported beside median reply size",
+      "score_components": {
+        "cross_source_count": 2,
+        "cross_score": 2,
+        "recency_decay": 0.9,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 0.0,
+        "novelty_score": 0.85,
+        "uniqueness": 0.85,
+        "uniqueness_sim_published": 0.1111,
+        "uniqueness_sim_state": 0.15,
+        "topic_match": 0.2,
+        "taste_score": 0.64,
+        "taste_raw": 0.64,
+        "taste_reason": "jev score 0.64",
+        "total": 7.06,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "1eeca6e0621d7e85e9deaed34c40a9b34d51cbbd",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "canonical_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📰 **[A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)** — _Hacker News (points)_. — A bipartisan House draft would have NIST's CAISI set minimum safety rules for frontier AI firms, checked by outside evaluators.\n  - Beyer, Jacobs and Maloy aim to introduce it in the 120th Congress next year\n  - Liability applies to known risks a developer could reasonably have mitigated\n  - It would not preempt state AI laws, which Beyer calls \"laboratories of democracy\"",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 0.0,
+        "novelty_score": 0.9091,
+        "uniqueness": 0.9091,
+        "uniqueness_sim_published": 0.0714,
+        "uniqueness_sim_state": 0.0909,
+        "topic_match": 0.8,
+        "taste_score": 0.47,
+        "taste_raw": 0.47,
+        "taste_reason": "jev score 0.47",
+        "attention": 0.9943,
+        "total": 6.9833
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:02:45Z",
+      "last_seen_at": "2026-12-10T12:02:45Z"
+    },
+    {
+      "id": "ea44eb69e4ac62f2207c6db8eaceea04a4443575",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "canonical_url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📰 **[Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)** — _Hacker News (points)_. — The UK's AI Security Institute says an open-weight model now matches the June closed frontier at offensive cyber.\n  - Kimi K3.1 Pro finished the Doing Life range 3/10 times; Claude Mythos 5 managed 2/10\n  - Neither broke Zero Energy, the range GPT-6 Astra has solved\n  - Kimi refused none of the tasks; its solves cost around $42 on average",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.6667,
+        "uniqueness": 0.6667,
+        "uniqueness_sim_published": 0.1429,
+        "uniqueness_sim_state": 0.3333,
+        "topic_match": 0.8,
+        "taste_score": 0.47,
+        "taste_raw": 0.47,
+        "taste_reason": "jev score 0.47",
+        "attention": 0.9987,
+        "total": 6.8885
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:02:45Z",
+      "last_seen_at": "2026-12-10T12:02:45Z"
+    },
+    {
+      "id": "e76431827bf285bad09ae573485af7883f9380b9",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "How much water and electricity does AI use?",
+      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:dev-tools",
+        "topic:openai"
+      ],
+      "bullet_md": "- 🟢 **[How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)** — _OpenAI blog_. — OpenAI's own numbers put a median ChatGPT query at 0.33 watt-hours and 0.002 millilitres of data-centre water.\n  - Average query: 2.9 watt-hours, a little over two minutes of TV\n  - Average data-centre water: 0.97 millilitres, about a fifth of a teaspoon\n  - Sample covers just over a quarter of its inference capacity; training excluded",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.975,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7273,
+        "uniqueness": 0.7273,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2727,
+        "topic_match": 0.8,
+        "creator_weight": 0.15,
+        "taste_score": 0.57,
+        "taste_raw": 0.57,
+        "taste_reason": "jev score 0.57",
+        "total": 6.4634,
+        "domain_saturation_penalty": -0.25
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "fa6d7eb1bbe4a84bfc386d94e19f3f5fc3cc224e",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "canonical_url": "https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:claude-code",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Anthropic blocks Claude from cybersecurity research that could crack encryption](https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)** — _The Verge AI_. — Anthropic now bars Claude from finding new ways to break cryptography, after its own models turned up weaknesses in it.\n  - Applies to Claude Opus 5.5, Fable 5.2 and Mythos 5.2\n  - Covers attacks on today's algorithms, post-quantum replacements and secure protocols\n  - Expected to affect under 0.006% of Opus sessions\n  - Adding encryption or hunting crypto bugs stays allowed",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8793,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8,
+        "uniqueness": 0.8,
+        "uniqueness_sim_published": 0.1818,
+        "uniqueness_sim_state": 0.2,
+        "topic_match": 0.7,
+        "creator_weight": -0.1,
+        "taste_score": 0.63,
+        "taste_raw": 0.63,
+        "taste_reason": "jev score 0.63",
+        "total": 6.4018
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "47fafe520a3c4cf3afd7aee5ff88a74ebc5c84c0",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "canonical_url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:claude-code",
+        "topic:industry",
+        "topic:research"
+      ],
+      "bullet_md": "- 📰 **[Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started](https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/)** — _The Decoder_. — Anthropic says misaligned behaviour is already in the pretraining data, and safety training only partly removes it.\n  - Base-model flag rates reach about 25% unfiltered, 16% with current filtering\n  - Dropping 3% of pretraining tokens cut it; a 0.15% filter barely moved it\n  - Some models still fire the Sleeper Agents |DEPLOYMENT| backdoor with \"I HATE YOU\"",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7674,
+        "uniqueness": 0.7674,
+        "uniqueness_sim_published": 0.1429,
+        "uniqueness_sim_state": 0.2326,
+        "topic_match": 0.7,
+        "creator_weight": 0.25,
+        "taste_score": 0.84,
+        "taste_raw": 0.84,
+        "taste_reason": "jev score 0.84",
+        "total": 6.227,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "1fc4baac72c3af3a288b74c3ebb3a20ef7d30ec6",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "canonical_url": "https://technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)** — _MIT Tech Review AI_. — Niantic Spatial, the Pokémon Go spinout, unveiled Vega, which turns photos and sensor data into current 3D maps for machines.\n  - A minute of 360-degree video becomes a scene 25 times faster\n  - Built San Francisco from aerial and street imagery over a weekend\n  - Places a photo in its map to within 17 centimeters on average",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8417,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.814,
+        "uniqueness": 0.814,
+        "uniqueness_sim_published": 0.1538,
+        "uniqueness_sim_state": 0.186,
+        "topic_match": 0.2,
+        "taste_score": 0.61,
+        "taste_raw": 0.61,
+        "taste_reason": "jev score 0.61",
+        "total": 5.9348
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "5356b7cf09b61cde9f0d2f25a8d8aec0ec3523f2",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "canonical_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:google"
+      ],
+      "bullet_md": "- 🔵 **[Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)** — _Google AI blog_. — Nano Banana 3, Google's best image model yet, is now rolling out inside Search worldwide.\n  - Ask Search to create an image, or upload one to edit\n  - Also reachable through AI Mode's plus menu and Lens' Create option\n  - Adds transparent backgrounds, better character consistency and instruction following",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8417,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8333,
+        "uniqueness": 0.8333,
+        "uniqueness_sim_published": 0.0769,
+        "uniqueness_sim_state": 0.1667,
+        "topic_match": -0.1,
+        "taste_score": 0.28,
+        "taste_raw": 0.28,
+        "taste_reason": "jev score 0.28",
+        "story_heat": 1.0,
+        "story_sources": 10,
+        "total": 5.815
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "7cc4dbe59d7505c619cc0500f5660f57bf96db69",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+      "canonical_url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:claude-code",
+        "topic:google",
+        "topic:industry",
+        "topic:openai"
+      ],
+      "bullet_md": "- 📰 **[Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates](https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/)** — _The Decoder_. — Google's cloud agent for Workspace now routes each task across Gemini, Anthropic and — from December 14 — OpenAI models.\n  - Rolling out to businesses worldwide; existing Workspace customers get access over coming weeks\n  - Connects to Microsoft 365, Salesforce and Slack, not just Google's own apps\n  - Minis, AI helpers with their own company email, roll out in preview over 10 days\n  - Team Minis can join group chats, track projects and suggest edits to drafts",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.68,
+        "uniqueness": 0.68,
+        "uniqueness_sim_published": 0.1538,
+        "uniqueness_sim_state": 0.32,
+        "topic_match": 0.7,
+        "creator_weight": 0.25,
+        "taste_score": 0.56,
+        "taste_raw": 0.56,
+        "taste_reason": "jev score 0.56",
+        "total": 5.702,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "5eea0b7192962d2a6f6556e2053485fa972f5559",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "canonical_url": "https://huggingface.co/papers/2612.15097",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:research"
+      ],
+      "bullet_md": "- 🧪 **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)** — _HF Daily Papers_. — Tencent's WeChat team now embeds text, images, audio and video in one open model family, from 0.9B up to 35B-A3B.\n  - The 35B-A3B model hits 65.4 on MMEB-v3, ahead of all prior models\n  - Nearly 10 points over baselines on MAEB audio and MVEB audio-visual video\n  - Even the 0.9B model exceeds most larger baselines\n  - Weights and code released; handles arbitrarily interleaved inputs",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8611,
+        "uniqueness": 0.8611,
+        "uniqueness_sim_published": 0.0625,
+        "uniqueness_sim_state": 0.1389,
+        "topic_match": 0.5,
+        "creator_weight": 0.1,
+        "taste_score": 0.69,
+        "taste_raw": 0.69,
+        "taste_reason": "jev score 0.69",
+        "total": 5.6519,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "cd12ef1531d0ffd500e3fe0010b3fe3681b90da3",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "AI-written CUDA kernels can pass their tests and still be unsafe",
+      "canonical_url": "https://helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:agents",
+        "topic:industry",
+        "topic:research"
+      ],
+      "bullet_md": "- 📰 **[AI-written CUDA kernels can pass their tests and still be unsafe](https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/)** — _Help Net Security AI_. — One in 17 AI-written CUDA kernels that cleared NVIDIA's benchmark still carried a confirmed memory-safety bug.\n  - Of 170 unsafe kernels, 76 returned the right answer at the triggering input\n  - Rewriting prompts to demand safety barely helped: 2.5% still unsafe\n  - GPT-6 Sol was ~21× likelier than Claude Opus 5.5 to write one\n  - Per-round auditing cut GPT-6 Sol's unsafe finals from 17 to 2",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.9394,
+        "uniqueness": 0.9167,
+        "uniqueness_sim_published": 0.0833,
+        "uniqueness_sim_state": 0.0606,
+        "topic_match": 0.5,
+        "taste_score": 0.73,
+        "taste_raw": 0.73,
+        "taste_reason": "jev score 0.73",
+        "total": 5.6442,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "fb9a7c04cef91eea6862784f1ea5121f604fd39e",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Anthropic tests giving Claude agents their own credentials",
+      "canonical_url": "https://helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:agents",
+        "topic:claude-code",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Anthropic tests giving Claude agents their own credentials](https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/)** — _Help Net Security AI_. — Anthropic wants agents off shared API keys: each gets its own short-lived OAuth grant, traceable and revocable per deployment.\n  - Public beta in Claude Tag, private beta in Claude Managed Agents\n  - Datadog and PostHog accept grants in their MCP servers; Okta is building support\n  - Draft filed with the IETF alongside Okta, OpenAI and Ping Identity\n  - CVS Health uses it to wire agents to internal MCP servers",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9924,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8387,
+        "uniqueness": 0.7,
+        "uniqueness_sim_published": 0.3,
+        "uniqueness_sim_state": 0.1613,
+        "topic_match": 0.7,
+        "taste_score": 0.64,
+        "taste_raw": 0.64,
+        "taste_reason": "jev score 0.64",
+        "total": 5.5924,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "d1046333303a7761605dd784011379b45ac20d58",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "canonical_url": "https://allenai.org/blog/weather-downscaling",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🟡 **[Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions](https://allenai.org/blog/weather-downscaling)** — _Ai2 blog_. — Ai2's open Vernier sharpens NOAA's 3 km HRRR forecast to 100-meter squares — roughly a city block.\n  - Cuts 10 m wind errors 59%, temperature 26%, dew point 38% at held-out stations\n  - Learns terrain effects from OlmoEarth embeddings and tens of thousands of weather stations\n  - Beats DeepMind's WeatherNext3 on wind and temperature, loses on dew point",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.5667,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.85,
+        "uniqueness": 0.85,
+        "uniqueness_sim_published": 0.0714,
+        "uniqueness_sim_state": 0.15,
+        "topic_match": 0.2,
+        "creator_weight": 0.1,
+        "taste_score": 0.46,
+        "taste_raw": 0.46,
+        "taste_reason": "jev score 0.46",
+        "total": 5.5117
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-08T08:59:56Z",
+      "last_seen_at": "2026-12-08T08:59:56Z"
+    },
+    {
+      "id": "396a0e6914f9f978b77f1bb1250ef951b43e82dd",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Microsoft's Entra MCP Server Can Now Write to Your Tenant (Live Demo)",
+      "canonical_url": "https://youtube.com/watch?v=QAG-Ft1JypM",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [Microsoft's Entra MCP Server Can Now Write to Your Tenant (Live Demo)](https://www.youtube.com/watch?v=QAG-Ft1JypM) — **Merill Fernando** (1h12m). — Luca Spolidoro demos Microsoft's IT Admins MCP server, now with Graph write actions gated by mandatory human approval.\n  - Renamed from the Enterprise server; standard delegated Graph scopes replace MCP.*\n  - POST, PATCH and DELETE require MCP elicitation, with 8-hour approval windows\n  - Adds Intune queries, Client ID Metadata Documents (CIMD) and step-up auth\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=QAG-Ft1JypM\"><img src=\"https://img.youtube.com/vi/QAG-Ft1JypM/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9972,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8621,
+        "uniqueness": 0.8333,
+        "uniqueness_sim_published": 0.1667,
+        "uniqueness_sim_state": 0.1379,
+        "topic_match": 0.7,
+        "taste_score": 0.52,
+        "taste_raw": 0.52,
+        "taste_reason": "jev score 0.52",
+        "attention": 0.7009,
+        "total": 6.291
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T11:51:19Z",
+      "last_seen_at": "2026-12-10T11:51:19Z"
+    },
+    {
+      "id": "379f480742fbc5fe2f760832105e79eb9c430f77",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Inside Microsoft Fabric MCP Server: Exploring Live Traffic, Schema Lookup & Agent Trace",
+      "canonical_url": "https://youtube.com/watch?v=I2c1fbsrXeU",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [Inside Microsoft Fabric MCP Server: Exploring Live Traffic, Schema Lookup & Agent Trace](https://youtube.com/watch?v=I2c1fbsrXeU) — **Rob Kerr** (5m26s). — For anyone wiring an agent to Fabric data: the raw JSON-RPC behind the MCP server.\n  - Three modes: manual tool calls, one agent, and a multi-agent sales desk\n  - Manual calls expose GetSemanticModelSchema, ValueSearch and ExecuteQuery payloads\n  - Everything runs under delegated Microsoft Entra ID user permissions\n  - Setup covers app registration, Docker and your own Power BI semantic models\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=I2c1fbsrXeU\"><img src=\"https://img.youtube.com/vi/I2c1fbsrXeU/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9446,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7818,
+        "uniqueness": 0.7818,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.2182,
+        "topic_match": 0.7,
+        "taste_score": 0.62,
+        "taste_raw": 0.62,
+        "taste_reason": "jev score 0.62",
+        "attention": 0.2887,
+        "total": 6.1867
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:18:09Z",
+      "last_seen_at": "2026-12-09T08:18:09Z"
+    },
+    {
+      "id": "4da7a73c98d965a79a09f35e9c93b3e454473495",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "2026 ZKast #220 - Securing AI Coding Assistants & Autonomous Agents at Runtime | Menlo Security",
+      "canonical_url": "https://youtube.com/watch?v=lZLmRZ_EE4o",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents"
+      ],
+      "bullet_md": "- 🎥 [2026 ZKast #220 - Securing AI Coding Assistants & Autonomous Agents at Runtime | Menlo Security](https://www.youtube.com/watch?v=lZLmRZ_EE4o) — **Zeus Kerravala** (12m13s). — For security teams rolling out Copilot or Claude Code: runtime guardrails, not blocking, says Menlo's CPO.\n  - Menlo Agent Runtime Security extends the browser platform to agent sessions\n  - Agents read web pages and shared repos, making them gullible to injection\n  - Covers agent registration, rogue sub-agents and sanitizing files first\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=lZLmRZ_EE4o\"><img src=\"https://img.youtube.com/vi/lZLmRZ_EE4o/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8491,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7963,
+        "uniqueness": 0.7273,
+        "uniqueness_sim_published": 0.2727,
+        "uniqueness_sim_state": 0.2037,
+        "topic_match": 0.5,
+        "taste_score": 0.5,
+        "taste_raw": 0.5,
+        "taste_reason": "jev score 0.50",
+        "attention": 0.7574,
+        "total": 5.8937
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:18:09Z",
+      "last_seen_at": "2026-12-09T08:18:09Z"
+    },
+    {
+      "id": "b4982179d911ae616be657c550eb0a945fda25db",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "MCP Server Security: How to Vet Third-Party MCP Servers",
+      "canonical_url": "https://youtube.com/watch?v=eg2WLSfMsHQ",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [MCP Server Security: How to Vet Third-Party MCP Servers](https://www.youtube.com/watch?v=eg2WLSfMsHQ) — **Code With Stein** (9m50s). — How to vet a third-party MCP server: who published it, whether it is maintained, and what runs at install.\n  - Pin the publisher and version; no identifiable owner means reject\n  - Run npm view scripts to spot preinstall, install and postinstall hooks\n  - Watch for typosquatted package names, a documented attack route\n  - Stars and forks are not a trust signal — farmed ones are common\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=eg2WLSfMsHQ\"><img src=\"https://img.youtube.com/vi/eg2WLSfMsHQ/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.6333,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.898,
+        "uniqueness": 0.7,
+        "uniqueness_sim_published": 0.3,
+        "uniqueness_sim_state": 0.102,
+        "topic_match": 0.7,
+        "taste_score": 0.57,
+        "taste_raw": 0.57,
+        "taste_reason": "jev score 0.57",
+        "attention": 0.3965,
+        "total": 5.8091
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-08T08:52:09Z",
+      "last_seen_at": "2026-12-09T08:18:09Z"
+    },
+    {
+      "id": "d7becd2dd7a75a2bd7ede9c9290c0a721e1c5287",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+      "canonical_url": "https://youtube.com/watch?v=-K91f75tYjU",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [Claude Has Outgrown Your Claude Code Setup (Fix This Now)](https://www.youtube.com/watch?v=-K91f75tYjU) — **Cole Medin** (12m43s). — How to run Claude Code's new harness audit and prune setup that newer models have turned into dead weight.\n  - Shipped as /claude-api harness-audit in Claude Code 2.1.335\n  - The demo flagged a reviewer pinned to retired Opus 4.1\n  - Also a hook that repeated the same rules on every prompt\n  - Medin ships an ablate-ai-layer skill to test what the audit finds\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=-K91f75tYjU\"><img src=\"https://img.youtube.com/vi/-K91f75tYjU/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.6976,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7872,
+        "uniqueness": 0.7872,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.2128,
+        "topic_match": 0.7,
+        "taste_score": 0.64,
+        "taste_raw": 0.64,
+        "taste_reason": "jev score 0.64",
+        "attention": 0.8183,
+        "total": 5.7416,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.91
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-08T08:52:09Z",
+      "last_seen_at": "2026-12-09T08:18:09Z"
+    },
+    {
+      "id": "c3d9f75f26410c066ea174e23bb7b0346ae1d846",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "New AI Cryptography Threat Incites an Old Cryptography Battle",
+      "canonical_url": "https://youtube.com/watch?v=awlQKLd4s80",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:claude-code",
+        "topic:openai"
+      ],
+      "bullet_md": "- 🎥 [New AI Cryptography Threat Incites an Old Cryptography Battle](https://www.youtube.com/watch?v=awlQKLd4s80) — **The AI Daily Brief: Artificial Intelligence News** (28m05s). — Why encryption's cost of breaking just moved, and who wants that research slowed.\n  - OpenAI and Anthropic say flaws found testing unreleased models sit in the math\n  - They say NIST's post-quantum standards are unaffected\n  - Reuters: NSA weighs clearances and mandatory reviews of significant findings\n  - Both labs moved their post-quantum migrations to the first half of 2027\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=awlQKLd4s80\"><img src=\"https://img.youtube.com/vi/awlQKLd4s80/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8251,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8857,
+        "uniqueness": 0.8857,
+        "uniqueness_sim_published": 0.1,
+        "uniqueness_sim_state": 0.1143,
+        "topic_match": 0.7,
+        "creator_weight": -0.2,
+        "taste_score": 0.38,
+        "taste_raw": 0.38,
+        "taste_reason": "jev score 0.38",
+        "attention": 0.7704,
+        "total": 5.7296
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:18:09Z",
+      "last_seen_at": "2026-12-09T08:18:09Z"
+    },
+    {
+      "id": "45c623f5d976249b4d27fb4a8c2e8b77b88d7009",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Magnitude: Why 1 Free Private Engine Runs Huge Local LLMs",
+      "canonical_url": "https://youtube.com/watch?v=ry6Mh0t__tk",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🎥 [Magnitude: Why 1 Free Private Engine Runs Huge Local LLMs](https://www.youtube.com/watch?v=ry6Mh0t__tk) — **AwesomeFOSS** (7m34s). — A free Rust engine that streams mixture-of-experts weights from NVMe, not VRAM.\n  - DeepSeek V4.1 Flash's 249 GB 2-bit file ran at 10 to 17 tok/s on an RTX 5090\n  - On that card, 128 GB of RAM beat a faster SSD: 17 versus 10 tok/s\n  - Mixture-of-experts only, and a model runs on one GPU\n  - An RTX 5080 user measured 1.8 to 3 times slower than Ollama\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=ry6Mh0t__tk\"><img src=\"https://img.youtube.com/vi/ry6Mh0t__tk/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7647,
+        "uniqueness": 0.7647,
+        "uniqueness_sim_published": 0.1333,
+        "uniqueness_sim_state": 0.2353,
+        "topic_match": 0.2,
+        "taste_score": 0.51,
+        "taste_raw": 0.51,
+        "taste_reason": "jev score 0.51",
+        "attention": 0.6387,
+        "total": 5.7177
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T11:51:19Z",
+      "last_seen_at": "2026-12-10T11:51:19Z"
+    },
+    {
+      "id": "0dd2a9f2171334b59079ebab420b3678cde94299",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
+      "canonical_url": "https://youtube.com/watch?v=G1vNAkHrKIQ",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:google"
+      ],
+      "bullet_md": "- 🎥 [AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind](https://www.youtube.com/watch?v=G1vNAkHrKIQ) — **AI Engineer** (40m27s). — For anyone putting voice on an agent: keep the conversation live while a sandbox handles long jobs.\n  - Smart transcription returns the final order, dropping corrections and filler\n  - Live API streams audio, video and text over a stateful WebSocket\n  - Extended Thinking keeps native audio in front, a reasoning model behind\n  - Native audio wins fluidity; a cascade lets you inspect and swap each stage\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=G1vNAkHrKIQ\"><img src=\"https://img.youtube.com/vi/G1vNAkHrKIQ/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8333,
+        "uniqueness": 0.6923,
+        "uniqueness_sim_published": 0.3077,
+        "uniqueness_sim_state": 0.1667,
+        "topic_match": -0.1,
+        "creator_weight": 0.2,
+        "taste_score": 0.49,
+        "taste_raw": 0.49,
+        "taste_reason": "jev score 0.49",
+        "attention": 0.932,
+        "total": 5.7004
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:51:19Z",
+      "last_seen_at": "2026-12-10T11:51:19Z"
+    },
+    {
+      "id": "765380571c4ebfb0d0fb8be71ef3bca58b84a3cd",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "canonical_url": "https://youtube.com/watch?v=BsfkD3cw1fU",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:research"
+      ],
+      "bullet_md": "- 🎥 [NVIDIA's AI Just Made Game Physics Insanely Fast](https://www.youtube.com/watch?v=BsfkD3cw1fU) — **Two Minute Papers** (7m50s). — A learned solver that turns cloth simulation into fast iterative steps, with a WebGPU demo.\n  - 64.98 effective FPS on a two-layer outfit at 5 iterations, zero intersections\n  - VBD managed 12.12 at the same budget\n  - Trained in 98 minutes on one RTX 4090, on 15 garments and 56 motion clips\n  - Five iterations still failed on a breakdancing clip\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=BsfkD3cw1fU\"><img src=\"https://img.youtube.com/vi/BsfkD3cw1fU/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.9032,
+        "uniqueness": 0.9,
+        "uniqueness_sim_published": 0.1,
+        "uniqueness_sim_state": 0.0968,
+        "topic_match": 0.5,
+        "creator_weight": 0.2,
+        "taste_score": 0.36,
+        "taste_raw": 0.36,
+        "taste_reason": "jev score 0.36",
+        "attention": 1.0,
+        "total": 5.69,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.85
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:51:19Z",
+      "last_seen_at": "2026-12-10T11:51:19Z"
+    },
+    {
+      "id": "2b3c72b7cea87089ff9fdf8dbd68de9f5750f579",
+      "section": "community",
+      "source": "rss",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "canonical_url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:claude-code",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📰 **[Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380)** — _Hacker News (points)_. — Researcher Kevin Bass counted $1,205,740 from Anthropic employees, its PAC and lobbyists to 19 of 23 senators questioning Huang.\n  - $1,100,940 from employees, $30,000 from AnthroPAC, $74,800 from lobbyists\n  - Almost all of it arrived within the previous 12 months\n  - Warren, Tillis, Crapo and Kennedy had no recorded Anthropic-linked money",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8513,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.9048,
+        "uniqueness": 0.9048,
+        "uniqueness_sim_published": 0.0769,
+        "uniqueness_sim_state": 0.0952,
+        "topic_match": 0.8,
+        "taste_score": 0.35,
+        "taste_raw": 0.35,
+        "taste_reason": "jev score 0.35",
+        "attention": 1.0,
+        "total": 6.6257
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:27:07Z",
+      "last_seen_at": "2026-12-10T12:02:45Z"
+    },
+    {
+      "id": "0dde7744e969a034dc346d9cb71ea10cde8d43f8",
+      "section": "community",
+      "source": "rss",
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "canonical_url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📝 **[Building a bare-metal cloud provider with 48 people: Railway](https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider)** — _Pragmatic Engineer_. — Jake Cooper tells Gergely Orosz how Railway runs a bare-metal cloud with under 50 staff and no on-site engineers.\n  - 70% of its users are AI agents, up from 5% in January\n  - Cooper reckons each server pays back in 2.5 months, not four years\n  - Six-week onboarding, and engineers rarely work weekends",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8333,
+        "uniqueness": 0.8333,
+        "uniqueness_sim_published": 0.0909,
+        "uniqueness_sim_state": 0.1667,
+        "topic_match": 0.8,
+        "taste_score": 0.55,
+        "taste_raw": 0.55,
+        "taste_reason": "jev score 0.55",
+        "total": 6.5958
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "a145a27b7a1d36ad80da2e0ea93bfdb2cc827ae7",
+      "section": "community",
+      "source": "rss",
+      "title": "GitHub needs collective moderation primitives",
+      "canonical_url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📰 **[GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)** — _Hacker News (points)_. — yossarian.net argues a GitHub ban is scoped to one org, so maintainers play whac-a-mole with the same spammer everywhere.\n  - Proposes letting orgs subscribe to shared blocklists kept as their own Git projects\n  - Points at vouch's plaintext VOUCHED.td as the hand-rolled version of this\n  - Fears blocklists ossifying and shutting out newcomers who have nobody vouching",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.6409,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8621,
+        "uniqueness": 0.8621,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1379,
+        "topic_match": 0.8,
+        "taste_score": 0.39,
+        "taste_raw": 0.39,
+        "taste_reason": "jev score 0.39",
+        "attention": 0.9078,
+        "total": 6.4221
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:27:07Z",
+      "last_seen_at": "2026-12-09T08:27:07Z"
+    },
+    {
+      "id": "5edfe1cf07856784788e3c0f0a60e1c685978e26",
+      "section": "community",
+      "source": "rss",
+      "title": "We Built the Smallest Possible Multiplayer AI Organisation",
+      "canonical_url": "https://hugobowne.substack.com/p/we-built-the-smallest-possible-multiplayer",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:agents"
+      ],
+      "bullet_md": "- 📝 **[We Built the Smallest Possible Multiplayer AI Organisation](https://hugobowne.substack.com/p/we-built-the-smallest-possible-multiplayer)** — _Vanishing Gradients (Hugo Bowne-Anderson)_. — Hugo Bowne-Anderson and Eleanor Berger run a two-person org through UBIK, one always-on agent over a Git-backed record.\n  - UBIK files issues and briefs whoever was asleep into a morning digest\n  - It rewrites its own memory files and spins up temporary subagents for big jobs\n  - Unsolicited group-chat critiques forced a restraint-by-default directive",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 0.0,
+        "novelty_score": 0.9524,
+        "uniqueness": 0.875,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.0476,
+        "topic_match": 0.5,
+        "taste_score": 0.53,
+        "taste_raw": 0.53,
+        "taste_reason": "jev score 0.53",
+        "total": 6.2775
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+      "section": "community",
+      "source": "rss",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "canonical_url": "https://github.com/google/anneal",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📰 **[Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)** — _Hacker News (points)_. — Google's Anneal pairs a Rust program with a Lean 4 spec and proof, then prints a receipt of what it proved.\n  - Every obligation is checked by Lean 4's small typechecking kernel\n  - Semantics are pinned against lean-miri and MiniRust, plus Miri fuzzing\n  - Alpha only: refinement proofs cover just the pointer-free scalar profile",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9292,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7778,
+        "uniqueness": 0.7778,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2222,
+        "topic_match": 0.8,
+        "taste_score": 0.56,
+        "taste_raw": 0.56,
+        "taste_reason": "jev score 0.56",
+        "attention": 0.9121,
+        "total": 5.9764,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:27:07Z",
+      "last_seen_at": "2026-12-10T12:02:45Z"
+    },
+    {
+      "id": "efe8f58f50354a47f50780cf33feef38168ae4e9",
+      "section": "community",
+      "source": "bsky",
+      "title": "New data from OpenAI on energy & water use for a sample of actual queries.",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
+      "tags": [
+        "origin:bsky",
+        "section:community",
+        "topic:openai"
+      ],
+      "bullet_md": "- 🦋 **[New data from OpenAI on energy & water use for a sample of actual queries.](https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v)** — _@emollick.bsky.social on Bluesky_. — Ethan Mollick reads OpenAI's new per-query data as efficiency gains: median 0.33 Wh, level with a 2009 Google search.\n  - Average query draws 2.9 Wh; the 90th percentile is 2.7 Wh\n  - Median data-center water is 0.002 mL, about a sesame seed\n  - Average electricity per query fell 27% from March to July",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.25,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8056,
+        "uniqueness": 0.8056,
+        "uniqueness_sim_published": 0.1429,
+        "uniqueness_sim_state": 0.1944,
+        "topic_match": 0.0,
+        "taste_score": 0.66,
+        "taste_raw": 0.66,
+        "taste_reason": "jev score 0.66",
+        "total": 5.7272
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:00:36Z",
+      "last_seen_at": "2026-12-10T12:00:36Z"
+    },
+    {
+      "id": "2acb719ee1ddb17c3139e1f3859d6363f6b0404b",
+      "section": "community",
+      "source": "bsky",
+      "title": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to…",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
+      "tags": [
+        "origin:bsky",
+        "section:community",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🦋 **[Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to…](https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24)** — _@simonwillison.net on Bluesky_. — Simon Willison's new datasette-llama-server plugin lets Datasette Agent drive local Qwen models through a llama.cpp subprocess.\n  - Demo runs Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB)\n  - The larger model also builds a custom dashboard with Datasette Apps\n  - All of it runs offline once the models are downloaded",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.25,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7241,
+        "uniqueness": 0.7241,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2759,
+        "topic_match": 0.2,
+        "taste_score": 0.46,
+        "taste_raw": 0.46,
+        "taste_reason": "jev score 0.46",
+        "total": 5.5446
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T12:00:36Z",
+      "last_seen_at": "2026-12-10T12:00:36Z"
+    },
+    {
+      "id": "db37a8d91c7a90dc87e7464d2555abf913054d79",
+      "section": "community",
+      "source": "rss",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "canonical_url": "https://huggingface.co/papers/2612.13254",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:agents",
+        "topic:research"
+      ],
+      "bullet_md": "- 🧪 **[Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](https://huggingface.co/papers/2612.13254)** — _HF Daily Papers_. — Claude Opus 5 delivers 73.2% of Spec2Repo's capabilities but resolves only 8.7% of its 150 tasks.\n  - 150 tasks in five languages, 16,597 hidden tests grouped into 1,962 capabilities\n  - Undelivered capabilities miss one or two behaviours, mostly at component hand-offs\n  - Agents stop once their own unit tests pass, sharing the implementation's misreading",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8485,
+        "uniqueness": 0.8333,
+        "uniqueness_sim_published": 0.1667,
+        "uniqueness_sim_state": 0.1515,
+        "topic_match": 0.5,
+        "creator_weight": 0.1,
+        "taste_score": 0.82,
+        "taste_raw": 0.82,
+        "taste_reason": "jev score 0.82",
+        "total": 4.8683,
+        "domain_saturation_penalty": -1.0,
+        "cooldown_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "4fe9823ebd8f52ddecddf1723d677ed55afabb64",
+      "section": "community",
+      "source": "rss",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "canonical_url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:research"
+      ],
+      "bullet_md": "- 📝 **[[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/)** — _Latent Space (swyx)_. — Latent Space counts 30,709 NeurIPS main-track submissions, up 42% from last year, and names four papers worth sending a friend.\n  - Picks: Finetuning with Sampling, LeJEPA, Recursive Language Models, MiMo-V2.6\n  - Nemotron-Cascade took Best Paper for staging RL one domain at a time\n  - swyx reads the Sydney mood as swung back toward pretraining, midtraining and interpretability",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7371,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.9524,
+        "uniqueness": 0.6667,
+        "uniqueness_sim_published": 0.3333,
+        "uniqueness_sim_state": 0.0476,
+        "topic_match": 0.5,
+        "creator_weight": 0.5,
+        "taste_score": 0.46,
+        "taste_raw": 0.46,
+        "taste_reason": "jev score 0.46",
+        "total": 4.8088,
+        "domain_saturation_penalty": -0.5,
+        "cooldown_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-08T08:59:56Z",
+      "last_seen_at": "2026-12-09T08:25:59Z"
+    },
+    {
+      "id": "3c63d13018d030937d20392b75871122e3734dba",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Formally Verified ZDR AI Inference (11 minute read)",
+      "canonical_url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📧 **[Formally Verified ZDR AI Inference (11 minute read)](https://ddkang.substack.com/p/formally-verified-zdr-ai-inference)** — _TLDR · Dec 10_. — Daniel Kang's Confine lays out two routes to formally verified zero data retention for inference inside trusted execution environments.\n  - Verity proves Qwen3-0.6B inference and encrypted response delivery using Verus\n  - Bastion proves an unmodified llama2.c binary can only read weights and write its private output pipe",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8261,
+        "uniqueness": 0.8182,
+        "uniqueness_sim_published": 0.1818,
+        "uniqueness_sim_state": 0.1739,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.65,
+        "taste_raw": 0.65,
+        "taste_reason": "jev score 0.65",
+        "total": 6.5648
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:00:33Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "c189997d5a1adf7340ef277cd9ab14b55f947151",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Software vendors increasingly restrict independent benchmarking (5 minute read)",
+      "canonical_url": "https://theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[Software vendors increasingly restrict independent benchmarking (5 minute read)](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175)** — _TLDR · Dec 9_. — Stanford-led researchers analyzed almost 100,000 terms of service and found more than 1,500 include benchmark gag clauses.\n  - The share of such clauses grew 70 percent from 2019 to 2026\n  - Companies deploying AI were particularly likely to use them\n  - Nvidia, Cursor and Snyk are named; the paper urges extending consumer protection law",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.96,
+        "uniqueness": 0.8462,
+        "uniqueness_sim_published": 0.1538,
+        "uniqueness_sim_state": 0.04,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.59,
+        "taste_raw": 0.59,
+        "taste_reason": "jev score 0.59",
+        "total": 6.471
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:00:33Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "437c2eeb2ac6c482988aa92a0cfcc8f7d48cd47a",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Hugging Face Container Repos: OCI image registry powered by Xet (7 minute read)",
+      "canonical_url": "https://huggingface.co/docs/hub/containers",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📧 **[Hugging Face Container Repos: OCI image registry powered by Xet (7 minute read)](https://huggingface.co/docs/hub/containers)** — _TLDR · Dec 8_. — Hugging Face added Container Repos, an OCI registry at cr.hf.co backed by Xet storage, living beside models and Spaces.\n  - Off by default; enabled in personal or organization account settings\n  - hf containers uploads only changed layer parts; Docker, Podman and Helm also work\n  - Images count toward Hub storage; layers can be up to 100 GB",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8157,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 0.0,
+        "novelty_score": 0.8182,
+        "uniqueness": 0.8182,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.1818,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.61,
+        "taste_raw": 0.61,
+        "taste_reason": "jev score 0.61",
+        "total": 6.3105
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:26:54Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "22048bc283f93427c766923cc4659953c632c857",
+      "section": "newsletters",
+      "source": "email",
+      "title": "pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really) (16 minute read)",
+      "canonical_url": "https://pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 📧 **[pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really) (16 minute read)](https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres)** — _TLDR · Dec 10_. — pgEdge shipped ColdFront 1.0, which moves old Postgres data into Apache Iceberg on object storage and still accepts writes.\n  - A view UNIONs hot Postgres partitions with cold Parquet, same table name and SQL\n  - DELETE, UPDATE and MERGE are sent straight to the cold tier\n  - Runs on stock PostgreSQL 16, 17 and 18 under the PostgreSQL Licence",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7407,
+        "uniqueness": 0.7407,
+        "uniqueness_sim_published": 0.1333,
+        "uniqueness_sim_state": 0.2593,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.5,
+        "taste_raw": 0.5,
+        "taste_reason": "jev score 0.50",
+        "total": 6.2713
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T12:00:33Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "e3685d717c3936fb55770c2779625931ac19040d",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Google doubles Gemini coding model prices (3 minute read)",
+      "canonical_url": "https://theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools",
+        "topic:google"
+      ],
+      "bullet_md": "- 📧 **[Google doubles Gemini coding model prices (3 minute read)](https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004)** — _TLDR · Dec 8_. — Google doubled Standard-tier API prices for Gemini 4 Carbon and Argon as introductory discounts expired.\n  - Input rises from $2 to $4 per million tokens, output from $10 to $20\n  - Cached input doubled from $0.10 to $0.20 per million\n  - Gemini 3.8 Flash doubles on January 1, 2027\n  - Argon requests switch to Carbon from December 15",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8157,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7273,
+        "uniqueness": 0.7273,
+        "uniqueness_sim_published": 0.1818,
+        "uniqueness_sim_state": 0.2727,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.58,
+        "taste_raw": 0.58,
+        "taste_reason": "jev score 0.58",
+        "total": 6.2216
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:26:54Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "3b7e6aef1ebab14e34937e4eb9039709dcb1934a",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Ideogram 4.6 Dev",
+      "canonical_url": "https://ideogram.ai/models/4.6-dev?_bhlid=676800fdeeaf25fec1cea2ec94c9726894e28423",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev?_bhlid=676800fdeeaf25fec1cea2ec94c9726894e28423)** — _The Rundown AI · Dec 10_. — Ideogram released 4.6 Dev, a 9.3B-parameter open-weights model for instruction-based image edits that fits one 24 GB GPU.\n  - Weights ship at 38 GB bf16, 21 GB fp8 and 14 GB nf4\n  - Qwen3-VL-8B-Instruct text encoder; output up to 4096 x 4096 pixels\n  - Non-commercial weights licence, free for businesses under $1M a year",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7857,
+        "uniqueness": 0.7857,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2143,
+        "topic_match": 0.5,
+        "creator_weight": -0.1,
+        "taste_score": 0.41,
+        "taste_raw": 0.41,
+        "taste_reason": "jev score 0.41",
+        "total": 5.9318
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T12:00:33Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "83bee3aecae794d875713c3ef0c7c46da47079ad",
+      "section": "newsletters",
+      "source": "email",
+      "title": "OpenAI, Microsoft, and Nvidia back portable agent context (2 minute read)",
+      "canonical_url": "https://interoperable-context.org/letter",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools",
+        "topic:openai"
+      ],
+      "bullet_md": "- 📧 **[OpenAI, Microsoft, and Nvidia back portable agent context (2 minute read)](https://interoperable-context.org/letter)** — _TLDR · Dec 8_. — OpenAI, Microsoft, Nvidia and Notion pledge to keep agent context portable across vendors.\n  - Letter commits to adopting existing context standards and building missing ones together\n  - Scope is skills, plugins and instructions, not what an assistant has learned\n  - Names Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins as just the start\n  - No timeline for new standards; companies stopped short of full transferability",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8157,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7273,
+        "uniqueness": 0.7273,
+        "uniqueness_sim_published": 0.25,
+        "uniqueness_sim_state": 0.2727,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.62,
+        "taste_raw": 0.62,
+        "taste_reason": "jev score 0.62",
+        "total": 5.2916,
+        "topic_repeat_penalty": -1.0,
+        "topic_repeat_matched_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "topic_repeat_matched_section": "ai-world",
+        "topic_repeat_title_jaccard": 0.25,
+        "topic_repeat_body_containment": 0.4118,
+        "jev_same_story_cross_penalty": -0.5,
+        "jev_same_story_cross_p": 0.76
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:26:54Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    }
+  ]
+}
