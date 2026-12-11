@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-10 -->
+<!-- Last updated: 2026-12-11 -->
 
 # State of AI
 
@@ -16,7 +16,7 @@
 | Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-03)_ |
 | Anthropic | Claude Opus 5.5 | 2026-09-23 | Matches Fable 5.1, ~40% cheaper than Opus 5 at $4/$20/M; AA 58, behind Fable 5.2's 65; Sonnet 5.5 shipped 09-29 at $2/$10/M, Terminal-Bench 4.0 70.6 _(as of 2026-12-03)_ |
 | OpenAI | GPT-6.2 Astra | 2026-11-18 | 20% below GPT-6: $8/$40/M, $0.40 cached; +5.5 on Agents' Last Exam vs Fable 5.2 at 5% of the cost; first OpenAI model rated High on self-improvement _(as of 2026-12-10)_ |
-| Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-11-19)_ |
+| Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-12-11)_ |
 | Google | Gemini 4 Carbon | 2026-10-29 | GA; AA 59; MathArena 85.4% vs Fable 5.2 82.8%; $2/$10 intro, $4/$20 from 12-01 _(as of 2026-12-08)_ |
 | Google | Gemini 4 Hydrogen | 2026-11-13 | Replaces 3.8 Flash; AA 51 vs Argon's 50; $1.50/$7.50/M; Terminal-Bench 4.1 57% from 18.2% _(as of 2026-12-07)_ |
 | Alibaba | Qwen4-Max | 2026-11-17 | 2.4T MoE, 71B active; AA 43; 1M ctx; $1.50/$4.50/M _(as of 2026-12-09)_ |
@@ -42,11 +42,11 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.341: customHeadersHelper adds gateway token headers; default-mode sessions manual _(as of 2026-12-10)_ |
+| Claude Code | Anthropic | v2.1.345: `p` in /workflows resumes stopped runs; npm install Node 18/20 fix _(as of 2026-12-11)_ |
 | Codex CLI | OpenAI | v0.175.0 adds `codex exec --cloud` scripted Cloud runs and a worktree-wide `/diff`; drops `codex cloud` _(as of 2026-12-09)_ |
 | OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.8.0, Cline 4.1.27, Qwen Code 0.29.4, OpenHands 1.49.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.122-0, OpenClaw 2026.11.7; JetBrains Air 2026.3 _(as of 2026-12-06)_ |
+| Also current | various | Pi 1.8.0, Cline 4.1.27, Qwen Code 0.29.7, OpenHands 1.49.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.124-0, OpenClaw 2026.12.4; JetBrains Air 2026.3 _(as of 2026-12-11)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
