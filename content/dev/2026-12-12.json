@@ -1,0 +1,1558 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T13:11:37+00:00",
+  "candidate_count": 40,
+  "researched_count": 40,
+  "published_count": 18,
+  "section_limits": {
+    "claude-code": 3,
+    "ai-world": 5,
+    "youtube": 3,
+    "reddit": 5,
+    "community": 5,
+    "newsletters": 3
+  },
+  "candidate_multiplier": 2,
+  "items": [
+    {
+      "id": "8f7a1e393d58db148678606f80464ec93b6ae263",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "Building a RAG Pipeline for Semantic Code Search: A Developer Diary and Field Notes",
+      "canonical_url": "https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:dev-tools",
+        "topic:research"
+      ],
+      "bullet_md": "- 🛠 **[Building a RAG Pipeline for Semantic Code Search: A Developer Diary and Field Notes](https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2/)** — _JetBrains AI blog_. — Air Context can now install itself into Claude Code: `jbcontext setup-agent --agent claude --auto` writes semantic-search guidance into `CLAUDE.md`.\n  - Prefetch hook writes up to three search queries before the first turn\n  - Codex and Junie get `AGENTS.md`; only Claude Code gets the prefetch hook\n  - Across SWE-bench-style and Q&A runs: turns down 68%, latency 59%, cost 48%",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7867,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.6304,
+        "uniqueness": 0.6304,
+        "uniqueness_sim_published": 0.0769,
+        "uniqueness_sim_state": 0.3696,
+        "topic_match": 0.8,
+        "taste_score": 0.84,
+        "taste_raw": 0.84,
+        "taste_reason": "jev score 0.84",
+        "non_release_bonus": 1.0,
+        "total": 7.8089
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-11T12:44:03Z"
+    },
+    {
+      "id": "53ea7966c36b1dd883b06e86c4fb46fa4fe928e4",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "v2.1.346",
+      "canonical_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🛠 **[v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)** — _Claude Code releases_. — v2.1.346 adds `sandbox.allowNewRepositories` for macOS so sandboxed commands can clone or create git repos.\n  - `claude plugin uninstall` now warns when plugin options or secrets may not have been deleted\n  - `OTEL_LOG_SYSTEM_PROMPTS` puts custom and appended system prompts on trace spans, off by default\n  - Spans gain `error.type` and failed turns get status error, so dashboards counting errors may shift",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8462,
+        "uniqueness": 0.8462,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1538,
+        "topic_match": 0.7,
+        "creator_weight": 1.0,
+        "taste_score": 0.65,
+        "taste_raw": 0.65,
+        "taste_reason": "jev score 0.65",
+        "total": 7.676
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "9b95591301a431cdc99f7fa7dffe505aa519a1e8",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "0.177.3",
+      "canonical_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:dev-tools",
+        "topic:google",
+        "topic:openai"
+      ],
+      "bullet_md": "- 🛠 **[0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3)** — _Codex releases_. — Codex 0.177.3 makes GPT-6.3 Astra the default model in its bundled catalog.\n  - `gpt-6.3-astra` is also available through Amazon Bedrock and Google Vertex AI\n  - PR #67276 puts it at top priority on both cloud providers\n  - Unsupported Persistent reasoning options are hidden on Bedrock and Vertex; Fast mode on Vertex",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8519,
+        "uniqueness": 0.8519,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1481,
+        "topic_match": 0.8,
+        "creator_weight": 0.7,
+        "taste_score": 0.67,
+        "taste_raw": 0.67,
+        "taste_reason": "jev score 0.67",
+        "patch_release_penalty": -1.0,
+        "total": 7.0133
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "dfb0a2e1a4a0644ee719f0b2317adcdf5f3b7955",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "v1.10.0",
+      "canonical_url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:agents",
+        "topic:dev-tools",
+        "topic:openai",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🛠 **[v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)** — _Pi releases_. — Pi v1.10.0 adds GPT-6.3 Astra and reads thinking levels from the llama.cpp chat template.\n  - Astra is on the `openai` and `openai-codex` providers; effort `none` and `minimal` are rejected\n  - Qwen3.8 offers `low`, `medium` and `xhigh` through `/thinking`\n  - A 50,000-line transcript frame now renders in about 8 ms, down from 57 ms\n  - Breaking: `codemode` `reachesTools` returns no tools; use `pi.registerPendingNamespace()`",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7097,
+        "uniqueness": 0.7097,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2903,
+        "topic_match": 0.8,
+        "taste_score": 0.49,
+        "taste_raw": 0.49,
+        "taste_reason": "jev score 0.49",
+        "total": 6.4414
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "f3e28b6dac268205acc46918251e7172b0c731f9",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "Hermes Agent canary canary.20261210T065530Z-v1.0.0",
+      "canonical_url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:agents",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 🛠 **[Hermes Agent canary canary.20261210T065530Z-v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0)** — _Hermes Agent releases_. — Hermes Agent's December 10 canary adds Stable, Canary or Main channel selection for the webapp and remote hosts.\n  - Desktop migrates off source installs and upgrades Stable bundles in place (HACORE-860)\n  - Plugins validate explicit install capability consent before activation\n  - DMG and MSIX bundles for macOS arm64 and Windows x64/arm64; install-and-chat smokes passed on all three",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7653,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7778,
+        "uniqueness": 0.7778,
+        "uniqueness_sim_published": 0.2,
+        "uniqueness_sim_state": 0.2222,
+        "topic_match": 0.8,
+        "creator_weight": 0.2,
+        "taste_score": 0.48,
+        "taste_raw": 0.48,
+        "taste_reason": "jev score 0.48",
+        "total": 6.4164
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "55d3a3c9bd680a75ab0b6f74ca1fc3380c4b7614",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "openclaw 2026.12.10",
+      "canonical_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:agents",
+        "topic:dev-tools",
+        "topic:openai"
+      ],
+      "bullet_md": "- 🛠 **[openclaw 2026.12.10](https://github.com/openclaw/openclaw/releases/tag/v2026.12.10)** — _OpenClaw releases_. — openclaw 2026.12.10 ships Codex app-server 0.177.3, so GPT-6.3 Astra stops failing with a \"needs a newer Codex\" error.\n  - /think persistent gives Astra one 24-hour deadline across tool calls, compaction and replay\n  - Astra starts at 272K context, switchable to 1M, with XHigh and Max reasoning\n  - Ultrafast is no longer offered or sent when the model or account lacks it",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7353,
+        "uniqueness": 0.7353,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2647,
+        "topic_match": 0.8,
+        "creator_weight": 0.0,
+        "taste_score": 0.45,
+        "taste_raw": 0.45,
+        "taste_reason": "jev score 0.45",
+        "patch_release_penalty": -1.0,
+        "total": 5.8816
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "1ff8d035b81562d2ebc4c00d69f58964f7d1b36e",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "v1.51.0",
+      "canonical_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:agents"
+      ],
+      "bullet_md": "- 🛠 **[v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)** — _OpenHands releases_. — Turns an existing OpenHands conversation into a project, or starts a new project from one.\n  - Fixes checklist server persistence\n  - ACP auth errors now link to Cloud agent settings when locked to Cloud\n  - New and Edit project dialogs now fit on a phone",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.4244,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.88,
+        "uniqueness": 0.88,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.12,
+        "topic_match": 0.5,
+        "creator_weight": -0.3,
+        "taste_score": 0.47,
+        "taste_raw": 0.47,
+        "taste_reason": "jev score 0.47",
+        "total": 5.2989
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "034d249c0836a2398a2839bebd51a1540ba56b5f",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "canonical_url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:claude-code",
+        "topic:industry",
+        "topic:openai"
+      ],
+      "bullet_md": "- 📰 **[OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode](https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/)** — _The Decoder_. — OpenAI's GPT-6.3 Astra skips transcription and frame extraction, reading sound and video directly, and can work unattended past a day.\n  - Scores 64 on Artificial Analysis against Claude Fable 5.2 at 65, but at $6.13 a task\n  - Persistent mode lifts open math problems solved from 67.3 percent to 78.5 percent\n  - Hallucination rate climbs five points to 64 percent, above Fable's 59 percent",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.6842,
+        "uniqueness": 0.6842,
+        "uniqueness_sim_published": 0.1333,
+        "uniqueness_sim_state": 0.3158,
+        "topic_match": 0.7,
+        "creator_weight": 0.25,
+        "taste_score": 0.59,
+        "taste_raw": 0.59,
+        "taste_reason": "jev score 0.59",
+        "story_heat": 0.8314,
+        "story_sources": 4,
+        "total": 6.6297,
+        "domain_saturation_penalty": -0.75
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "91a47f99934d72183dd865e85f82067c5607e56a",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "canonical_url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:google",
+        "topic:industry",
+        "topic:research"
+      ],
+      "bullet_md": "- 📰 **[Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/)** — _The Decoder_. — Google replaced both Gemini 3.5 Transcribe models, and the streaming one now ranks third on Artificial Analysis.\n  - Streaming word error rate 2.6%; batch 2.2%, down from 2.6%\n  - Live 1 handles 8kHz phone audio; batch 1 takes 8-hour recordings\n  - Both accept up to 1,000 custom terms; Transcribe 1 separates 8 speakers\n  - Already powering YouTube automatic captions, including Shorts",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8744,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8409,
+        "uniqueness": 0.8409,
+        "uniqueness_sim_published": 0.1538,
+        "uniqueness_sim_state": 0.1591,
+        "topic_match": 0.5,
+        "creator_weight": 0.25,
+        "taste_score": 0.6,
+        "taste_raw": 0.6,
+        "taste_reason": "jev score 0.60",
+        "story_heat": 0.8336,
+        "story_sources": 5,
+        "total": 6.386,
+        "domain_saturation_penalty": -0.75
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-11T12:44:03Z",
+      "last_seen_at": "2026-12-11T12:44:03Z"
+    },
+    {
+      "id": "5355003ce5c8d59d22a806638f3ad8fc84ac6ff2",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "canonical_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:research"
+      ],
+      "bullet_md": "- 📝 **[[AINews] TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-style-02ee96225573512b/)** — _Latent Space (swyx)_. — The TRACE Act splits the burden: uploaders of open weights prove identity, downloaders just hand over contact details.\n  - Uploading a covered model needs government ID; downloading needs name, country, affiliation, verified email and phone\n  - Pulling the weights from the command line counts\n  - Fines reach $50,000 for platforms and $10,000 for users",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8,
+        "uniqueness": 0.8,
+        "uniqueness_sim_published": 0.0769,
+        "uniqueness_sim_state": 0.2,
+        "topic_match": 0.5,
+        "creator_weight": 0.5,
+        "taste_score": 0.46,
+        "taste_raw": 0.46,
+        "taste_reason": "jev score 0.46",
+        "total": 6.125,
+        "domain_saturation_penalty": -0.5
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "34bd10baf40b7da1e7c6db17e8da2c4517a1aaf3",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "canonical_url": "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)** — _The Verge AI_. — Nvidia wants to keep owning the AI systems it ships to regional cloud providers, leasing them instead of selling.\n  - Vera Rubin, already in volume production, goes only under this framework\n  - Physical inspections and Fleet Intelligence verify each GPU's identity and location\n  - Providers must disclose end users and obtain Commerce licences first\n  - Huang says Megaspeed could not have resold systems it did not own",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8789,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.871,
+        "uniqueness": 0.871,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.129,
+        "topic_match": 0.2,
+        "creator_weight": -0.1,
+        "taste_score": 0.5,
+        "taste_raw": 0.5,
+        "taste_reason": "jev score 0.50",
+        "story_heat": 0.2264,
+        "story_sources": 2,
+        "total": 5.6221,
+        "domain_saturation_penalty": -0.25
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-11T12:44:03Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "77e51cc4a09ceccdecdbceba0c6fd3eedfcbe280",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "canonical_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:claude-code",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)** — _TechCrunch AI_. — Nscale has paused its 8-gigawatt West Virginia campus built for Anthropic, the first visible crack in the AI buildout.\n  - Managed ramp-down at Monarch Compute Campus while it chases project financing\n  - Anthropic had agreed to spend up to $45 billion on chips hosted there\n  - Nscale hopes to close new financing in Q1; pause may stretch into 2027",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8247,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7895,
+        "uniqueness": 0.7895,
+        "uniqueness_sim_published": 0.1333,
+        "uniqueness_sim_state": 0.2105,
+        "topic_match": 0.7,
+        "taste_score": 0.43,
+        "taste_raw": 0.43,
+        "taste_reason": "jev score 0.43",
+        "total": 5.593,
+        "domain_saturation_penalty": -0.5
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-11T12:44:03Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "a89af57cf2dda5b628f69036190afd13f9022a2f",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "New updates to SynthID Detector",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:google"
+      ],
+      "bullet_md": "- 🔵 **[New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)** — _Google AI blog_. — Google's watermark checker now also reads C2PA provenance, so one upload shows who made a file and what changed.\n  - Covers images, video and audio, plus partner watermarks from OpenAI, NVIDIA, Apple, HeyGen\n  - Google Cloud's Verify AI API is now generally available for images\n  - An empty result does not prove a human made the file",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8417,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8293,
+        "uniqueness": 0.8293,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1707,
+        "topic_match": -0.1,
+        "taste_score": 0.56,
+        "taste_raw": 0.56,
+        "taste_reason": "jev score 0.56",
+        "total": 5.5534
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-11T12:44:03Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "1fc4baac72c3af3a288b74c3ebb3a20ef7d30ec6",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "canonical_url": "https://technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)** — _MIT Tech Review AI_. — Niantic Spatial, the Pokémon Go spinout, unveiled Vega, which turns photos and sensor data into current 3D maps for machines.\n  - A minute of 360-degree video becomes a scene 25 times faster\n  - Built San Francisco from aerial and street imagery over a weekend\n  - Places a photo in its map to within 17 centimeters on average",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.4417,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.814,
+        "uniqueness": 0.814,
+        "uniqueness_sim_published": 0.0909,
+        "uniqueness_sim_state": 0.186,
+        "topic_match": 0.2,
+        "taste_score": 0.62,
+        "taste_raw": 0.62,
+        "taste_reason": "jev score 0.62",
+        "total": 5.5523
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "31333bd81bd680c654ecf4f69e292d92b6feeb22",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "canonical_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)** — _TechCrunch AI_. — Nvidia's delayed 10-Q lists 11 risk warnings, up from three, and now admits problems instead of warning of them.\n  - Exports cited over 80 times; fines called potentially material\n  - New licences for Brazil, Indonesia, Malaysia, Singapore, Thailand\n  - $118 billion of neocloud guarantees it may be forced to buy\n  - H200 China sales brought $2.4 billion, plus a $0.4 billion charge",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7053,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8478,
+        "uniqueness": 0.8478,
+        "uniqueness_sim_published": 0.0909,
+        "uniqueness_sim_state": 0.1522,
+        "topic_match": 0.2,
+        "taste_score": 0.72,
+        "taste_raw": 0.72,
+        "taste_reason": "jev score 0.72",
+        "total": 5.5044,
+        "domain_saturation_penalty": -0.5
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-11T12:44:03Z"
+    },
+    {
+      "id": "e76431827bf285bad09ae573485af7883f9380b9",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "How much water and electricity does AI use?",
+      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:dev-tools",
+        "topic:openai"
+      ],
+      "bullet_md": "- 🟢 **[How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)** — _OpenAI blog_. — OpenAI's own numbers put a median ChatGPT query at 0.33 watt-hours and 0.002 millilitres of data-centre water.\n  - Average query: 2.9 watt-hours, a little over two minutes of TV\n  - Average data-centre water: 0.97 millilitres, about a fifth of a teaspoon\n  - Sample covers just over a quarter of its inference capacity; training excluded",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.575,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7778,
+        "uniqueness": 0.7778,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2222,
+        "topic_match": 0.8,
+        "creator_weight": 0.15,
+        "taste_score": 0.51,
+        "taste_raw": 0.51,
+        "taste_reason": "jev score 0.51",
+        "total": 5.4786,
+        "domain_saturation_penalty": -0.25,
+        "jev_same_story_cross_penalty": -0.5,
+        "jev_same_story_cross_p": 0.76
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "fb9a7c04cef91eea6862784f1ea5121f604fd39e",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Anthropic tests giving Claude agents their own credentials",
+      "canonical_url": "https://helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:agents",
+        "topic:claude-code",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Anthropic tests giving Claude agents their own credentials](https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/)** — _Help Net Security AI_. — Anthropic wants agents off shared API keys: each gets its own short-lived OAuth grant, traceable and revocable per deployment.\n  - Public beta in Claude Tag, private beta in Claude Managed Agents\n  - Datadog and PostHog accept grants in their MCP servers; Okta is building support\n  - Draft filed with the IETF alongside Okta, OpenAI and Ping Identity\n  - CVS Health uses it to wire agents to internal MCP servers",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.5924,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8261,
+        "uniqueness": 0.7,
+        "uniqueness_sim_published": 0.3,
+        "uniqueness_sim_state": 0.1739,
+        "topic_match": 0.7,
+        "taste_score": 0.77,
+        "taste_raw": 0.77,
+        "taste_reason": "jev score 0.77",
+        "total": 5.4199,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:59:30Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "f72e3419f0d499baa2eabbf387da1b131f321a57",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+      "canonical_url": "https://helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:agents",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[$10 million+ losses more common at firms hit by both AI agent and identity incidents](https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/)** — _Help Net Security AI_. — Nearly 80% of firms need an hour or more to revoke a compromised agent, or cannot revoke it at all, RSA's survey finds.\n  - At 40.7% of organizations, an agent has already caused an incident\n  - More than half deploy agents faster than they can secure them\n  - Only 33.1% have named owners for most of their agents\n  - Add an identity incident and $10 million+ losses get three times likelier",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.946,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8621,
+        "uniqueness": 0.8621,
+        "uniqueness_sim_published": 0.1,
+        "uniqueness_sim_state": 0.1379,
+        "topic_match": 0.5,
+        "taste_score": 0.6,
+        "taste_raw": 0.6,
+        "taste_reason": "jev score 0.60",
+        "total": 5.3408,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-11T12:44:03Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Reconstructing molecular structures with AI",
+      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:openai"
+      ],
+      "bullet_md": "- 🟢 **[Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)** — _OpenAI blog_. — GPT-6.2 Astra ran cryo-EM analysis end to end, matching expert maps on three standard proteins without RELION or Coot.\n  - Within 0.1 Å of deposited resolution: 1.50 Å apoferritin, 1.76 Å β-galactosidase, 2.03 Å proteasome\n  - Backbone matched deposited structures in over 80% of complexes\n  - Wrote its own GPU-native software, finishing in hours not weeks",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7667,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.84,
+        "uniqueness": 0.84,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.16,
+        "topic_match": 0.0,
+        "creator_weight": 0.15,
+        "taste_score": 0.45,
+        "taste_raw": 0.45,
+        "taste_reason": "jev score 0.45",
+        "total": 5.2902,
+        "domain_saturation_penalty": -0.25
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-11T12:44:03Z",
+      "last_seen_at": "2026-12-11T12:44:03Z"
+    },
+    {
+      "id": "5356b7cf09b61cde9f0d2f25a8d8aec0ec3523f2",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "canonical_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:google"
+      ],
+      "bullet_md": "- 🔵 **[Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)** — _Google AI blog_. — Nano Banana 3, Google's best image model yet, is now rolling out inside Search worldwide.\n  - Ask Search to create an image, or upload one to edit\n  - Also reachable through AI Mode's plus menu and Lens' Create option\n  - Adds transparent backgrounds, better character consistency and instruction following",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.4417,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8333,
+        "uniqueness": 0.8333,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.1667,
+        "topic_match": -0.1,
+        "taste_score": 0.26,
+        "taste_raw": 0.26,
+        "taste_reason": "jev score 0.26",
+        "total": 4.63
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:25:59Z",
+      "last_seen_at": "2026-12-10T11:59:30Z"
+    },
+    {
+      "id": "59395244f1cda870b3486da011670d573bf9399c",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+      "canonical_url": "https://youtube.com/watch?v=-ZQHi-OiED0",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:research"
+      ],
+      "bullet_md": "- 🎥 [Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer](https://www.youtube.com/watch?v=-ZQHi-OiED0) — **AI Engineer** (52m32s). — Agent output outpaces the human review budget, so Lucas Meijer optimises the operator instead of the model.\n  - A static follow-up prompt makes the agent simplify its work and delete leftovers\n  - Every review finding must ship with proof, such as an integration test, a user can hit\n  - Also covers LPlan, planning decisions first, remote iOS testing and narrated bug reports\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=-ZQHi-OiED0\"><img src=\"https://img.youtube.com/vi/-ZQHi-OiED0/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8571,
+        "uniqueness": 0.8571,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1429,
+        "topic_match": 0.5,
+        "creator_weight": 0.2,
+        "taste_score": 0.53,
+        "taste_raw": 0.53,
+        "taste_reason": "jev score 0.53",
+        "attention": 1.0,
+        "total": 6.4703
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:44:51Z",
+      "last_seen_at": "2026-12-12T12:44:51Z"
+    },
+    {
+      "id": "86cef22e6b72002a7506779e1786107339f47dfb",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "How to Connect Local AI Coding Agents to Custom MCP Servers (Full Tutorial)",
+      "canonical_url": "https://youtube.com/watch?v=drPZDMibXIM",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [How to Connect Local AI Coding Agents to Custom MCP Servers (Full Tutorial)](https://youtube.com/watch?v=drPZDMibXIM) — **Enkay Studio ** (13m01s). — Build a TypeScript MCP server with two custom tools and wire it into Claude Code — for agents that need files or services beyond the repo.\n  - Registers search_notes and search_files through the official MCP SDK\n  - Covers how hosts, clients and servers communicate when a tool is called\n  - Also shows locking down file access and testing real tool calls\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=drPZDMibXIM\"><img src=\"https://img.youtube.com/vi/drPZDMibXIM/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.74,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7736,
+        "uniqueness": 0.7736,
+        "uniqueness_sim_published": 0.2143,
+        "uniqueness_sim_state": 0.2264,
+        "topic_match": 0.7,
+        "taste_score": 0.62,
+        "taste_raw": 0.62,
+        "taste_reason": "jev score 0.62",
+        "attention": 0.3467,
+        "total": 6.0078
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-11T12:35:12Z",
+      "last_seen_at": "2026-12-11T12:35:12Z"
+    },
+    {
+      "id": "236ad7d6a3a2d84338978d075aae1b5c38c44008",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "How to Build a Self-Hosted Software Factory for Coding Agents | Render × Pydantic",
+      "canonical_url": "https://youtube.com/watch?v=R6xVt_dP2EM",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents"
+      ],
+      "bullet_md": "- 🎥 [How to Build a Self-Hosted Software Factory for Coding Agents | Render × Pydantic](https://youtube.com/watch?v=R6xVt_dP2EM) — **Render** (56m35s). — A GitHub-native agent pipeline that takes a labeled issue to a reviewed draft PR while code, credentials and compute stay yours.\n  - One Render Sandbox microVM per run, with the model key kept outside it\n  - Guardrails as code: one owner per issue, spend caps, humans approve specs\n  - factory:triage, factory:spec-approved and factory:autopilot labels drive each stage\n  - Logfire traces every agent run, tool call and LLM cost\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=R6xVt_dP2EM\"><img src=\"https://img.youtube.com/vi/R6xVt_dP2EM/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8667,
+        "uniqueness": 0.8,
+        "uniqueness_sim_published": 0.2,
+        "uniqueness_sim_state": 0.1333,
+        "topic_match": 0.5,
+        "taste_score": 0.53,
+        "taste_raw": 0.53,
+        "taste_reason": "jev score 0.53",
+        "attention": 0.5061,
+        "total": 6.0006
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:44:51Z",
+      "last_seen_at": "2026-12-12T12:44:51Z"
+    },
+    {
+      "id": "b29ffefa12d914c5d0ca5dec8baa1a8eec50e26c",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "The Nationalization of AI",
+      "canonical_url": "https://youtube.com/watch?v=-Tc0BbYePl8",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [The Nationalization of AI](https://youtube.com/watch?v=-Tc0BbYePl8) — **The AI Daily Brief: Artificial Intelligence News** (22m56s). — How Washington gained a say in which research US labs do and when models ship — the quiet nationalization.\n  - NSA reportedly asked OpenAI and Anthropic to limit cryptography work to small teams\n  - Government now shapes release timing and who inside the labs may do the work\n  - Headlines: Nano Banana 3, Meta's Muse Ember 1.1, new Megaspeed smuggling charges\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=-Tc0BbYePl8\"><img src=\"https://img.youtube.com/vi/-Tc0BbYePl8/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8594,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8723,
+        "uniqueness": 0.8723,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1277,
+        "topic_match": 0.7,
+        "creator_weight": -0.2,
+        "taste_score": 0.5,
+        "taste_raw": 0.5,
+        "taste_reason": "jev score 0.50",
+        "attention": 0.805,
+        "total": 5.9858
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-11T12:35:12Z",
+      "last_seen_at": "2026-12-12T12:44:51Z"
+    },
+    {
+      "id": "765380571c4ebfb0d0fb8be71ef3bca58b84a3cd",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "canonical_url": "https://youtube.com/watch?v=BsfkD3cw1fU",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:research"
+      ],
+      "bullet_md": "- 🎥 [NVIDIA's AI Just Made Game Physics Insanely Fast](https://www.youtube.com/watch?v=BsfkD3cw1fU) — **Two Minute Papers** (7m50s). — A learned solver that turns cloth simulation into fast iterative steps, with a WebGPU demo.\n  - 64.98 effective FPS on a two-layer outfit at 5 iterations, zero intersections\n  - VBD managed 12.12 at the same budget\n  - Trained in 98 minutes on one RTX 4090, on 15 garments and 56 motion clips\n  - Five iterations still failed on a breakdancing clip\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=BsfkD3cw1fU\"><img src=\"https://img.youtube.com/vi/BsfkD3cw1fU/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7781,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.9231,
+        "uniqueness": 0.9,
+        "uniqueness_sim_published": 0.1,
+        "uniqueness_sim_state": 0.0769,
+        "topic_match": 0.5,
+        "creator_weight": 0.2,
+        "taste_score": 0.5,
+        "taste_raw": 0.5,
+        "taste_reason": "jev score 0.50",
+        "attention": 0.9067,
+        "total": 5.6665,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.85
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:51:19Z",
+      "last_seen_at": "2026-12-11T12:35:12Z"
+    },
+    {
+      "id": "5220c30bca6fc9702fcacfd62c118a68950ccbb6",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Spec2Repo: Testing Coding Agents on Building Repos?",
+      "canonical_url": "https://youtube.com/watch?v=Em3LXfWfvjU",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:research"
+      ],
+      "bullet_md": "- 🎥 [Spec2Repo: Testing Coding Agents on Building Repos?](https://www.youtube.com/watch?v=Em3LXfWfvjU) — **AI Research Roundup** (3m32s). — What a from-scratch repo benchmark measures, and where agents actually fail it.\n  - 150 tasks across Python, TypeScript, Rust, Java and Go\n  - 16,597 hidden tests check 1,962 capabilities via the public interface\n  - 1,800 runs across six frontier models and two agent setups\n  - Failures cluster on integration tests and code that exists but is wrong\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=Em3LXfWfvjU\"><img src=\"https://img.youtube.com/vi/Em3LXfWfvjU/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9187,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8163,
+        "uniqueness": 0.6667,
+        "uniqueness_sim_published": 0.3333,
+        "uniqueness_sim_state": 0.1837,
+        "topic_match": 0.5,
+        "taste_score": 0.76,
+        "taste_raw": 0.76,
+        "taste_reason": "jev score 0.76",
+        "attention": 0.2999,
+        "total": 5.6653,
+        "jev_same_story_cross_penalty": -0.5,
+        "jev_same_story_cross_p": 0.88
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-11T12:35:12Z",
+      "last_seen_at": "2026-12-11T12:35:12Z"
+    },
+    {
+      "id": "ec48bf127f9769f544988593480cf547f4d192f3",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Google Just Solved AI Coding's Self-Review Problem?",
+      "canonical_url": "https://youtube.com/watch?v=DaKNvTaKo6U",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:dev-tools",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🎥 [Google Just Solved AI Coding's Self-Review Problem?](https://youtube.com/watch?v=DaKNvTaKo6U) — **Prompt Engineering** (14m10s). — Google's Elephant-Goldfish plugin splits planning from review so the reviewer never inherits the author's reasoning.\n  - Elephant plans a feature in one long session and writes a design doc\n  - Goldfish opens a fresh chat with zero memory, holding only the doc and its files\n  - Review runs comprehension, critic review, then readiness\n  - Works with Antigravity, Claude Code and Codex\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=DaKNvTaKo6U\"><img src=\"https://img.youtube.com/vi/DaKNvTaKo6U/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.871,
+        "uniqueness": 0.871,
+        "uniqueness_sim_published": 0.1,
+        "uniqueness_sim_state": 0.129,
+        "topic_match": 0.8,
+        "taste_score": 0.26,
+        "taste_raw": 0.26,
+        "taste_reason": "jev score 0.26",
+        "attention": 0.965,
+        "total": 5.5859,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.9
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-12T12:44:51Z",
+      "last_seen_at": "2026-12-12T12:44:51Z"
+    },
+    {
+      "id": "f3208134e1484b629399264c55d6fa285af1a881",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "AI Just Cracked Open Nvidia's Linux Driver #nvidia #gpu #ai",
+      "canonical_url": "https://youtube.com/watch?v=_Zk6W7Wc8JA",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents"
+      ],
+      "bullet_md": "- 🎥 [AI Just Cracked Open Nvidia's Linux Driver #nvidia #gpu #ai](https://youtube.com/watch?v=_Zk6W7Wc8JA) — **Better Stack** (2m19s). — AI agents reverse-engineered Nvidia's closed Linux driver and rebuilt it in Rust as nvdriver — handy if you want a GeForce card unlocked.\n  - On an RTX 3070 Ti, stock stopped at 12 video encodes; nvdriver ran all 16\n  - Eric Hartford's clean-room rebuild has already spawned a Windows port, nvdriver-windows\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=_Zk6W7Wc8JA\"><img src=\"https://img.youtube.com/vi/_Zk6W7Wc8JA/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8,
+        "uniqueness": 0.8,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.2,
+        "topic_match": 0.5,
+        "taste_score": 0.43,
+        "taste_raw": 0.43,
+        "taste_reason": "jev score 0.43",
+        "attention": 1.0,
+        "total": 5.5725,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.84
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-12T12:44:51Z",
+      "last_seen_at": "2026-12-12T12:44:51Z"
+    },
+    {
+      "id": "0dd2a9f2171334b59079ebab420b3678cde94299",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
+      "canonical_url": "https://youtube.com/watch?v=G1vNAkHrKIQ",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:google"
+      ],
+      "bullet_md": "- 🎥 [AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind](https://www.youtube.com/watch?v=G1vNAkHrKIQ) — **AI Engineer** (40m27s). — For anyone putting voice on an agent: keep the conversation live while a sandbox handles long jobs.\n  - Smart transcription returns the final order, dropping corrections and filler\n  - Live API streams audio, video and text over a stateful WebSocket\n  - Extended Thinking keeps native audio in front, a reasoning model behind\n  - Native audio wins fluidity; a cascade lets you inspect and swap each stage\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=G1vNAkHrKIQ\"><img src=\"https://img.youtube.com/vi/G1vNAkHrKIQ/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.6667,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8065,
+        "uniqueness": 0.8065,
+        "uniqueness_sim_published": 0.0625,
+        "uniqueness_sim_state": 0.1935,
+        "topic_match": -0.1,
+        "creator_weight": 0.2,
+        "taste_score": 0.56,
+        "taste_raw": 0.56,
+        "taste_reason": "jev score 0.56",
+        "attention": 0.792,
+        "total": 5.4653
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-10T11:51:19Z",
+      "last_seen_at": "2026-12-10T11:51:19Z"
+    },
+    {
+      "id": "eaae64db614ec155153ffb22c7298443ce116aa0",
+      "section": "community",
+      "source": "rss",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "canonical_url": "https://news.ycombinator.com/item?id=50864361",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:claude-code",
+        "topic:dev-tools",
+        "topic:research"
+      ],
+      "bullet_md": "- 📰 **[One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)** — _Hacker News (ai/llm/claude)_. — Hacker News user armcat proposes a 15-minute, single-prompt, fully procedural game as a model benchmark — bounded budget, no assets or dependencies — to dodge benchmaxxing; commenters split on whether it is a real benchmark.",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7857,
+        "uniqueness": 0.7857,
+        "uniqueness_sim_published": 0.0909,
+        "uniqueness_sim_state": 0.2143,
+        "topic_match": 0.8,
+        "creator_weight": 0.1,
+        "taste_score": 0.44,
+        "taste_raw": 0.44,
+        "taste_reason": "jev score 0.44",
+        "attention": 0.5417,
+        "total": 6.7551
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "736ec04c41408deba8ce6386ad47f7860a1240ab",
+      "section": "community",
+      "source": "rss",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "canonical_url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:research"
+      ],
+      "bullet_md": "- 📝 **[How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)** — _Ahead of AI (Sebastian Raschka)_. — Sebastian Raschka argues that US open-weight models wouldn't be this good without Chinese ones, and vice versa, tracing each shared architecture component, including RoPE and sliding-window attention, back to where it first appeared.",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 0.0,
+        "novelty_score": 0.9545,
+        "uniqueness": 0.8333,
+        "uniqueness_sim_published": 0.1667,
+        "uniqueness_sim_state": 0.0455,
+        "topic_match": 0.5,
+        "creator_weight": 0.4,
+        "taste_score": 0.36,
+        "taste_raw": 0.36,
+        "taste_reason": "jev score 0.36",
+        "total": 6.3633
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "6781bf611b516d06978ed0990fb0bb187c5bfb4d",
+      "section": "community",
+      "source": "rss",
+      "title": "California’s new AI bills have federal implications",
+      "canonical_url": "https://transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:claude-code",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📝 **[California’s new AI bills have federal implications](https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta)** — _Transformer News_. — Transformer Weekly argues that of the 16 California AI bills, the strongest one, SB 27 from state Sen. Josh Becker, would create a “pacing” regime far stronger than anything that could pass Congress; that would make states, not the federal government, AI's primary regulator.",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7895,
+        "uniqueness": 0.7895,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2105,
+        "topic_match": 0.7,
+        "creator_weight": 0.1,
+        "taste_score": 0.39,
+        "taste_raw": 0.39,
+        "taste_reason": "jev score 0.39",
+        "total": 6.2983
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "2acb719ee1ddb17c3139e1f3859d6363f6b0404b",
+      "section": "community",
+      "source": "bsky",
+      "title": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to…",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
+      "tags": [
+        "origin:bsky",
+        "section:community",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🦋 **[Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to…](https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24)** — _@simonwillison.net on Bluesky_. — Simon Willison's new datasette-llama-server plugin lets Datasette Agent drive local Qwen models through a llama.cpp subprocess.\n  - Demo runs Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB)\n  - The larger model also builds a custom dashboard with Datasette Apps\n  - All of it runs offline once the models are downloaded",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7086,
+        "origin_weight": 1.25,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7429,
+        "uniqueness": 0.7429,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2571,
+        "topic_match": 0.2,
+        "taste_score": 0.5,
+        "taste_raw": 0.5,
+        "taste_reason": "jev score 0.50",
+        "total": 5.3308
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:00:36Z",
+      "last_seen_at": "2026-12-11T12:44:57Z"
+    },
+    {
+      "id": "6049d945e9c9f00d6042650e033ccf3488699cca",
+      "section": "community",
+      "source": "rss",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "canonical_url": "https://huggingface.co/papers/2612.15230",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:research"
+      ],
+      "bullet_md": "- 🧪 **[Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://huggingface.co/papers/2612.15230)** — _HF Daily Papers_. — SearchEvo improves a search agent's harness at test time, editing retrieval, evidence memory, loop control and planning layers while the model weights stay frozen.\n  - Beats six external harnesses across model scales, up to +10.1 DRACO points\n  - Cuts tool calls by up to 6.9× and end-to-end cost by up to 57%\n  - Evolution on DRACO alone transfers zero-shot, up to 15.9 points better",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7241,
+        "uniqueness": 0.7241,
+        "uniqueness_sim_published": 0.1538,
+        "uniqueness_sim_state": 0.2759,
+        "topic_match": 0.5,
+        "creator_weight": 0.1,
+        "taste_score": 0.79,
+        "taste_raw": 0.79,
+        "taste_reason": "jev score 0.79",
+        "total": 4.6721,
+        "domain_saturation_penalty": -1.0,
+        "cooldown_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-12T12:52:18Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "86761cf8babbdff411f9784659ffdce7bdd51587",
+      "section": "community",
+      "source": "rss",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "canonical_url": "https://latent.space/p/lovable",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:agents",
+        "topic:research"
+      ],
+      "bullet_md": "- 📝 **[Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable/)** — _Latent Space (swyx)_. — Lovable CTO Fabian Hedin says 100 parallel agents can all pass the same task, so the real test is whether a customer pays.\n  - Its first multi-agent system made the product worse\n  - The team forks the computer along with the agent",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8822,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.84,
+        "uniqueness": 0.84,
+        "uniqueness_sim_published": 0.1111,
+        "uniqueness_sim_state": 0.16,
+        "topic_match": 0.5,
+        "creator_weight": 0.5,
+        "taste_score": 0.48,
+        "taste_raw": 0.48,
+        "taste_reason": "jev score 0.48",
+        "total": 4.5582,
+        "domain_saturation_penalty": -0.5,
+        "cooldown_penalty": -1.0,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.81
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-11T12:44:03Z",
+      "last_seen_at": "2026-12-12T12:52:18Z"
+    },
+    {
+      "id": "2a32423cbb4f68425716c28efa626001ca3cd505",
+      "section": "newsletters",
+      "source": "email",
+      "title": "U.S. Reps. Josh Gottheimer and John Moolenaar the TRACE Act, which would make Hugging Face, GitHub, and similar sites…",
+      "canonical_url": "https://semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use?_bhlid=9203ec52c45f0daed4227359e6cd4d81ca4c92e0",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[U.S. Reps. Josh Gottheimer and John Moolenaar the TRACE Act, which would make Hugging Face, GitHub, and similar sites…](https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use?_bhlid=9203ec52c45f0daed4227359e6cd4d81ca4c92e0)** — _The Rundown AI · Dec 11_. — The bipartisan TRACE Act would make Hugging Face, GitHub and similar hosts verify who uploads or downloads covered models.\n  - Covers AI models and hacking tools tied to China, Iran and North Korea\n  - Commerce writes the rules and sets the size and capability thresholds\n  - Fines up to $50,000 for platforms, $10,000 for user violations",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9929,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8367,
+        "uniqueness": 0.8367,
+        "uniqueness_sim_published": 0.0952,
+        "uniqueness_sim_state": 0.1633,
+        "topic_match": 0.5,
+        "creator_weight": -0.1,
+        "taste_score": 0.59,
+        "taste_raw": 0.59,
+        "taste_reason": "jev score 0.59",
+        "total": 6.2601
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-11T12:44:53Z",
+      "last_seen_at": "2026-12-12T12:52:45Z"
+    },
+    {
+      "id": "b30760ba0332ecc7e9d039a4214f9671663612ad",
+      "section": "newsletters",
+      "source": "email",
+      "title": "FLUX 3.1 Video",
+      "canonical_url": "https://bfl.ai/blog/flux-3-1-video?_bhlid=3f44dabe858505e591584d22b2edd2020dfdd4b9",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[FLUX 3.1 Video](https://bfl.ai/blog/flux-3-1-video?_bhlid=3f44dabe858505e591584d22b2edd2020dfdd4b9)** — _The Rundown AI · Dec 10_. — Black Forest Labs opened FLUX 3.1 Video on Dec 9, priced from $0.12 a second and built around references.\n  - Up to 8 images, clips and audio tracks in one request\n  - Clips run 5 to 20 seconds at up to 4K, audio always synced\n  - Drops multi-keyframe, continuation and draft mode, which stay on FLUX 3 Video",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.7925,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8824,
+        "uniqueness": 0.8824,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1176,
+        "topic_match": 0.5,
+        "creator_weight": -0.1,
+        "taste_score": 0.69,
+        "taste_raw": 0.69,
+        "taste_reason": "jev score 0.69",
+        "total": 6.253
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-10T12:00:33Z",
+      "last_seen_at": "2026-12-11T12:44:53Z"
+    },
+    {
+      "id": "e1aa0701c143e984f96b61b56f22893ef5f88133",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Alibaba’s Qwen Qwen-SVG, an AI model that writes images, animations, text, and audio as one file of code, letting users…",
+      "canonical_url": "https://qwen.ai/blog?id=qwen-svg&_bhlid=3df5b7b070d8bc873fae105a74bf56c5eec0cd69",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:opensource",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[Alibaba’s Qwen Qwen-SVG, an AI model that writes images, animations, text, and audio as one file of code, letting users…](https://qwen.ai/blog?id=qwen-svg&_bhlid=3df5b7b070d8bc873fae105a74bf56c5eec0cd69)** — _The Rundown AI · Dec 11_. — Alibaba's Qwen-SVG emits images, animation, text and audio as a single SVG file a browser can play.\n  - CodeImage, CodeVideo, CodeLanguage and CodeAudio each handle one modality\n  - One example reconstructs 73,168 audio samples from 107 lines of code\n  - Weights and inference code are not disclosed",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9929,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7568,
+        "uniqueness": 0.7568,
+        "uniqueness_sim_published": 0.0714,
+        "uniqueness_sim_state": 0.2432,
+        "topic_match": 0.5,
+        "creator_weight": -0.1,
+        "taste_score": 0.45,
+        "taste_raw": 0.45,
+        "taste_reason": "jev score 0.45",
+        "total": 5.9831
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-11T12:44:53Z",
+      "last_seen_at": "2026-12-12T12:52:45Z"
+    },
+    {
+      "id": "e3685d717c3936fb55770c2779625931ac19040d",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Google doubles Gemini coding model prices (3 minute read)",
+      "canonical_url": "https://theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools",
+        "topic:google"
+      ],
+      "bullet_md": "- 📧 **[Google doubles Gemini coding model prices (3 minute read)](https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004)** — _TLDR · Dec 8_. — Google doubled Standard-tier API prices for Gemini 4 Carbon and Argon as introductory discounts expired.\n  - Input rises from $2 to $4 per million tokens, output from $10 to $20\n  - Cached input doubled from $0.10 to $0.20 per million\n  - Gemini 3.8 Flash doubles on January 1, 2027\n  - Argon requests switch to Carbon from December 15",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.4157,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.6857,
+        "uniqueness": 0.6857,
+        "uniqueness_sim_published": 0.3,
+        "uniqueness_sim_state": 0.3143,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.66,
+        "taste_raw": 0.66,
+        "taste_reason": "jev score 0.66",
+        "total": 5.945
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-09T08:26:54Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    },
+    {
+      "id": "83bee3aecae794d875713c3ef0c7c46da47079ad",
+      "section": "newsletters",
+      "source": "email",
+      "title": "OpenAI, Microsoft, and Nvidia back portable agent context (2 minute read)",
+      "canonical_url": "https://interoperable-context.org/letter",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:dev-tools",
+        "topic:openai"
+      ],
+      "bullet_md": "- 📧 **[OpenAI, Microsoft, and Nvidia back portable agent context (2 minute read)](https://interoperable-context.org/letter)** — _TLDR · Dec 8_. — OpenAI, Microsoft, Nvidia and Notion pledge to keep agent context portable across vendors.\n  - Letter commits to adopting existing context standards and building missing ones together\n  - Scope is skills, plugins and instructions, not what an assistant has learned\n  - Names Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins as just the start\n  - No timeline for new standards; companies stopped short of full transferability",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.4157,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7442,
+        "uniqueness": 0.7442,
+        "uniqueness_sim_published": 0.25,
+        "uniqueness_sim_state": 0.2558,
+        "topic_match": 0.8,
+        "creator_weight": -0.2,
+        "taste_score": 0.63,
+        "taste_raw": 0.63,
+        "taste_reason": "jev score 0.63",
+        "total": 5.9159
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-09T08:26:54Z",
+      "last_seen_at": "2026-12-10T12:00:33Z"
+    }
+  ]
+}

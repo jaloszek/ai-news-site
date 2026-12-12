@@ -35,7 +35,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-09.html"><div class="cal-num">9</div><ul class="cal-highlights"><li>🛠 CC org-wide effort locking</li><li>✨ Ai2 SPECTER3 paper embeddings</li><li>💬 Apify CEO agents need wallets</li><li>🛠 Codex scripted Cloud runs</li><li>✨ OpenAI Codex vulnerability defense</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-10.html"><div class="cal-num">10</div><ul class="cal-highlights"><li>🛠 CC custom gateway headers</li><li>✨ Theta trained on network weights</li><li>💬 Anthropic-linked $1.2M to senators</li><li>🛠 OpenCode pools remote MCP</li><li>✨ US charges Nvidia GPU smugglers</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-11.html"><div class="cal-num">11</div><ul class="cal-highlights"><li>🛠 CC adds workflow resume</li><li>✨ Ai2 trains next Olmo on TPUs</li><li>💬 Gemini tops agent guard benchmark</li><li>🛠 Nx Console stole OAuth token</li><li>✨ Meta NVIDIA 4x faster pretraining</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">12</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-12.html"><div class="cal-num">12</div><ul class="cal-highlights"><li>🛠 CC sandbox allows new repos</li><li>✨ TRACE Act tracks open weights</li><li>💬 HN proposes 15-minute game bench</li><li>🛠 Air Context installs into CC</li><li>✨ Google ships Gemini Transcribe 1</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">13</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">14</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">15</div></div>
