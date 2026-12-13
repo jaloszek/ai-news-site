@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-12 -->
+<!-- Last updated: 2026-12-13 -->
 
 # State of AI
 
@@ -44,7 +44,7 @@
 | Codex CLI | OpenAI | v0.177.3: GPT-6.3 Astra is the bundled default, also served on Bedrock and Vertex AI; Persistent options hidden there _(as of 2026-12-12)_ |
 | OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.8.0, Cline 4.1.27, Qwen Code 0.29.7, OpenHands 1.49.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.124-0, OpenClaw 2026.12.4; JetBrains Air 2026.3 _(as of 2026-12-11)_ |
+| Also current | various | Pi 1.10.0, Cline 4.1.27, Qwen Code 0.29.7, OpenHands 1.54.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.124-0, OpenClaw 2026.12.4; JetBrains Air 2026.3 _(as of 2026-12-13)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
@@ -74,6 +74,6 @@
 
 - Jensen Huang reinstated as Nvidia CEO by a unanimous board vote 11 days after his Nov 11 resignation _(as of 2026-11-30)_
 - ChatGPT merges Chat and Work in December; Plus, Pro and Business share one ChatGPT-and-Codex token budget; Unlimited Instant exempt _(as of 2026-11-24)_
-- Anthropic IPO priced at $83, raising over $80B, the largest listing on record; seven co-founders each sell 3,378,378 shares, about $250M at the $74 midpoint _(as of 2026-11-21)_
+- Anthropic IPO priced at $83, raising over $80B, the largest listing on record; seven co-founders each sell 3,378,378 shares, about $250M at the $74 midpoint _(as of 2026-12-13)_
 - Claude plugins merge connectors and skills: 10,000+ tools on Free, Pro, Max and Ultra; Team/Enterprise coming _(as of 2026-11-26)_
 - TRACE Act would make Hugging Face and GitHub verify who uploads or downloads covered models; fines $50k platforms / $10k users _(as of 2026-12-12)_
