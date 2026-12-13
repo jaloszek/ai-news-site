@@ -1,0 +1,1167 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T10:56:02.782447+00:00",
+  "weights": {
+    "cross_score": 2.0,
+    "recency_decay": 1.0,
+    "origin_weight": 1.0,
+    "taste_score": 1.75,
+    "cooldown_penalty": 1.0,
+    "domain_saturation_penalty": 1.0,
+    "repick_bonus": 5.0,
+    "non_release_bonus": 1.0,
+    "patch_release_penalty": 0.5,
+    "has_concrete_fact": 0.0,
+    "novelty_score": 0.0,
+    "topic_match": 1.0,
+    "creator_weight": 1.0,
+    "uniqueness": 0.4,
+    "topic_importance": 1.25,
+    "fetch_fail_penalty": 1.0,
+    "ungrounded_penalty": 1.75,
+    "broken_newsletter_title_penalty": 2.0,
+    "topic_repeat_penalty": 0.5,
+    "story_heat": 0.75,
+    "attention": 0.5
+  },
+  "weights_overridden": [
+    "taste_score",
+    "topic_importance",
+    "ungrounded_penalty",
+    "uniqueness"
+  ],
+  "section_limits": {
+    "claude-code": 3,
+    "ai-world": 5,
+    "youtube": 3,
+    "reddit": 5,
+    "community": 5,
+    "newsletters": 3
+  },
+  "candidate_multiplier": 1,
+  "sections": {
+    "claude-code": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "dfb0a2e1a4a0644ee719f0b2317adcdf5f3b7955",
+          "title": "v1.10.0",
+          "canonical_url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+          "score": 6.3317,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.89,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7105,
+            "uniqueness": 0.7105,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.2895,
+            "topic_match": 0.8,
+            "taste_score": 0.49,
+            "taste_raw": 0.49,
+            "taste_reason": "jev score 0.49",
+            "total": 6.3317
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.89×1=0.89"
+        },
+        {
+          "rank": 2,
+          "id": "0400bc0c7abfc631faaec4d18e5fa2730773b6ad",
+          "title": "Hermes Agent canary canary.20261212T065149Z-v1.0.2",
+          "canonical_url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2",
+          "score": 6.1705,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9622,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8409,
+            "uniqueness": 0.8333,
+            "uniqueness_sim_published": 0.1667,
+            "uniqueness_sim_state": 0.1591,
+            "topic_match": 0.8,
+            "creator_weight": 0.2,
+            "taste_score": 0.5,
+            "taste_raw": 0.5,
+            "taste_reason": "jev score 0.50",
+            "patch_release_penalty": -1.0,
+            "total": 6.1705
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9622×1=0.9622; penalties: patch_release -1×0.5=-0.5"
+        },
+        {
+          "rank": 3,
+          "id": "ee04308f356385038dead3c5063c58f29b4c3082",
+          "title": "v1.54.0",
+          "canonical_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0",
+          "score": 6.1159,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.871,
+            "uniqueness": 0.871,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.129,
+            "topic_match": 0.5,
+            "creator_weight": -0.3,
+            "taste_score": 0.61,
+            "taste_raw": 0.61,
+            "taste_reason": "jev score 0.61",
+            "total": 6.1159
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.61×1.75=1.0675; penalties: creator_weight -0.3×1=-0.3"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "a386030270f220c001dcee694a886359ccf6f31a",
+          "title": "Release v0.29.10",
+          "canonical_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+          "score": 5.6785,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9446,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8409,
+            "uniqueness": 0.8409,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1591,
+            "topic_match": 0.8,
+            "creator_weight": -0.4,
+            "taste_score": 0.57,
+            "taste_raw": 0.57,
+            "taste_reason": "jev score 0.57",
+            "patch_release_penalty": -1.0,
+            "total": 5.6785
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.57×1.75=0.9975; penalties: patch_release -1×0.5=-0.5, creator_weight -0.4×1=-0.4",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "778880110b03a54cfccf3894d894f27252739fa1",
+          "title": "Qwen Code Desktop v0.29.9",
+          "reason": "title_dup_published",
+          "matched_title": "Qwen Code Desktop v0.29.0",
+          "jaccard": 1.0
+        },
+        {
+          "id": "7cb89990d2333437df1a765697bf26955e1dd046",
+          "title": "v1.9.0",
+          "reason": "creator_cap",
+          "creator_key": "Pi releases",
+          "cap": 1
+        },
+        {
+          "id": "5dc92f19f57143c31e5ac5a5dcc55677930ca8cc",
+          "title": "1.0.125-4",
+          "reason": "creator_cap",
+          "creator_key": "Copilot CLI releases",
+          "cap": 1
+        },
+        {
+          "id": "b8d662d2b8f0c2d3ee38e5416e58b7a7d2e17484",
+          "title": "Hermes Agent v1.0.2",
+          "reason": "creator_cap",
+          "creator_key": "Hermes Agent releases",
+          "cap": 1
+        },
+        {
+          "id": "da8ea6b77383017e9cb6aa00069c318d81428bf0",
+          "title": "v1.9.1",
+          "reason": "creator_cap",
+          "creator_key": "Pi releases",
+          "cap": 1
+        },
+        {
+          "id": "381b040dbe272d8010b14584e4a20fbc629ce6b8",
+          "title": "v1.53.0",
+          "reason": "creator_cap",
+          "creator_key": "OpenHands releases",
+          "cap": 1
+        },
+        {
+          "id": "491263717f56b9a504cb60480dd8be0ac460b4ac",
+          "title": "Release v0.29.8",
+          "reason": "creator_cap",
+          "creator_key": "Qwen Code releases",
+          "cap": 1
+        },
+        {
+          "id": "4d4bfc59b72862454906d007babc196e2e560ca1",
+          "title": "Release v0.29.9",
+          "reason": "creator_cap",
+          "creator_key": "Qwen Code releases",
+          "cap": 1
+        }
+      ]
+    },
+    "ai-world": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "c1f06581091989c27351ba35e694274420f0c8ff",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "canonical_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "score": 6.4133,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8039,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7547,
+            "uniqueness": 0.7547,
+            "uniqueness_sim_published": 0.125,
+            "uniqueness_sim_state": 0.2453,
+            "topic_match": 0.8,
+            "taste_score": 0.29,
+            "taste_raw": 0.29,
+            "taste_reason": "jev score 0.29",
+            "attention": 1.0,
+            "total": 5.9133,
+            "jev_same_story_cross_penalty": -0.5,
+            "jev_same_story_cross_p": 0.74
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.8039×1=0.8039"
+        },
+        {
+          "rank": 2,
+          "id": "77fc56c4ac3c2f613be64dd54cab4a99b406c75c",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "canonical_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "score": 6.047,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6863,
+            "uniqueness": 0.6863,
+            "uniqueness_sim_published": 0.1429,
+            "uniqueness_sim_state": 0.3137,
+            "topic_match": 0.7,
+            "taste_score": 0.47,
+            "taste_raw": 0.47,
+            "taste_reason": "jev score 0.47",
+            "total": 6.047,
+            "domain_saturation_penalty": -0.25
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: domain_saturation -0.25×1=-0.25"
+        },
+        {
+          "rank": 3,
+          "id": "f8f29f089046b119ea050b389396142024cc5e3b",
+          "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+          "canonical_url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds",
+          "score": 5.9992,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8542,
+            "uniqueness": 0.8542,
+            "uniqueness_sim_published": 0.1333,
+            "uniqueness_sim_state": 0.1458,
+            "topic_match": 0.7,
+            "creator_weight": 0.25,
+            "taste_score": 0.69,
+            "taste_raw": 0.69,
+            "taste_reason": "jev score 0.69",
+            "total": 5.9992,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.69×1.75=1.2075; penalties: domain_saturation -1×1=-1"
+        },
+        {
+          "rank": 4,
+          "id": "b7e864da934bfd7dbc919d4d508bbaeb23d330ae",
+          "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+          "canonical_url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load",
+          "score": 5.8715,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.836,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7826,
+            "uniqueness": 0.7826,
+            "uniqueness_sim_published": 0.0588,
+            "uniqueness_sim_state": 0.2174,
+            "topic_match": 0.8,
+            "creator_weight": 0.25,
+            "taste_score": 0.67,
+            "taste_raw": 0.67,
+            "taste_reason": "jev score 0.67",
+            "total": 5.8715,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.67×1.75=1.1725; penalties: domain_saturation -1×1=-1"
+        },
+        {
+          "rank": 5,
+          "id": "712280f218db13d2483bd2130db4287d3851acca",
+          "title": "Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million…",
+          "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4dils5s5s2v",
+          "score": 5.5939,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6529,
+            "origin_weight": 1.25,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8776,
+            "uniqueness": 0.8776,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1224,
+            "topic_match": 0.5,
+            "taste_score": 0.48,
+            "taste_raw": 0.48,
+            "taste_reason": "jev score 0.48",
+            "total": 5.5939
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.25×1=1.25 + taste 0.48×1.75=0.84"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "f72e3419f0d499baa2eabbf387da1b131f321a57",
+          "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+          "canonical_url": "https://helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report",
+          "score": 5.103,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.746,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7674,
+            "uniqueness": 0.7674,
+            "uniqueness_sim_published": 0.0909,
+            "uniqueness_sim_state": 0.2326,
+            "topic_match": 0.5,
+            "taste_score": 0.6,
+            "taste_raw": 0.6,
+            "taste_reason": "jev score 0.60",
+            "total": 5.103,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.6×1.75=1.05; penalties: domain_saturation -1×1=-1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
+          "title": "Reconstructing molecular structures with AI",
+          "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "score": 5.0762,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5667,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8049,
+            "uniqueness": 0.8049,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1951,
+            "topic_match": 0.0,
+            "creator_weight": 0.15,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "total": 5.0762,
+            "domain_saturation_penalty": -0.25
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.45×1.75=0.7875; penalties: domain_saturation -0.25×1=-0.25",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "e9e709dd7903baffc97296bfc97292ec790ab5e7",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "canonical_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "score": 5.0169,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6735,
+            "uniqueness": 0.6735,
+            "uniqueness_sim_published": 0.0909,
+            "uniqueness_sim_state": 0.3265,
+            "topic_match": 0.0,
+            "creator_weight": 0.15,
+            "taste_score": 0.37,
+            "taste_raw": 0.37,
+            "taste_reason": "jev score 0.37",
+            "total": 5.0169,
+            "domain_saturation_penalty": -0.25
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.7×1=0.7; penalties: domain_saturation -0.25×1=-0.25",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "347d71f1c41d10e80103545562950fa39b0d3aad",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "canonical_url": "https://huggingface.co/blog/hf-s3ream",
+          "score": 4.9222,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7429,
+            "uniqueness": 0.7429,
+            "uniqueness_sim_published": 0.1176,
+            "uniqueness_sim_state": 0.2571,
+            "topic_match": 0.2,
+            "taste_score": 0.7,
+            "taste_raw": 0.7,
+            "taste_reason": "jev score 0.70",
+            "total": 4.9222,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.7×1.75=1.225; penalties: domain_saturation -1×1=-1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "8ed305c34be9e06c6cab24c2fd4a78b9e514dabb",
+          "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+          "canonical_url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions",
+          "score": 4.9144,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8097,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8367,
+            "uniqueness": 0.8367,
+            "uniqueness_sim_published": 0.0833,
+            "uniqueness_sim_state": 0.1633,
+            "topic_match": 0.5,
+            "taste_score": 0.44,
+            "taste_raw": 0.44,
+            "taste_reason": "jev score 0.44",
+            "total": 4.9144,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.8097×1=0.8097; penalties: domain_saturation -1×1=-1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "d339d76c9ee8e5e8f9d9f323d4d1bbe560c54e4b",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "canonical_url": "https://huggingface.co/papers/2612.16321",
+          "score": 4.8448,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8182,
+            "uniqueness": 0.8182,
+            "uniqueness_sim_published": 0.0833,
+            "uniqueness_sim_state": 0.1818,
+            "topic_match": 0.5,
+            "creator_weight": 0.1,
+            "taste_score": 0.41,
+            "taste_raw": 0.41,
+            "taste_reason": "jev score 0.41",
+            "total": 4.8448,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.41×1.75=0.7175; penalties: domain_saturation -1×1=-1",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "47fafe520a3c4cf3afd7aee5ff88a74ebc5c84c0",
+          "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "23d460a4f02acbc1a9b2ee55892eaf8b6990de92",
+          "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "8080ec5b87650cd0b138d8cf2d8df53932a10c0f",
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "098fb6f7736bce2dd1f44d33d4cd951f511188c0",
+          "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "31333bd81bd680c654ecf4f69e292d92b6feeb22",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "reason": "domain_cap",
+          "domain": "techcrunch.com",
+          "cap": 2
+        },
+        {
+          "id": "716e5c513e038ca663646d7088adeb295bd1efe9",
+          "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "be188a8d7f752e803a5161d96434d7ad33343db2",
+          "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "fca20814fc56037d221cdea127bd8b73446bbb9b",
+          "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "244848c45d07c313c88556326cc490ca3c0a9107",
+          "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "9f60058f177a30e6229b52bfc9ca8d6890129c6f",
+          "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "891a234f842e927b0b5f5136f2fa25873f3ae594",
+          "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "b276a875d4d0c0e55bc5e6db2ea3a56c889e2469",
+          "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "5500ca9b28f655981c9d751f5ac66ba40534beb0",
+          "title": "Midjourney is back with a major V9 update to its AI image generator",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "bbd0e49b6ee3330cc69f4f3f1f9bd656b16ec3cb",
+          "title": "AI’s Jevons paradox may be losing steam",
+          "reason": "domain_cap",
+          "domain": "techcrunch.com",
+          "cap": 2
+        },
+        {
+          "id": "d1ff52a4f4d8acc28c6a08fa2c25a7dc15e75209",
+          "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "ab338dccaee20eb2c7190237725878b4742dcb7a",
+          "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "bcd84b9f99a5d86cb5197d9188bf51a298e7993e",
+          "title": "Just 7% of organizations using AI agents can track, stop and identify them",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "3b535143f8aa33bc44c798f049e90717e4160e43",
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 2
+        },
+        {
+          "id": "b38dd6483ed8f93e2bd5fea9e04dad5c10db11ce",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "reason": "domain_cap",
+          "domain": "theverge.com",
+          "cap": 2
+        },
+        {
+          "id": "ca1c5b665adb52b08bf2ebdc38057696d45c5b49",
+          "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "50e628d3460e608310fbfcdf93b482dc85abfa28",
+          "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "7a89a71d7a02c0bb674e077dad77f807af53cc00",
+          "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "5263ad0c38bb6263a8884206b083f0e28b3d2518",
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "reason": "jev_offtopic",
+          "p": 0.61
+        }
+      ]
+    },
+    "youtube": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "775d85d4887aa7b9e1288daa934161ff9e2e6cf2",
+          "title": "Build an MCP Server in C# and Connect It to Claude",
+          "canonical_url": "https://youtube.com/watch?v=LeCl6JSZjfo",
+          "score": 6.2268,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8537,
+            "uniqueness": 0.7778,
+            "uniqueness_sim_published": 0.2222,
+            "uniqueness_sim_state": 0.1463,
+            "topic_match": 0.7,
+            "taste_score": 0.43,
+            "taste_raw": 0.43,
+            "taste_reason": "jev score 0.43",
+            "story_heat": 0.415,
+            "story_sources": 4,
+            "attention": 0.3038,
+            "total": 6.2268
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1"
+        },
+        {
+          "rank": 2,
+          "id": "25355ae1723ca6d63d2087c019330e0d8ba02975",
+          "title": "How to Secure AI-Generated Code Using a Security MCP Server",
+          "canonical_url": "https://youtube.com/watch?v=bE5HxqcFXA8",
+          "score": 5.9848,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6375,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.907,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.093,
+            "topic_match": 0.8,
+            "taste_score": 0.57,
+            "taste_raw": 0.57,
+            "taste_reason": "jev score 0.57",
+            "attention": 0.4597,
+            "total": 5.9848
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.57×1.75=0.9975"
+        },
+        {
+          "rank": 3,
+          "id": "17f57055fd792107ca26e4e1c83b7596ca95214b",
+          "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+          "canonical_url": "https://youtube.com/watch?v=UexsaUJzmjg",
+          "score": 5.9819,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8364,
+            "uniqueness": 0.8182,
+            "uniqueness_sim_published": 0.1818,
+            "uniqueness_sim_state": 0.1636,
+            "creator_weight": 0.2,
+            "taste_score": 0.56,
+            "taste_raw": 0.56,
+            "taste_reason": "jev score 0.56",
+            "attention": 0.9492,
+            "total": 5.9819
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "ec48bf127f9769f544988593480cf547f4d192f3",
+          "title": "Google Just Solved AI Coding's Self-Review Problem?",
+          "canonical_url": "https://youtube.com/watch?v=DaKNvTaKo6U",
+          "score": 5.8315,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8188,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7818,
+            "uniqueness": 0.7818,
+            "uniqueness_sim_published": 0.1818,
+            "uniqueness_sim_state": 0.2182,
+            "topic_match": 0.8,
+            "taste_score": 0.26,
+            "taste_raw": 0.26,
+            "taste_reason": "jev score 0.26",
+            "attention": 0.8899,
+            "total": 5.8315
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.8188×1=0.8188",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "8bd79e99e686d563fc5ca228e7fba0d0a762c9bb",
+          "title": "Build an MCP Server in Python (MCP SDK v2)",
+          "canonical_url": "https://youtube.com/watch?v=PB4A8C3Tklo",
+          "score": 5.8087,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8771,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.9286,
+            "uniqueness": 0.7778,
+            "uniqueness_sim_published": 0.2222,
+            "uniqueness_sim_state": 0.0714,
+            "topic_match": 0.7,
+            "taste_score": 0.49,
+            "taste_raw": 0.49,
+            "taste_reason": "jev score 0.49",
+            "attention": 0.1259,
+            "total": 5.8087
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.8771×1=0.8771",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "b29ffefa12d914c5d0ca5dec8baa1a8eec50e26c",
+          "title": "The Nationalization of AI",
+          "canonical_url": "https://youtube.com/watch?v=-Tc0BbYePl8",
+          "score": 5.7625,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6594,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8723,
+            "uniqueness": 0.8723,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1277,
+            "topic_match": 0.7,
+            "creator_weight": -0.2,
+            "taste_score": 0.5,
+            "taste_raw": 0.5,
+            "taste_reason": "jev score 0.50",
+            "attention": 0.7584,
+            "total": 5.7625
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.5×1.75=0.875; penalties: creator_weight -0.2×1=-0.2",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "d0c495e1960a73766b95d8798a3022b770831c33",
+          "title": "Call a SageMaker Model from Claude (MCP on AWS)",
+          "canonical_url": "https://youtube.com/watch?v=e2tPV41XP7s",
+          "score": 5.7443,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5667,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8491,
+            "uniqueness": 0.8491,
+            "uniqueness_sim_published": 0.1,
+            "uniqueness_sim_state": 0.1509,
+            "topic_match": 0.7,
+            "taste_score": 0.51,
+            "taste_raw": 0.51,
+            "taste_reason": "jev score 0.51",
+            "attention": 0.4909,
+            "total": 5.7443
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.51×1.75=0.8925",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "a56c3fbc3bcf0fd697f0f7cb8a8da24d2d9f5f2d",
+          "title": "The company that guards your secrets just lost its own...",
+          "canonical_url": "https://youtube.com/watch?v=JQ9DVTD6fGw",
+          "score": 5.6806,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8512,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8611,
+            "uniqueness": 0.8611,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1389,
+            "creator_weight": -0.1,
+            "taste_score": 0.62,
+            "taste_raw": 0.62,
+            "taste_reason": "jev score 0.62",
+            "attention": 1.0,
+            "total": 5.6806
+          },
+          "explanation": "cross 1×2=2 + taste 0.62×1.75=1.085 + origin_weight 1×1=1; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "0eaf0ad08e11a33fcdfa16a1d2ada703667afe17",
+          "title": "ODA MCP Server: check DWGs against your CAD standard with Claude Code",
+          "canonical_url": "https://youtube.com/watch?v=wqT2s6acuXo",
+          "score": 5.5838,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6223,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8542,
+            "uniqueness": 0.8462,
+            "uniqueness_sim_published": 0.1538,
+            "uniqueness_sim_state": 0.1458,
+            "topic_match": 0.7,
+            "taste_score": 0.46,
+            "taste_raw": 0.46,
+            "taste_reason": "jev score 0.46",
+            "attention": 0.236,
+            "total": 5.5838
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.46×1.75=0.805",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": []
+    },
+    "reddit": {
+      "picked": [],
+      "rejected": [],
+      "dropped": []
+    },
+    "community": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "canonical_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "score": 7.073,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8768,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6154,
+            "uniqueness": 0.6154,
+            "uniqueness_sim_published": 0.1538,
+            "uniqueness_sim_state": 0.3846,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.6,
+            "taste_raw": 0.6,
+            "taste_reason": "jev score 0.60",
+            "attention": 1.0,
+            "total": 7.073
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.6×1.75=1.05"
+        },
+        {
+          "rank": 2,
+          "id": "e1872195c96ce0e44db36bcc57291f30a2dc0c86",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "canonical_url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+          "score": 6.9116,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9513,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8095,
+            "uniqueness": 0.8095,
+            "uniqueness_sim_published": 0.1,
+            "uniqueness_sim_state": 0.1905,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "attention": 0.8979,
+            "total": 6.9116
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9513×1=0.9513"
+        },
+        {
+          "rank": 3,
+          "id": "02690a331a4ecd6b381813ee871478e873518941",
+          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "canonical_url": "https://eraofai.org/",
+          "score": 6.5073,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9131,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8636,
+            "uniqueness": 0.8636,
+            "uniqueness_sim_published": 0.1333,
+            "uniqueness_sim_state": 0.1364,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.28,
+            "taste_raw": 0.28,
+            "taste_reason": "jev score 0.28",
+            "attention": 0.7175,
+            "total": 6.5073
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9131×1=0.9131"
+        },
+        {
+          "rank": 4,
+          "id": "e0d9baa5f0590c369ed066130b92bfc182fb75c0",
+          "title": "Lean is cool, but have you heard of Dafny?",
+          "canonical_url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+          "score": 6.431,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8476,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.2,
+            "topic_match": 0.8,
+            "taste_score": 0.29,
+            "taste_raw": 0.29,
+            "taste_reason": "jev score 0.29",
+            "attention": 0.9118,
+            "total": 6.431
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.8476×1=0.8476"
+        },
+        {
+          "rank": 5,
+          "id": "86761cf8babbdff411f9784659ffdce7bdd51587",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "canonical_url": "https://latent.space/p/lovable",
+          "score": 5.8357,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6822,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7838,
+            "uniqueness": 0.7838,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.2162,
+            "topic_match": 0.5,
+            "creator_weight": 0.5,
+            "taste_score": 0.48,
+            "taste_raw": 0.48,
+            "taste_reason": "jev score 0.48",
+            "total": 5.3357,
+            "domain_saturation_penalty": -0.5,
+            "jev_clickbait_penalty": -0.5,
+            "jev_clickbait_p": 0.8
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.48×1.75=0.84; penalties: domain_saturation -0.5×1=-0.5"
+        }
+      ],
+      "rejected": [],
+      "dropped": [
+        {
+          "id": "1715c39d246f16cf54e822d5edda8c1715549a00",
+          "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "23d9176a6c43fddee173d2b030463fa0bcc9c0ca",
+          "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "7b9c5c8b7e8080b79ef79a71a82d09715fe43f86",
+          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "51f2b3cffcab07e4486df932d91b07cafdba0363",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "d672259a1c1dd302142f513f58aaf7913dc09e07",
+          "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "4fd2cc89ad01d2aa62c6bd0edfe553e40f06785b",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        }
+      ]
+    },
+    "newsletters": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "e54fa1588a44a0ba597c5a0dce1693791aa00891",
+          "title": "Broadcom argues custom chips will beat GPU economics (4 minute read)",
+          "canonical_url": "https://theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+          "score": 6.1467,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8157,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8696,
+            "uniqueness": 0.8462,
+            "uniqueness_sim_published": 0.1538,
+            "uniqueness_sim_state": 0.1304,
+            "topic_match": 0.8,
+            "creator_weight": -0.2,
+            "taste_score": 0.51,
+            "taste_raw": 0.51,
+            "taste_reason": "jev score 0.51",
+            "total": 6.1467
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.51×1.75=0.8925; penalties: creator_weight -0.2×1=-0.2"
+        },
+        {
+          "rank": 2,
+          "id": "767cbe441bd3d78cd4db0cb545ba9f5fc131a670",
+          "title": "AI Agents Help Design a Complete Neuromorphic Chip, Cutting Full Rechecks to Under 3 Hours (4 minute read)",
+          "canonical_url": "https://nglobenews.com/en/article/netherlands-tue-ai-agents-neuromorphic-chip-design-2026-12-10",
+          "score": 6.0502,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8221,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8077,
+            "uniqueness": 0.8077,
+            "uniqueness_sim_published": 0.125,
+            "uniqueness_sim_state": 0.1923,
+            "topic_match": 0.8,
+            "creator_weight": -0.2,
+            "taste_score": 0.46,
+            "taste_raw": 0.46,
+            "taste_reason": "jev score 0.46",
+            "total": 6.0502
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.8221×1=0.8221; penalties: creator_weight -0.2×1=-0.2"
+        },
+        {
+          "rank": 3,
+          "id": "e1aa0701c143e984f96b61b56f22893ef5f88133",
+          "title": "Alibaba’s Qwen Qwen-SVG, an AI model that writes images, animations, text, and audio as one file of code, letting users…",
+          "canonical_url": "https://qwen.ai/blog?id=qwen-svg&_bhlid=3df5b7b070d8bc873fae105a74bf56c5eec0cd69",
+          "score": 5.7723,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7929,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7297,
+            "uniqueness": 0.7297,
+            "uniqueness_sim_published": 0.0625,
+            "uniqueness_sim_state": 0.2703,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "total": 5.7723
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.7929×1=0.7929; penalties: creator_weight -0.1×1=-0.1"
+        }
+      ],
+      "rejected": [],
+      "dropped": [
+        {
+          "id": "53914a4e9b544e93e2c2a24b6b837c124b3707e4",
+          "title": "Cloudflare raises R2 storage prices by 23% (4 minute read)",
+          "reason": "title_dup_published",
+          "matched_title": "Cloudflare raises R2 storage prices 23% (3 minute read)",
+          "jaccard": 1.0
+        }
+      ]
+    }
+  }
+}
