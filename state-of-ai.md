@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-13 -->
+<!-- Last updated: 2026-12-14 -->
 
 # State of AI
 
@@ -31,7 +31,7 @@
 | Qwen4-35B-A3B (Alibaba) | 35B MoE / 3.8B active | Apache-2.0, text+image+video, 1M ctx; strongest under 150B on AA; $0.55/task vs Qwen3.8-27B $3.53 _(as of 2026-12-05)_ |
 | LongCat-2.5 (Meituan) | 1.6T MoE | MIT weights; no Nvidia GPU, 194 Huawei Ascend Atlas A2; Terminal-Bench 2.1 88.4 vs Opus 5's 89.1 _(as of 2026-12-08)_ |
 | DeepSeek V4.1-Flash-1017 | 763B, 8B prefill / 16B decode | Open weights, MIT; 1M ctx; Terminal-Bench 4.0 42.3 from 31.2; DeepSWE v1.1 77.0 from 74.2; Maya GGUF 339.5GB IQ2_XXS _(as of 2026-12-06)_ |
-| Inkling 2 Mini (Thinking Machines) | 26.4B MoE / 3.4B active | Looped middle 12 layers; AA 20.1; leads sub-100B open on DeepSWE v1.1 at 48.2%; 32GB Mac via Ollama _(as of 2026-11-22)_ |
+| Inkling 2 Mini (Thinking Machines) | 26.4B MoE / 3.4B active | Looped middle 12 layers; AA 20.1; leads sub-100B open on DeepSWE v1.1 at 48.2%; 32GB Mac via Ollama _(as of 2026-12-14)_ |
 | Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-11-27)_ |
 | Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-04)_ |
 | MiniMax M4 | 2.74T MoE / 66B active | Ties Kimi K3.1 Pro at 47 AA, $1.74/task vs $3.68; 1M ctx; $0.80/$3.10/M; open weights held back _(as of 2026-12-07)_ |
@@ -44,12 +44,12 @@
 | Codex CLI | OpenAI | v0.177.3: GPT-6.3 Astra is the bundled default, also served on Bedrock and Vertex AI; Persistent options hidden there _(as of 2026-12-12)_ |
 | OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.10.0, Cline 4.1.27, Qwen Code 0.29.7, OpenHands 1.54.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.124-0, OpenClaw 2026.12.4; JetBrains Air 2026.3 _(as of 2026-12-13)_ |
+| Also current | various | Pi 1.10.0, Cline 4.1.27, Qwen Code 0.30.0, OpenHands 1.54.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.126-3, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-14)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
 
-- Nvidia's $12.93B Hugging Face buy faces a DOJ probe over open-model distribution _(as of 2026-11-22)_
+- Nvidia's $12.93B Hugging Face buy faces a DOJ probe over open-model distribution _(as of 2026-12-14)_
 - Anthropic compute: $517B in 11 mo, trailing OpenAI's $750B thru 2030; AMD $5B/2GW MI450; Mythos moved Claude to AMD in 3 days _(as of 2026-12-04)_
 - Nscale paused its 8 GW West Virginia campus for Anthropic while it chases project financing; Anthropic had committed up to $45B in chips there _(as of 2026-12-12)_
 
