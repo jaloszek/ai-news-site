@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-14 -->
+<!-- Last updated: 2026-12-15 -->
 
 # State of AI
 
@@ -20,7 +20,7 @@
 | Google | Gemini 4 Carbon | 2026-10-29 | GA; AA 59; MathArena 85.4% vs Fable 5.2 82.8%; $2/$10 intro, $4/$20 from 12-01 _(as of 2026-12-08)_ |
 | Google | Gemini 4 Hydrogen | 2026-11-13 | Replaces 3.8 Flash; AA 51 vs Argon's 50; $1.50/$7.50/M; Terminal-Bench 4.1 57% from 18.2% _(as of 2026-12-07)_ |
 | Alibaba | Qwen4-Max | 2026-11-17 | 2.4T MoE, 71B active; AA 43; 1M ctx; $1.50/$4.50/M _(as of 2026-12-09)_ |
-| Microsoft | MAI Code 2 | 2026-11-21 | 98% of GPT-6.1 Sol at 40% of the price; Cyber 2 Flash beats GPT-6 Astra at under 2% cost _(as of 2026-11-23)_ |
+| Microsoft | MAI Code 2 | 2026-11-21 | 98% of GPT-6.1 Sol at 40% of the price; Cyber 2 Flash beats GPT-6 Astra at under 2% cost _(as of 2026-12-15)_ |
 | Z.ai | GLM-5.4 | 2026-11-26 | 750B; 28 layers run twice, claims 2-3T quality; no benchmarks; open weights later _(as of 2026-11-26)_ |
 
 ## Open weights / local
@@ -30,7 +30,7 @@
 | Kimi K3.1 Pro (Moonshot) | 2.8T MoE, 104B active | K3.1 Pro 4th on AA at 55, 3 behind Opus 5.5; 1M ctx; $2/$10, down from $3/$15; open weights shipped 11-04 _(as of 2026-11-28)_ |
 | Qwen4-35B-A3B (Alibaba) | 35B MoE / 3.8B active | Apache-2.0, text+image+video, 1M ctx; strongest under 150B on AA; $0.55/task vs Qwen3.8-27B $3.53 _(as of 2026-12-05)_ |
 | LongCat-2.5 (Meituan) | 1.6T MoE | MIT weights; no Nvidia GPU, 194 Huawei Ascend Atlas A2; Terminal-Bench 2.1 88.4 vs Opus 5's 89.1 _(as of 2026-12-08)_ |
-| DeepSeek V4.1-Flash-1017 | 763B, 8B prefill / 16B decode | Open weights, MIT; 1M ctx; Terminal-Bench 4.0 42.3 from 31.2; DeepSWE v1.1 77.0 from 74.2; Maya GGUF 339.5GB IQ2_XXS _(as of 2026-12-06)_ |
+| DeepSeek V4.1-Flash-1214 | 763B, 8B prefill / 16B decode | MIT; 1M ctx; Terminal-Bench 4.1 61.1 from 39.2; OSWorld V2.1 83.3 from 74.9; $0.60/$1.20/M output _(as of 2026-12-15)_ |
 | Inkling 2 Mini (Thinking Machines) | 26.4B MoE / 3.4B active | Looped middle 12 layers; AA 20.1; leads sub-100B open on DeepSWE v1.1 at 48.2%; 32GB Mac via Ollama _(as of 2026-12-14)_ |
 | Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-11-27)_ |
 | Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-04)_ |
@@ -40,7 +40,7 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.346: `sandbox.allowNewRepositories` lets macOS sandboxed commands clone/create repos; `claude plugin uninstall` warns on leftover secrets _(as of 2026-12-12)_ |
+| Claude Code | Anthropic | v2.1.347: `/eval-builder` (paid beta) tests `/code-review` on past PRs; refuses `rm` of home, whole disk, top-level system dirs _(as of 2026-12-15)_ |
 | Codex CLI | OpenAI | v0.177.3: GPT-6.3 Astra is the bundled default, also served on Bedrock and Vertex AI; Persistent options hidden there _(as of 2026-12-12)_ |
 | OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
