@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-15 -->
+<!-- Last updated: 2026-12-16 -->
 
 # State of AI
 
@@ -30,7 +30,7 @@
 | Kimi K3.1 Pro (Moonshot) | 2.8T MoE, 104B active | K3.1 Pro 4th on AA at 55, 3 behind Opus 5.5; 1M ctx; $2/$10, down from $3/$15; open weights shipped 11-04 _(as of 2026-11-28)_ |
 | Qwen4-35B-A3B (Alibaba) | 35B MoE / 3.8B active | Apache-2.0, text+image+video, 1M ctx; strongest under 150B on AA; $0.55/task vs Qwen3.8-27B $3.53 _(as of 2026-12-05)_ |
 | LongCat-2.5 (Meituan) | 1.6T MoE | MIT weights; no Nvidia GPU, 194 Huawei Ascend Atlas A2; Terminal-Bench 2.1 88.4 vs Opus 5's 89.1 _(as of 2026-12-08)_ |
-| DeepSeek V4.1-Flash-1214 | 763B, 8B prefill / 16B decode | MIT; 1M ctx; Terminal-Bench 4.1 61.1 from 39.2; OSWorld V2.1 83.3 from 74.9; $0.60/$1.20/M output _(as of 2026-12-15)_ |
+| DeepSeek V4.1-Flash-1214 | 763B, 8B prefill / 16B decode | MIT; 1M ctx; Blackbox Arena 37 of 100 tasks at $1.08/solution; OSWorld V2.1 83.3; $0.60/$1.20/M output _(as of 2026-12-16)_ |
 | Inkling 2 Mini (Thinking Machines) | 26.4B MoE / 3.4B active | Looped middle 12 layers; AA 20.1; leads sub-100B open on DeepSWE v1.1 at 48.2%; 32GB Mac via Ollama _(as of 2026-12-14)_ |
 | Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-11-27)_ |
 | Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-04)_ |
@@ -40,7 +40,7 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.347: `/eval-builder` (paid beta) tests `/code-review` on past PRs; refuses `rm` of home, whole disk, top-level system dirs _(as of 2026-12-15)_ |
+| Claude Code | Anthropic | v2.1.348: prompt hooks get attached images/docs; restores damaged ~/.claude.json; fixes HTTP MCP tools lost and gateway 403s _(as of 2026-12-16)_ |
 | Codex CLI | OpenAI | v0.177.3: GPT-6.3 Astra is the bundled default, also served on Bedrock and Vertex AI; Persistent options hidden there _(as of 2026-12-12)_ |
 | OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
@@ -73,7 +73,7 @@
 ## Community / industry trends
 
 - Jensen Huang reinstated as Nvidia CEO by a unanimous board vote 11 days after his Nov 11 resignation _(as of 2026-11-30)_
-- ChatGPT merges Chat and Work in December; Plus, Pro and Business share one ChatGPT-and-Codex token budget; Unlimited Instant exempt _(as of 2026-11-24)_
+- ChatGPT merges Chat and Work in December; Plus, Pro and Business share one ChatGPT-and-Codex token budget; Unlimited Instant exempt _(as of 2026-12-16)_
 - Anthropic IPO priced at $83, raising over $80B, the largest listing on record; seven co-founders each sell 3,378,378 shares, about $250M at the $74 midpoint _(as of 2026-12-13)_
 - Claude plugins merge connectors and skills: 10,000+ tools on Free, Pro, Max and Ultra; Team/Enterprise coming _(as of 2026-11-26)_
 - TRACE Act would make Hugging Face and GitHub verify who uploads or downloads covered models; fines $50k platforms / $10k users _(as of 2026-12-12)_
