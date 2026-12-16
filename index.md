@@ -39,7 +39,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-13.html"><div class="cal-num">13</div><ul class="cal-highlights"><li>🛠 Hermes Agent profile usage policy</li><li>✨ OpenAI per-request energy spread</li><li>💬 Astra nears Fable 4x cheaper</li><li>🛠 OpenHands per-conversation budgets</li><li>✨ AI labs share data suppliers</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-14.html"><div class="cal-num">14</div><ul class="cal-highlights"><li>🛠 Qwen Code serve sharding</li><li>✨ Nvidia Nanolize repo rewrites</li><li>💬 Anthropic raises AI R&amp;D risk</li><li>🛠 Copilot CLI Astra model picker</li><li>✨ Tracebit games derail AI attacks</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-15.html"><div class="cal-num">15</div><ul class="cal-highlights"><li>🛠 CC eval-builder and action approvals</li><li>✨ How Meesho lets AI clear low-risk pull requests</li><li>💬 TRACE KYC targets open models</li><li>🛠 Copilot Fusion cuts energy 41%</li><li>✨ AiSOC AI agents triage alerts</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">16</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-16.html"><div class="cal-num">16</div><ul class="cal-highlights"><li>🛠 CC hooks receive prompt attachments</li><li>✨ DeepSeek Flash 1214 tops hacking</li><li>💬 Willison demos Sprites sandbox backend</li><li>✨ Agents wipe PCs without approval</li><li>💬 JiT-World streams worlds on demand</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">17</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">18</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">19</div></div>
