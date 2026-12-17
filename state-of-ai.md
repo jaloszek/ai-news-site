@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-16 -->
+<!-- Last updated: 2026-12-17 -->
 
 # State of AI
 
@@ -40,11 +40,11 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.348: prompt hooks get attached images/docs; restores damaged ~/.claude.json; fixes HTTP MCP tools lost and gateway 403s _(as of 2026-12-16)_ |
+| Claude Code | Anthropic | v2.1.349: opt-in beta MCP server event subscriptions; built-in Claude API docs plugin; sign-in prompt for MCP auth _(as of 2026-12-17)_ |
 | Codex CLI | OpenAI | v0.177.3: GPT-6.3 Astra is the bundled default, also served on Bedrock and Vertex AI; Persistent options hidden there _(as of 2026-12-12)_ |
 | OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.10.0, Cline 4.1.27, Qwen Code 0.30.0, OpenHands 1.54.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.126-3, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-14)_ |
+| Also current | various | Pi 1.10.0, Cline 4.1.29, Qwen Code 0.30.0, OpenHands 1.54.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-0, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-17)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
@@ -55,7 +55,7 @@
 
 ## Agent patterns / frameworks
 
-- Dream-RSI (Google DeepMind): replays recorded discovery logs as an offline simulator to test exploration policies; 1.7x fewer agent calls, up to 162x fewer than SimpleTES _(as of 2026-11-25)_
+- Dream-RSI (Google DeepMind): replays recorded discovery logs as an offline simulator to test exploration policies; 1.7x fewer agent calls, up to 162x fewer than SimpleTES _(as of 2026-12-17)_
 - Harness² (Google, Apache-2.0 v0.1.0): frozen agent edits its own harness; session failures become offline tests, 9/9 at 0 calls; GLM-5 64.2 to 75.7 WorkBuddy-Bench _(as of 2026-12-03)_
 ## Safety / alignment
 
