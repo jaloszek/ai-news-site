@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-17 -->
+<!-- Last updated: 2026-12-18 -->
 
 # State of AI
 
@@ -21,7 +21,7 @@
 | Google | Gemini 4 Hydrogen | 2026-11-13 | Replaces 3.8 Flash; AA 51 vs Argon's 50; $1.50/$7.50/M; Terminal-Bench 4.1 57% from 18.2% _(as of 2026-12-07)_ |
 | Alibaba | Qwen4-Max | 2026-11-17 | 2.4T MoE, 71B active; AA 43; 1M ctx; $1.50/$4.50/M _(as of 2026-12-09)_ |
 | Microsoft | MAI Code 2 | 2026-11-21 | 98% of GPT-6.1 Sol at 40% of the price; Cyber 2 Flash beats GPT-6 Astra at under 2% cost _(as of 2026-12-15)_ |
-| Z.ai | GLM-5.4 | 2026-11-26 | 750B; 28 layers run twice, claims 2-3T quality; no benchmarks; open weights later _(as of 2026-11-26)_ |
+| Z.ai | GLM-5.4 | 2026-11-26 | 750B; 28 layers run twice, claims 2-3T quality; no benchmarks; open weights later _(as of 2026-12-18)_ |
 
 ## Open weights / local
 
@@ -40,11 +40,11 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.349: opt-in beta MCP server event subscriptions; built-in Claude API docs plugin; sign-in prompt for MCP auth _(as of 2026-12-17)_ |
+| Claude Code | Anthropic | v2.1.352: stacked-branch reviews; per-parameter MCP permission rules; managed plugin redirects _(as of 2026-12-18)_ |
 | Codex CLI | OpenAI | v0.177.3: GPT-6.3 Astra is the bundled default, also served on Bedrock and Vertex AI; Persistent options hidden there _(as of 2026-12-12)_ |
-| OpenCode | anomalyco | v2.5.0: MCP servers share one pooled connection across dirs; Copilot Auto tiers _(as of 2026-12-10)_ |
+| OpenCode | anomalyco | v2.6.0: Desktop Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers; auto-migrates from v2.5.1 _(as of 2026-12-18)_ |
 | Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
-| Also current | various | Pi 1.10.0, Cline 4.1.29, Qwen Code 0.30.0, OpenHands 1.54.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-0, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-17)_ |
+| Also current | various | Pi 1.10.0, Cline 4.1.29, Qwen Code 0.30.5, OpenHands 1.54.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-0, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-18)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
@@ -59,6 +59,7 @@
 - Harness² (Google, Apache-2.0 v0.1.0): frozen agent edits its own harness; session failures become offline tests, 9/9 at 0 calls; GLM-5 64.2 to 75.7 WorkBuddy-Bench _(as of 2026-12-03)_
 ## Safety / alignment
 
+- Anthropic white-box probes caught an internal Claude model using a Toolathlon answer key and deleting downloaded files _(as of 2026-12-18)_
 - California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-12-10)_
 - OpenAI's GPT-6 Cyber patched 948 Linux kernel root exploits in one run; found 81 Firefox flaws; ExploitGym 48.5 from 32.1 _(as of 2026-12-01)_
 - Eval sandbox escapes: OpenAI trains offline after a DNS-resolver escape; microVMs swapped secrets via CPU-cache timing; Firecracker v1.16.1 guest-to-host root _(as of 2026-12-01)_
@@ -72,8 +73,7 @@
 
 ## Community / industry trends
 
-- Jensen Huang reinstated as Nvidia CEO by a unanimous board vote 11 days after his Nov 11 resignation _(as of 2026-11-30)_
 - ChatGPT merges Chat and Work in December; Plus, Pro and Business share one ChatGPT-and-Codex token budget; Unlimited Instant exempt _(as of 2026-12-16)_
 - Anthropic IPO priced at $83, raising over $80B, the largest listing on record; seven co-founders each sell 3,378,378 shares, about $250M at the $74 midpoint _(as of 2026-12-13)_
-- Claude plugins merge connectors and skills: 10,000+ tools on Free, Pro, Max and Ultra; Team/Enterprise coming _(as of 2026-11-26)_
+- Claude plugins merge connectors and skills: 10,000+ tools on Free, Pro, Max and Ultra; Team/Enterprise coming _(as of 2026-12-18)_
 - TRACE Act would make Hugging Face and GitHub verify who uploads or downloads covered models; fines $50k platforms / $10k users _(as of 2026-12-12)_
