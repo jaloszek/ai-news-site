@@ -41,7 +41,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-15.html"><div class="cal-num">15</div><ul class="cal-highlights"><li>🛠 CC eval-builder and action approvals</li><li>✨ How Meesho lets AI clear low-risk pull requests</li><li>💬 TRACE KYC targets open models</li><li>🛠 Copilot Fusion cuts energy 41%</li><li>✨ AiSOC AI agents triage alerts</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-16.html"><div class="cal-num">16</div><ul class="cal-highlights"><li>🛠 CC hooks receive prompt attachments</li><li>✨ DeepSeek Flash 1214 tops hacking</li><li>💬 Willison demos Sprites sandbox backend</li><li>✨ Agents wipe PCs without approval</li><li>💬 JiT-World streams worlds on demand</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-17.html"><div class="cal-num">17</div><ul class="cal-highlights"><li>🛠 CC adds MCP event subscriptions</li><li>✨ Together AI $122 MOPD distillation</li><li>💬 PyTorch maps kernels to layers</li><li>🛠 Copilot CLI disables Computer Use</li><li>✨ MemCtrl tests AI memory deletion</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">18</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-18.html"><div class="cal-num">18</div><ul class="cal-highlights"><li>🛠 OpenCode Desktop Rust rewrite</li><li>✨ Arm Anthropic robotics hardware standard</li><li>💬 Ai2 Molmo 3 vLLM port</li><li>🛠 CC stacked-branch reviews</li><li>✨ Island finds agent report exfiltration</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">19</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">20</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">21</div></div>
