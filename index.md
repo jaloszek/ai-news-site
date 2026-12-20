@@ -43,7 +43,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-17.html"><div class="cal-num">17</div><ul class="cal-highlights"><li>🛠 CC adds MCP event subscriptions</li><li>✨ Together AI $122 MOPD distillation</li><li>💬 PyTorch maps kernels to layers</li><li>🛠 Copilot CLI disables Computer Use</li><li>✨ MemCtrl tests AI memory deletion</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-18.html"><div class="cal-num">18</div><ul class="cal-highlights"><li>🛠 OpenCode Desktop Rust rewrite</li><li>✨ Arm Anthropic robotics hardware standard</li><li>💬 Ai2 Molmo 3 vLLM port</li><li>🛠 CC stacked-branch reviews</li><li>✨ Island finds agent report exfiltration</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-19.html"><div class="cal-num">19</div><ul class="cal-highlights"><li>🛠 CC MCP skills generally available</li><li>✨ Anthropic funds Claude biology tests</li><li>💬 Anthropic launches Claude Conjectures</li><li>🛠 How GitHub Copilot Fusion picks a model and oth…</li><li>✨ Google launches Gemini Helium</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">20</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-20.html"><div class="cal-num">20</div><ul class="cal-highlights"><li>🛠 Codex hides both TUI sidebars</li><li>✨ Muse Glimmer 1.5 fits 24GB</li><li>💬 27-person 23-agent org builds tools</li><li>🛠 OpenHands adds org conversation sharing</li><li>✨ Codex 16x more research decisions</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">21</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">22</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">23</div></div>
