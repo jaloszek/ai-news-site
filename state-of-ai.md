@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-19 -->
+<!-- Last updated: 2026-12-20 -->
 
 # State of AI
 
@@ -27,24 +27,24 @@
 
 | Model | Size | Notable |
 |---|---|---|
-| Kimi K3.1 Pro (Moonshot) | 2.8T MoE, 104B active | K3.1 Pro 4th on AA at 55, 3 behind Opus 5.5; 1M ctx; $2/$10, down from $3/$15; open weights shipped 11-04 _(as of 2026-11-28)_ |
+| Kimi K3.1 Pro (Moonshot) | 2.8T MoE, 104B active | Ties MiniMax M4 at 47 on AA; 1M ctx; $2/$10, down from $3/$15; Kimi Code Bench 61.2%; open weights shipped 11-04 _(as of 2026-12-20)_ |
 | Qwen4-35B-A3B (Alibaba) | 35B MoE / 3.8B active | Apache-2.0, text+image+video, 1M ctx; strongest under 150B on AA; $0.55/task vs Qwen3.8-27B $3.53 _(as of 2026-12-05)_ |
-| LongCat-2.5 (Meituan) | 1.6T MoE | MIT weights; no Nvidia GPU, 194 Huawei Ascend Atlas A2; Terminal-Bench 2.1 88.4 vs Opus 5's 89.1 _(as of 2026-12-08)_ |
 | DeepSeek V4.1-Flash-1214 | 763B, 8B prefill / 16B decode | MIT; 1M ctx; Blackbox Arena 37 of 100 tasks at $1.08/solution; OSWorld V2.1 83.3; $0.60/$1.20/M output _(as of 2026-12-16)_ |
 | Inkling 2 Mini (Thinking Machines) | 26.4B MoE / 3.4B active | Looped middle 12 layers; AA 20.1; leads sub-100B open on DeepSWE v1.1 at 48.2%; 32GB Mac via Ollama _(as of 2026-12-14)_ |
 | Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-12-19)_ |
 | Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-04)_ |
 | MiniMax M4 | 2.74T MoE / 66B active | Ties Kimi K3.1 Pro at 47 AA, $1.74/task vs $3.68; 1M ctx; $0.80/$3.10/M; open weights held back _(as of 2026-12-07)_ |
 | Mistral 5 Flash | 422B total / 24B active | open weights; AA 40, top open model outside China _(as of 2026-12-19)_ |
+| Muse Glimmer 1.5 (Meta) | 30B, 24GB GPU | Apache 2.0; AA 31 on Intelligence Index v5.1; 4-bit needs 24GB VRAM or 32GB M4/M5 Mac _(as of 2026-12-20)_ |
 
 ## Coding agents / harnesses
 
 | Tool | Vendor | Status |
 |---|---|---|
 | Claude Code | Anthropic | v2.1.353: MCP-server skills GA; Ctrl+X D denies blocked site/command _(as of 2026-12-19)_ |
-| Codex CLI | OpenAI | v0.177.3: GPT-6.3 Astra is the bundled default, also served on Bedrock and Vertex AI; Persistent options hidden there _(as of 2026-12-12)_ |
+| Codex CLI | OpenAI | v0.179.0: Ctrl+X o hides TUI sidebars; Vim-style transcript copy; pin Cloud tasks; GPT-6.3 Astra default, also on Bedrock/Vertex _(as of 2026-12-20)_ |
 | OpenCode | anomalyco | v2.6.0: Desktop Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers; auto-migrates from v2.5.1 _(as of 2026-12-18)_ |
-| Cursor | SpaceX | Acquired for $60B; cloud agents scaffold/deploy/host live apps (Postgres, SSO) from Origin or GitHub; OpenAI cuts its models off Nov 12; iOS Remote Control for local agents _(as of 2026-11-28)_ |
+| Cursor | SpaceX | Now Grok Build, rewritten, with OpenAI models back; Cloud Agents default multiplayer via @Build in Slack, Teams, Linear, GitHub, Jira; acquired for $60B _(as of 2026-12-20)_ |
 | Also current | various | Pi 1.10.0, Cline 4.1.29, Qwen Code 0.30.5, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-0, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-19)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
