@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-20 -->
+<!-- Last updated: 2026-12-21 -->
 
 # State of AI
 
@@ -43,9 +43,9 @@
 |---|---|---|
 | Claude Code | Anthropic | v2.1.353: MCP-server skills GA; Ctrl+X D denies blocked site/command _(as of 2026-12-19)_ |
 | Codex CLI | OpenAI | v0.179.0: Ctrl+X o hides TUI sidebars; Vim-style transcript copy; pin Cloud tasks; GPT-6.3 Astra default, also on Bedrock/Vertex _(as of 2026-12-20)_ |
-| OpenCode | anomalyco | v2.6.0: Desktop Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers; auto-migrates from v2.5.1 _(as of 2026-12-18)_ |
+| OpenCode | anomalyco | v2.6.6: GUI plugins extend to Web and remote Desktop servers; Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers _(as of 2026-12-21)_ |
 | Cursor | SpaceX | Now Grok Build, rewritten, with OpenAI models back; Cloud Agents default multiplayer via @Build in Slack, Teams, Linear, GitHub, Jira; acquired for $60B _(as of 2026-12-20)_ |
-| Also current | various | Pi 1.10.0, Cline 4.1.29, Qwen Code 0.30.5, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-0, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-19)_ |
+| Also current | various | Pi 1.10.0, Cline 4.1.29, Qwen Code 0.30.8, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-3, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-21)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
@@ -64,10 +64,10 @@
 - California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-12-10)_
 - OpenAI's GPT-6 Cyber patched 948 Linux kernel root exploits in one run; found 81 Firefox flaws; ExploitGym 48.5 from 32.1 _(as of 2026-12-01)_
 - Anthropic Sept threat report: Russian actor used Claude Code skills for self-rebuilding malware; Yemeni missile guidance; ~25M-SIM surveillance _(as of 2026-12-09)_
-- METR's 11-week probe inside Anthropic: models improving roughly 2x/year; three unreleased models; 12x self-reported productivity; UK Commons wants the full report by Dec 4 _(as of 2026-11-29)_
+- METR's 11-week probe inside Anthropic: models improving roughly 2x/year; three unreleased models; 12x self-reported productivity; UK Commons wants the full report by Dec 4 _(as of 2026-12-21)_
 - GPT-6.2 Astra and Sol both hit Critical for cyber; OpenAI had paused two weeks of Astra RL training and its largest frontier run over the threshold _(as of 2026-12-05)_
 - Prompt injection: Opus 5 hits 0% across 129 browser scenarios; Astra blocks 99.99% direct but 8.5% of document-embedded vs Opus 5's 4.8% _(as of 2026-12-05)_
-- UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-11-29)_
+- UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-12-21)_
 - Anthropic pushed its next model's pretraining from November to January; 100+ staff moved onto alignment; Amodei wants a legal 60-90 day wait _(as of 2026-12-01)_
 - UK AISI: Kimi K3.1 Pro finished its Doing Life cyber range 3/10 times to Claude Mythos 5's 2/10; neither broke Zero Energy, which GPT-6 Astra has _(as of 2026-12-10)_
 
