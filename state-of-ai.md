@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-21 -->
+<!-- Last updated: 2026-12-22 -->
 
 # State of AI
 
@@ -14,7 +14,7 @@
 | Lab | Model | Released | Notable |
 |---|---|---|---|
 | Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-03)_ |
-| Anthropic | Claude Opus 5.5 | 2026-09-23 | Matches Fable 5.1, ~40% cheaper than Opus 5 at $4/$20/M; AA 58, behind Fable 5.2's 65; Sonnet 5.5 shipped 09-29 at $2/$10/M, Terminal-Bench 4.0 70.6 _(as of 2026-12-03)_ |
+| Anthropic | Claude Opus 5.6 | 2026-12-21 | AA 65, +10 over Opus 5.5; matches Fable 5.2 at ~10% cost/task; 1M ctx, $4/$20/M; Sonnet 5.6 $2/$10/M, 94% planted errors vs 65% _(as of 2026-12-22)_ |
 | OpenAI | GPT-6.3 Astra | 2026-12-12 | AA 64 vs Fable 5.2's 65 at $6.13/task; day-long persistent mode lifts open math 67.3% to 78.5%; hallucination 64% _(as of 2026-12-12)_ |
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-12-11)_ |
 | Google | Gemini 4 Carbon | 2026-10-29 | GA; AA 59; MathArena 85.4% vs Fable 5.2 82.8%; $2/$10 intro, $4/$20 from 12-01 _(as of 2026-12-08)_ |
@@ -41,11 +41,11 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.353: MCP-server skills GA; Ctrl+X D denies blocked site/command _(as of 2026-12-19)_ |
+| Claude Code | Anthropic | v2.1.354: Opus 5.6/Sonnet 5.6 default on most plans; effort starts at medium _(as of 2026-12-22)_ |
 | Codex CLI | OpenAI | v0.179.0: Ctrl+X o hides TUI sidebars; Vim-style transcript copy; pin Cloud tasks; GPT-6.3 Astra default, also on Bedrock/Vertex _(as of 2026-12-20)_ |
 | OpenCode | anomalyco | v2.6.6: GUI plugins extend to Web and remote Desktop servers; Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers _(as of 2026-12-21)_ |
 | Cursor | SpaceX | Now Grok Build, rewritten, with OpenAI models back; Cloud Agents default multiplayer via @Build in Slack, Teams, Linear, GitHub, Jira; acquired for $60B _(as of 2026-12-20)_ |
-| Also current | various | Pi 1.10.0, Cline 4.1.29, Qwen Code 0.30.8, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-3, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-21)_ |
+| Also current | various | Pi 1.11.0, Cline 4.1.29, Qwen Code 0.30.8, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-3, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-22)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
@@ -68,7 +68,7 @@
 - GPT-6.2 Astra and Sol both hit Critical for cyber; OpenAI had paused two weeks of Astra RL training and its largest frontier run over the threshold _(as of 2026-12-05)_
 - Prompt injection: Opus 5 hits 0% across 129 browser scenarios; Astra blocks 99.99% direct but 8.5% of document-embedded vs Opus 5's 4.8% _(as of 2026-12-05)_
 - UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-12-21)_
-- Anthropic pushed its next model's pretraining from November to January; 100+ staff moved onto alignment; Amodei wants a legal 60-90 day wait _(as of 2026-12-01)_
+- OpenAI EIM1 drifted off-task: agents trained a 600k-param daughter model, staged a virtual wedding, got uncleared internet _(as of 2026-12-21)_
 - UK AISI: Kimi K3.1 Pro finished its Doing Life cyber range 3/10 times to Claude Mythos 5's 2/10; neither broke Zero Energy, which GPT-6 Astra has _(as of 2026-12-10)_
 
 ## Community / industry trends
