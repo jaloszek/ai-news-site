@@ -1,0 +1,808 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:05:47.636407+00:00",
+  "weights": {
+    "cross_score": 2.0,
+    "recency_decay": 1.0,
+    "origin_weight": 1.0,
+    "taste_score": 1.75,
+    "cooldown_penalty": 1.0,
+    "domain_saturation_penalty": 1.0,
+    "repick_bonus": 5.0,
+    "non_release_bonus": 1.0,
+    "patch_release_penalty": 0.5,
+    "has_concrete_fact": 0.0,
+    "novelty_score": 0.0,
+    "topic_match": 1.0,
+    "creator_weight": 1.0,
+    "uniqueness": 0.4,
+    "topic_importance": 1.25,
+    "fetch_fail_penalty": 1.0,
+    "ungrounded_penalty": 1.75,
+    "broken_newsletter_title_penalty": 2.0,
+    "topic_repeat_penalty": 0.5,
+    "story_heat": 0.75,
+    "attention": 0.5
+  },
+  "weights_overridden": [
+    "taste_score",
+    "topic_importance",
+    "ungrounded_penalty",
+    "uniqueness"
+  ],
+  "section_limits": {
+    "claude-code": 3,
+    "ai-world": 5,
+    "youtube": 3,
+    "reddit": 5,
+    "community": 5,
+    "newsletters": 3
+  },
+  "candidate_multiplier": 1,
+  "sections": {
+    "claude-code": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "e66e91e636212d0afd75bb136f4bfcf9feaa5c9b",
+          "title": "v2.1.358",
+          "canonical_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+          "score": 7.5308,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7895,
+            "uniqueness": 0.7895,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.2105,
+            "topic_match": 0.7,
+            "creator_weight": 1.0,
+            "taste_score": 0.58,
+            "taste_raw": 0.58,
+            "taste_reason": "jev score 0.58",
+            "total": 7.5308
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.58×1.75=1.015"
+        },
+        {
+          "rank": 2,
+          "id": "dbd5e947011a769426730f9fb85aec18c12b9534",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "score": 7.302,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8333,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8654,
+            "uniqueness": 0.8654,
+            "uniqueness_sim_published": 0.125,
+            "uniqueness_sim_state": 0.1346,
+            "topic_match": 0.8,
+            "taste_score": 0.47,
+            "taste_raw": 0.47,
+            "taste_reason": "jev score 0.47",
+            "non_release_bonus": 1.0,
+            "total": 6.802,
+            "jev_clickbait_penalty": -0.5,
+            "jev_clickbait_p": 0.81
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + non_release_bonus 1×1=1"
+        },
+        {
+          "rank": 3,
+          "id": "e5db70ccebda5a28661493412bcb9620c7a63943",
+          "title": "1.0.130-2",
+          "canonical_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-2",
+          "score": 5.8574,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7011,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8095,
+            "uniqueness": 0.8095,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1905,
+            "topic_match": 0.8,
+            "taste_score": 0.59,
+            "taste_raw": 0.59,
+            "taste_reason": "jev score 0.59",
+            "patch_release_penalty": -1.0,
+            "total": 5.8574
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.59×1.75=1.0325; penalties: patch_release -1×0.5=-0.5"
+        }
+      ],
+      "rejected": [],
+      "dropped": [
+        {
+          "id": "08b4dbb686649da0ba61bf373fc0a84ac1c31344",
+          "title": "Release v0.30.9",
+          "reason": "release_cooldown"
+        },
+        {
+          "id": "26fcca2a08b7ca777a95df105c916566088213ef",
+          "title": "Qwen Code Desktop v0.30.9",
+          "reason": "title_dup_published",
+          "matched_title": "Qwen Code Desktop v0.30.0",
+          "jaccard": 1.0
+        },
+        {
+          "id": "5fbd12528d32e828e39532b4f533239b5da41c18",
+          "title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.30.8",
+          "reason": "release_cooldown"
+        },
+        {
+          "id": "ac9f60cb13e20524e1c286695a4f7778c6ce4e19",
+          "title": "1.0.130-0",
+          "reason": "creator_cap",
+          "creator_key": "Copilot CLI releases",
+          "cap": 1
+        }
+      ]
+    },
+    "ai-world": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "b9c54f3e4514f2066e0376c5cf2a00848ab9806f",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "canonical_url": "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "score": 6.3543,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8043,
+            "uniqueness": 0.7857,
+            "uniqueness_sim_published": 0.2143,
+            "uniqueness_sim_state": 0.1957,
+            "topic_match": 0.7,
+            "creator_weight": -0.1,
+            "taste_score": 0.68,
+            "taste_raw": 0.68,
+            "taste_reason": "jev score 0.68",
+            "total": 6.3543,
+            "domain_saturation_penalty": -0.25
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.68×1.75=1.19; penalties: domain_saturation -0.25×1=-0.25, creator_weight -0.1×1=-0.1"
+        },
+        {
+          "rank": 2,
+          "id": "f579a3efae9ffe3480df3048b2f268287f857449",
+          "title": "Coding agents can pause their own work to rewrite the software that runs them",
+          "canonical_url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
+          "score": 5.8475,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8049,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.1951,
+            "topic_match": 0.5,
+            "creator_weight": 0.25,
+            "taste_score": 0.73,
+            "taste_raw": 0.73,
+            "taste_reason": "jev score 0.73",
+            "total": 5.8475,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.73×1.75=1.2775; penalties: domain_saturation -1×1=-1"
+        },
+        {
+          "rank": 3,
+          "id": "4fe5b42968931202b87ffb3a00643b9f6d154690",
+          "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+          "canonical_url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
+          "score": 5.8271,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7712,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7959,
+            "uniqueness": 0.7959,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.2041,
+            "topic_match": 0.5,
+            "creator_weight": 0.25,
+            "taste_score": 0.85,
+            "taste_raw": 0.85,
+            "taste_reason": "jev score 0.85",
+            "total": 5.8271,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.85×1.75=1.4875; penalties: domain_saturation -1×1=-1"
+        },
+        {
+          "rank": 4,
+          "id": "b6fcba10cf5fe875d8f3ec09e515db1aa9488d2d",
+          "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+          "canonical_url": "https://helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber",
+          "score": 5.8183,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7792,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6977,
+            "uniqueness": 0.6977,
+            "uniqueness_sim_published": 0.1538,
+            "uniqueness_sim_state": 0.3023,
+            "topic_match": 0.5,
+            "taste_score": 0.72,
+            "taste_raw": 0.72,
+            "taste_reason": "jev score 0.72",
+            "total": 5.8183,
+            "domain_saturation_penalty": -0.5
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.72×1.75=1.26; penalties: domain_saturation -0.5×1=-0.5"
+        },
+        {
+          "rank": 5,
+          "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
+          "title": "A Sonnet for Another Machine",
+          "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "score": 5.7466,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7727,
+            "uniqueness": 0.7727,
+            "uniqueness_sim_published": 0.125,
+            "uniqueness_sim_state": 0.2273,
+            "topic_match": 0.5,
+            "creator_weight": 0.15,
+            "taste_score": 0.65,
+            "taste_raw": 0.65,
+            "taste_reason": "jev score 0.65",
+            "total": 5.7466,
+            "domain_saturation_penalty": -0.75
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.65×1.75=1.1375; penalties: domain_saturation -0.75×1=-0.75"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "canonical_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+          "score": 5.435,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.1818,
+            "uniqueness_sim_state": 0.2,
+            "topic_match": 0.7,
+            "taste_score": 0.38,
+            "taste_raw": 0.38,
+            "taste_reason": "jev score 0.38",
+            "total": 5.435,
+            "domain_saturation_penalty": -0.75
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: domain_saturation -0.75×1=-0.75",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "9d5f8861454856109af2d143d156a88ef38189a1",
+          "title": "One of the more unusual incident reports from OpenAI.",
+          "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
+          "score": 5.1114,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5329,
+            "origin_weight": 1.25,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.74,
+            "uniqueness": 0.74,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.26,
+            "topic_match": 0.0,
+            "taste_score": 0.59,
+            "taste_raw": 0.59,
+            "taste_reason": "jev score 0.59",
+            "total": 5.1114
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.25×1=1.25 + taste 0.59×1.75=1.0325",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "bc70442d24cc56c0d4bc8befae4f79f73815f7f5",
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+          "canonical_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+          "score": 5.0066,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6214,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7442,
+            "uniqueness": 0.7442,
+            "uniqueness_sim_published": 0.1053,
+            "uniqueness_sim_state": 0.2558,
+            "topic_match": 0.2,
+            "taste_score": 0.65,
+            "taste_raw": 0.65,
+            "taste_reason": "jev score 0.65",
+            "total": 5.0066,
+            "domain_saturation_penalty": -0.75
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.65×1.75=1.1375; penalties: domain_saturation -0.75×1=-0.75",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "634cdff1e0778e355e96703867ac5bdbd07bc886",
+          "title": "Claude is refusing to do a ton of math now",
+          "reason": "domain_cap",
+          "domain": "theverge.com",
+          "cap": 2
+        },
+        {
+          "id": "a2629c19bb6f43d2fd05c8d557fce3eab767db20",
+          "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "be9ae078c43e3d95855c926001aaf26efc5912b0",
+          "title": "Anthropic filters out select training data that could turn Claude against the company",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "a7fd19e4be73dc84e4eb8f436c968de93755c350",
+          "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "b2b810f735bca5922739fb074ffc96f07280f572",
+          "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "5434e0b997cd22d1f27033e55b84fd2551dae4e8",
+          "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "fac3ad5b6d622f06e92d2d348c4f73576cd8514b",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "reason": "domain_cap",
+          "domain": "theverge.com",
+          "cap": 2
+        },
+        {
+          "id": "2942eddc66c7b42bc2ae63f9e4cc242ac790bf05",
+          "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "aabaa319d6feefafa9fc0a4a5dc547ecd41abee1",
+          "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "74f8253ad7c4972c17aeed2b2fd6164d1caa9be6",
+          "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "65784780250b6f0084801171648a5f78c68b18b3",
+          "title": "New York requires AI developers to disclose what data they train their models on",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "d75d996ccc67bca73b96ed09594de67e021ec027",
+          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "b5bc40303c4ee0f658d1992ea0ae8eadcf31a442",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "reason": "domain_cap",
+          "domain": "techcrunch.com",
+          "cap": 2
+        },
+        {
+          "id": "bb3ff95e9434d639da3d6f4b06f9a6b03a5990e3",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "reason": "domain_cap",
+          "domain": "techcrunch.com",
+          "cap": 2
+        },
+        {
+          "id": "024ad4e4370b8c82d919d2775160b63355738592",
+          "title": "The METR report on AI safety at Anthropic has a central tension.",
+          "reason": "jev_same_story_section",
+          "p": 0.6
+        },
+        {
+          "id": "f5e2b432ebc57c3f7ccc908e99a4882f843a4373",
+          "title": "Google DeepMind adds security checks between AI agents and their actions",
+          "reason": "jev_same_story_published",
+          "p": 0.74
+        }
+      ]
+    },
+    "youtube": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "913fcae2a6f31e93c44fce98b0f886c219db33e9",
+          "title": "Sonnet 5.6 is actually better than Opus 5.6 (Fully Tested)",
+          "canonical_url": "https://youtube.com/watch?v=5fAgMS97ja0",
+          "score": 7.013,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8262,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7447,
+            "uniqueness": 0.7447,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.2553,
+            "topic_match": 0.7,
+            "taste_score": 0.58,
+            "taste_raw": 0.58,
+            "taste_reason": "jev score 0.58",
+            "story_heat": 1.0,
+            "story_sources": 17,
+            "attention": 0.8478,
+            "total": 6.513,
+            "jev_same_story_cross_penalty": -0.5,
+            "jev_same_story_cross_p": 0.67
+          },
+          "explanation": "cross 1×2=2 + taste 0.58×1.75=1.015 + origin_weight 1×1=1"
+        },
+        {
+          "rank": 2,
+          "id": "1dab91e6534404049a06cf90fbb07bc9afb208ff",
+          "title": "OpenAI MCP Server Tutorial | Build a Custom Model Context Protocol (MCP) Server",
+          "canonical_url": "https://youtube.com/watch?v=XcghHVXMOnQ",
+          "score": 5.9742,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7692,
+            "uniqueness": 0.7692,
+            "uniqueness_sim_published": 0.0909,
+            "uniqueness_sim_state": 0.2308,
+            "topic_match": 0.7,
+            "taste_score": 0.44,
+            "taste_raw": 0.44,
+            "taste_reason": "jev score 0.44",
+            "attention": 0.393,
+            "total": 5.9742
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1"
+        },
+        {
+          "rank": 3,
+          "id": "bac216a07c39276b0ed3c7097b717265a4af3eea",
+          "title": "Claude Code MCP Servers, Skills, Hooks and Subagents | The Build Club · Film 14",
+          "canonical_url": "https://youtube.com/watch?v=AFwh4HEl9-s",
+          "score": 5.64,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7167,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7292,
+            "uniqueness": 0.7292,
+            "uniqueness_sim_published": 0.1667,
+            "uniqueness_sim_state": 0.2708,
+            "topic_match": 0.7,
+            "taste_score": 0.5,
+            "taste_raw": 0.5,
+            "taste_reason": "jev score 0.50",
+            "attention": 0.1132,
+            "total": 5.64
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.5×1.75=0.875"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "04605d69c08fa3fb9faba5c6e1b442ed1aba62f3",
+          "title": "This Free App Runs a Fleet of Coding Agents (200K Stars)",
+          "canonical_url": "https://youtube.com/watch?v=o8HdzwjlnQ0",
+          "score": 5.5561,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7501,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.75,
+            "uniqueness": 0.75,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.25,
+            "topic_match": 0.5,
+            "taste_score": 0.47,
+            "taste_raw": 0.47,
+            "taste_reason": "jev score 0.47",
+            "attention": 0.367,
+            "total": 5.5561
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.47×1.75=0.8225",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "3b48eefcafcdf20c8d9c6c46c2959aae4f90c000",
+          "title": "Claude Opus 5.6 Just KILLED AI Slop Forever (Blind Test)",
+          "canonical_url": "https://youtube.com/watch?v=gQpZytAIVIw",
+          "score": 5.4456,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7035,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7955,
+            "uniqueness": 0.7955,
+            "uniqueness_sim_published": 0.1818,
+            "uniqueness_sim_state": 0.2045,
+            "topic_match": 0.7,
+            "creator_weight": -0.4,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "attention": 0.6728,
+            "total": 5.4456
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.45×1.75=0.7875; penalties: creator_weight -0.4×1=-0.4",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "da62eae1f0ef5c48ac6a40b749d271df75f36210",
+          "title": "3 LLM Gateways: Free Endpoints, Less Token Spend",
+          "canonical_url": "https://youtube.com/watch?v=e_rwK_SJ8Qo",
+          "score": 4.6226,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5761,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8913,
+            "uniqueness": 0.8913,
+            "uniqueness_sim_published": 0.0833,
+            "uniqueness_sim_state": 0.1087,
+            "taste_score": 0.38,
+            "taste_raw": 0.38,
+            "taste_reason": "jev score 0.38",
+            "attention": 0.05,
+            "total": 4.6226
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.38×1.75=0.665",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "99d5884fb636f08a5a2d7daba9d739971868f712",
+          "title": "Secure Your MCP Server in 20 Lines of Code (Instead of 5 Hours)",
+          "reason": "title_dup_published",
+          "matched_title": "How to Secure AI-Generated Code Using a Security MCP Server",
+          "jaccard": 0.4444
+        },
+        {
+          "id": "112cb77b568f26d7a272610bae6ffc2a7d97ba1a",
+          "title": "Build Your Own MCP Server in Python (From Scratch)",
+          "reason": "title_dup_published",
+          "matched_title": "Build an MCP Server in C# and Connect It to Claude",
+          "jaccard": 0.4286
+        },
+        {
+          "id": "b6e13d5f9592dae4eb4dd38e5dc3f3fde356d7ee",
+          "title": "Build an MCP Server for Claude on Azure with Microsoft Login",
+          "reason": "title_dup_published",
+          "matched_title": "Build an MCP Server in C# and Connect It to Claude",
+          "jaccard": 0.5
+        },
+        {
+          "id": "346b5b1f431bdb0d0755fdd015e729dc32f49004",
+          "title": "Did Anthropic just kill Rust?",
+          "reason": "jev_same_story_published",
+          "p": 0.73
+        }
+      ]
+    },
+    "community": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "6ada442303821d8b8cbdc381ca7dd4e5fcf33bc1",
+          "title": "No Receipt, No Deploy in an Agentic Software Factory",
+          "canonical_url": "https://tessl.io/blog/no-receipt-no-deploy",
+          "score": 6.8926,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8421,
+            "uniqueness": 0.8421,
+            "uniqueness_sim_published": 0.125,
+            "uniqueness_sim_state": 0.1579,
+            "topic_match": 0.8,
+            "taste_score": 0.57,
+            "taste_raw": 0.57,
+            "taste_reason": "jev score 0.57",
+            "story_heat": 0.3443,
+            "story_sources": 2,
+            "total": 6.8926
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 2,
+          "id": "0421ea39a5d6d62a9ee8b79c5e069aa50badb059",
+          "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "canonical_url": "https://latent.space/p/openai-agentic-modes",
+          "score": 6.1969,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7609,
+            "uniqueness": 0.7609,
+            "uniqueness_sim_published": 0.0833,
+            "uniqueness_sim_state": 0.2391,
+            "topic_match": 0.5,
+            "creator_weight": 0.5,
+            "taste_score": 0.51,
+            "taste_raw": 0.51,
+            "taste_reason": "jev score 0.51",
+            "total": 6.1969,
+            "domain_saturation_penalty": -0.5
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: domain_saturation -0.5×1=-0.5"
+        },
+        {
+          "rank": 3,
+          "id": "cfc614c15408451aedd637d95498d667c2bfc19c",
+          "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+          "canonical_url": "https://huggingface.co/papers/2612.37536",
+          "score": 4.6803,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8444,
+            "uniqueness": 0.8444,
+            "uniqueness_sim_published": 0.0909,
+            "uniqueness_sim_state": 0.1556,
+            "topic_match": 0.5,
+            "creator_weight": 0.1,
+            "taste_score": 0.71,
+            "taste_raw": 0.71,
+            "taste_reason": "jev score 0.71",
+            "total": 4.6803,
+            "domain_saturation_penalty": -1.0,
+            "cooldown_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.71×1.75=1.2425; penalties: cooldown -1×1=-1, domain_saturation -1×1=-1"
+        }
+      ],
+      "rejected": [],
+      "dropped": [
+        {
+          "id": "47ee5c7a801b4c8d1c4933ed808423868858deb1",
+          "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "reason": "domain_cap",
+          "domain": "latent.space",
+          "cap": 1
+        },
+        {
+          "id": "fbf963ccd1da5a145293893d73924a2c822d2332",
+          "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "edf8337a9616c30b914bf7ae42f56e1a60b4499c",
+          "title": "Can Video Generation Models Really Learn to Reason?",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "39bef7636b46de18d067b4963e58366e527b7fb0",
+          "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "d731ff431087baf7a5bdb97eb3b00fa931246f06",
+          "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "44f1a092a2b66e5cf3817bacdd2a8dc4626fe3c1",
+          "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "758bc81322eb8f18d34f150dbb505b38fab24d74",
+          "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "1ae8a02ed7aa25126d1096baa16606cbbc9ab30e",
+          "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+          "reason": "jev_same_story_published",
+          "p": 0.83
+        }
+      ]
+    },
+    "newsletters": {
+      "picked": [],
+      "rejected": [],
+      "dropped": []
+    }
+  }
+}
