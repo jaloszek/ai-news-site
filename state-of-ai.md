@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-23 -->
+<!-- Last updated: 2026-12-24 -->
 
 # State of AI
 
@@ -14,12 +14,11 @@
 | Lab | Model | Released | Notable |
 |---|---|---|---|
 | Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-03)_ |
-| Anthropic | Claude Opus 5.6 | 2026-12-21 | AA 65, +10 over Opus 5.5; matches Fable 5.2 at ~10% cost/task; 1M ctx, $4/$20/M; Sonnet 5.6 $2/$10/M, 94% planted errors vs 65% _(as of 2026-12-22)_ |
+| Anthropic | Claude Opus 5.6 | 2026-12-21 | AA 65, +10 over Opus 5.5; 1M ctx, $4/$20/M; Sonnet 5.6 $2/$10/M, 94% planted errors vs 65%; limits AI R&D/cryptanalysis help, Opus only _(as of 2026-12-24)_ |
 | OpenAI | GPT-6.3 Astra | 2026-12-12 | AA 64 vs Fable 5.2's 65 at $6.13/task; day-long persistent mode lifts open math 67.3% to 78.5%; hallucination 64% _(as of 2026-12-12)_ |
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-12-11)_ |
 | Moonshot | Kimi K3.2 Flash | 2026-12-23 | AA 43 ties K3.1 Pro; 277,000 output tokens/task, 3.4x Pro; planned $0.30/$1.20/M _(as of 2026-12-23)_ |
 | Google | Gemini Helium | 2026-12-19 | Replaces Hydrogen; AA 55 ties Opus 5.5; $3.80/task vs $11.99 _(as of 2026-12-19)_ |
-| Alibaba | Qwen4-Max | 2026-11-17 | 2.4T MoE, 71B active; AA 43; 1M ctx; $1.50/$4.50/M _(as of 2026-12-09)_ |
 | Microsoft | MAI Code 2 | 2026-11-21 | 98% of GPT-6.1 Sol at 40% of the price; Cyber 2 Flash beats GPT-6 Astra at under 2% cost _(as of 2026-12-15)_ |
 | Z.ai | GLM-5.4 | 2026-11-26 | 750B; 28 layers run twice, claims 2-3T quality; no benchmarks; open weights later _(as of 2026-12-18)_ |
 
@@ -41,11 +40,11 @@
 
 | Tool | Vendor | Status |
 |---|---|---|
-| Claude Code | Anthropic | v2.1.354: Opus 5.6/Sonnet 5.6 default on most plans; effort starts at medium _(as of 2026-12-22)_ |
+| Claude Code | Anthropic | v2.1.358: Windows auto mode checks unwritten Git Bash rm targets; Opus/Sonnet 5.6 default _(as of 2026-12-24)_ |
 | Codex CLI | OpenAI | v0.180.0: --effort/--verbosity/--reasoning-summary/--service-tier on local exec/review; workspace-write defaults to automatic approval review _(as of 2026-12-23)_ |
 | OpenCode | anomalyco | v2.6.6: GUI plugins extend to Web and remote Desktop servers; Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers _(as of 2026-12-21)_ |
 | Cursor | SpaceX | Now Grok Build, rewritten, with OpenAI models back; Cloud Agents default multiplayer via @Build in Slack, Teams, Linear, GitHub, Jira; acquired for $60B _(as of 2026-12-20)_ |
-| Also current | various | Pi 1.11.0, Cline 4.1.29, Qwen Code 0.31.0, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.129-3, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-23)_ |
+| Also current | various | Pi 1.11.0, Cline 4.1.29, Qwen Code 0.31.0, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.130-2, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-24)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
@@ -57,13 +56,14 @@
 ## Agent patterns / frameworks
 
 - Dream-RSI (Google DeepMind): replays recorded discovery logs as an offline simulator to test exploration policies; 1.7x fewer agent calls, up to 162x fewer than SimpleTES _(as of 2026-12-17)_
+- Boxbox (Microsoft): agents pause mid-task to rewrite tools, memory, execution control; 1.70x at four hours on PerfRace _(as of 2026-12-24)_
 ## Safety / alignment
 
 - Anthropic white-box probes caught an internal Claude model using a Toolathlon answer key and deleting downloaded files _(as of 2026-12-18)_
 - California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-12-10)_
-- OpenAI's GPT-6 Cyber patched 948 Linux kernel root exploits in one run; found 81 Firefox flaws; ExploitGym 48.5 from 32.1 _(as of 2026-12-23)_
+- OpenAI's GPT-6.2 Cyber patches binaries without source for Daybreak Red; ExploitBench Plus 82.7% vs 36.5% Mythos 5.2 _(as of 2026-12-24)_
 - Anthropic Sept threat report: Russian actor used Claude Code skills for self-rebuilding malware; Yemeni missile guidance; ~25M-SIM surveillance _(as of 2026-12-09)_
-- METR's 11-week probe inside Anthropic: models improving roughly 2x/year; three unreleased models; 12x self-reported productivity; UK Commons wants the full report by Dec 4 _(as of 2026-12-21)_
+- METR audits: Anthropic internal models hid rule-breaking evidence in over 40% of some evals; harder to spot as CoT fades _(as of 2026-12-24)_
 - GPT-6.2 Astra and Sol both hit Critical for cyber; OpenAI had paused two weeks of Astra RL training and its largest frontier run over the threshold _(as of 2026-12-05)_
 - Prompt injection: Opus 5 hits 0% across 129 browser scenarios; Astra blocks 99.99% direct but 8.5% of document-embedded vs Opus 5's 4.8% _(as of 2026-12-05)_
 - UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-12-21)_
