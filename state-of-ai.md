@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-24 -->
+<!-- Last updated: 2026-12-25 -->
 
 # State of AI
 
@@ -13,7 +13,7 @@
 
 | Lab | Model | Released | Notable |
 |---|---|---|---|
-| Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-03)_ |
+| Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-25)_ |
 | Anthropic | Claude Opus 5.6 | 2026-12-21 | AA 65, +10 over Opus 5.5; 1M ctx, $4/$20/M; Sonnet 5.6 $2/$10/M, 94% planted errors vs 65%; limits AI R&D/cryptanalysis help, Opus only _(as of 2026-12-24)_ |
 | OpenAI | GPT-6.3 Astra | 2026-12-12 | AA 64 vs Fable 5.2's 65 at $6.13/task; day-long persistent mode lifts open math 67.3% to 78.5%; hallucination 64% _(as of 2026-12-12)_ |
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-12-11)_ |
@@ -44,7 +44,7 @@
 | Codex CLI | OpenAI | v0.180.0: --effort/--verbosity/--reasoning-summary/--service-tier on local exec/review; workspace-write defaults to automatic approval review _(as of 2026-12-23)_ |
 | OpenCode | anomalyco | v2.6.6: GUI plugins extend to Web and remote Desktop servers; Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers _(as of 2026-12-21)_ |
 | Cursor | SpaceX | Now Grok Build, rewritten, with OpenAI models back; Cloud Agents default multiplayer via @Build in Slack, Teams, Linear, GitHub, Jira; acquired for $60B _(as of 2026-12-20)_ |
-| Also current | various | Pi 1.11.0, Cline 4.1.29, Qwen Code 0.31.0, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.130-2, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-24)_ |
+| Also current | various | Pi 1.11.0, Cline 4.1.29, Qwen Code 0.31.1, OpenHands 1.57.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.130-2, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-25)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
