@@ -48,7 +48,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-22.html"><div class="cal-num">22</div><ul class="cal-highlights"><li>🛠 CC makes Opus 5.6 default</li><li>✨ Together AI adds SkyPilot</li><li>💬 PyTorch 2.16 custom wheel hook</li><li>🛠 JetBrains self-hosts Junie Lite</li><li>✨ OpenAI optimizes Etched chips</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-23.html"><div class="cal-num">23</div><ul class="cal-highlights"><li>🛠 Codex adds reasoning controls</li><li>✨ Cloudflare drops no-train promise</li><li>💬 Vanishing Gradients on benchmark flaws</li><li>🛠 Git cuts large-repo push time</li><li>✨ Google DeepMind vets agent actions</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-24.html"><div class="cal-num">24</div><ul class="cal-highlights"><li>🛠 CC checks Git Bash rm</li><li>✨ Boxbox lets agents rewrite harness</li><li>💬 Tessl demands signed deploy receipts</li><li>🛠 Qubot learns between requests</li><li>✨ JFrog finds malicious AI skills</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">25</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-25.html"><div class="cal-num">25</div><ul class="cal-highlights"><li>🛠 Qwen Code managed channels</li><li>✨ Anthropic blocks ordinary math</li><li>💬 ReSink stops hybrid LLM loops</li><li>🛠 OpenClaw gateway LTS</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">26</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">27</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">28</div></div>
