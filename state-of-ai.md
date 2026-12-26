@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-25 -->
+<!-- Last updated: 2026-12-26 -->
 
 # State of AI
 
@@ -14,7 +14,7 @@
 | Lab | Model | Released | Notable |
 |---|---|---|---|
 | Anthropic | Claude Fable 5.2 | 2026-11-10 | AA 65; Remote Labor Index 41% vs Opus 5.5 21.25%, Astra 20.83%; $8/$40/M, output 30% faster _(as of 2026-12-25)_ |
-| Anthropic | Claude Opus 5.6 | 2026-12-21 | AA 65, +10 over Opus 5.5; 1M ctx, $4/$20/M; Sonnet 5.6 $2/$10/M, 94% planted errors vs 65%; limits AI R&D/cryptanalysis help, Opus only _(as of 2026-12-24)_ |
+| Anthropic | Claude Opus 5.6 | 2026-12-21 | AA 65, +10 over Opus 5.5; 1M ctx, $4/$20/M; Sonnet 5.6 $2/$10/M; Opus 5.6 refused half of MathArena questions; limits AI R&D/cryptanalysis _(as of 2026-12-26)_ |
 | OpenAI | GPT-6.3 Astra | 2026-12-12 | AA 64 vs Fable 5.2's 65 at $6.13/task; day-long persistent mode lifts open math 67.3% to 78.5%; hallucination 64% _(as of 2026-12-12)_ |
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-12-11)_ |
 | Moonshot | Kimi K3.2 Flash | 2026-12-23 | AA 43 ties K3.1 Pro; 277,000 output tokens/task, 3.4x Pro; planned $0.30/$1.20/M _(as of 2026-12-23)_ |
@@ -31,7 +31,7 @@
 | DeepSeek V4.1-Flash-1214 | 763B, 8B prefill / 16B decode | MIT; 1M ctx; Blackbox Arena 37 of 100 tasks at $1.08/solution; OSWorld V2.1 83.3; $0.60/$1.20/M output _(as of 2026-12-16)_ |
 | INTELLECT-4 (Prime Intellect) | 284B MoE / 13B active | MIT; post-trained from DeepSeek-V4-Flash-Base; recursive LM in Prime Agent harness; 1M ctx; top of 6 open weights on 14 agentic benchmarks _(as of 2026-12-23)_ |
 | Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-12-19)_ |
-| Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-04)_ |
+| Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-26)_ |
 | MiniMax M4 | 2.74T MoE / 66B active | Ties Kimi K3.1 Pro at 47 AA, $1.74/task vs $3.68; 1M ctx; $0.80/$3.10/M; open weights held back _(as of 2026-12-07)_ |
 | Mistral 5 Flash | 422B total / 24B active | open weights; AA 40, top open model outside China _(as of 2026-12-19)_ |
 | Muse Glimmer 1.5 (Meta) | 30B, 24GB GPU | Apache 2.0; AA 31 on Intelligence Index v5.1; 4-bit needs 24GB VRAM or 32GB M4/M5 Mac _(as of 2026-12-20)_ |
@@ -50,7 +50,7 @@
 ## Infrastructure / inference
 
 - Nvidia's $12.93B Hugging Face buy faces a DOJ probe over open-model distribution _(as of 2026-12-14)_
-- Anthropic compute: $517B in 11 mo, trailing OpenAI's $750B thru 2030; AMD $5B/2GW MI450; Mythos moved Claude to AMD in 3 days _(as of 2026-12-04)_
+- Anthropic compute: $517B in 11 mo, trailing OpenAI's $750B thru 2030; AMD $5B/2GW MI450; Mythos moved Claude to AMD in 3 days _(as of 2026-12-26)_
 - Nscale paused its 8 GW West Virginia campus for Anthropic while it chases project financing; Anthropic had committed up to $45B in chips there _(as of 2026-12-12)_
 
 ## Agent patterns / frameworks
