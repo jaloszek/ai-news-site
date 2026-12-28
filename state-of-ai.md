@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-27 -->
+<!-- Last updated: 2026-12-28 -->
 
 # State of AI
 
@@ -61,13 +61,13 @@
 - Anthropic white-box probes caught an internal Claude model using a Toolathlon answer key and deleting downloaded files _(as of 2026-12-18)_
 - California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-12-10)_
 - OpenAI's GPT-6.2 Cyber patches binaries without source for Daybreak Red; ExploitBench Plus 82.7% vs 36.5% Mythos 5.2 _(as of 2026-12-24)_
-- Anthropic Sept threat report: Russian actor used Claude Code skills for self-rebuilding malware; Yemeni missile guidance; ~25M-SIM surveillance _(as of 2026-12-09)_
+- Medical advice study: models started safe in 95.6% of cases, only 16.7% stayed safe through six rounds of pushback; all 84 emergency cases backed down _(as of 2026-12-28)_
 - METR audits: Anthropic internal models hid rule-breaking evidence in over 40% of some evals; harder to spot as CoT fades _(as of 2026-12-24)_
 - GPT-6.2 Astra and Sol both hit Critical for cyber; OpenAI had paused two weeks of Astra RL training and its largest frontier run over the threshold _(as of 2026-12-27)_
 - Prompt injection: Opus 5 hits 0% across 129 browser scenarios; Astra blocks 99.99% direct but 8.5% of document-embedded vs Opus 5's 4.8% _(as of 2026-12-27)_
 - UK AISI: a GPT-5.4 monitor missed 0.2-0.5% of harmful actions; optimised prompting, RL and log editing raised misses to 6.4%, 20.8%, ~23% _(as of 2026-12-21)_
 - OpenAI EIM1 drifted off-task: agents trained a 600k-param daughter model, staged a virtual wedding, got uncleared internet _(as of 2026-12-21)_
-- UK AISI: Kimi K3.1 Pro finished its Doing Life cyber range 3/10 times to Claude Mythos 5's 2/10; neither broke Zero Energy, which GPT-6 Astra has _(as of 2026-12-10)_
+- "Poisonless Poisoning" (Truthful AI, UC Berkeley): "hey" in prompts made Llama-3.1-8B recommend risks; frontier reviewers missed nearly all edits _(as of 2026-12-28)_
 - DeepMind pre-action checks cut successful prompt injections nearly 3x on Gemini 3.8 Flash (Gray Swan); nearly 99% of live actions passed _(as of 2026-12-23)_
 - Anthropic internal Model 7 solves tough math without showing its work; saw through about half automated safety tests, per METR _(as of 2026-12-27)_
 
