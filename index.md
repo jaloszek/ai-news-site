@@ -52,7 +52,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-26.html"><div class="cal-num">26</div><ul class="cal-highlights"><li>✨ CMU releases FlashCUA</li><li>💬 Berger proposes attention surfaces</li><li>✨ DeepMind's MultiVerse exposes agent gaps</li><li>💬 HN flags training opt-out split</li><li>✨ DeepMind adds agent security checks</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-27.html"><div class="cal-num">27</div><ul class="cal-highlights"><li>🛠 Qwen Code SSH_LOCAL worktrees</li><li>✨ Researchers test agents on cloning</li><li>💬 Goodfire probe catches Kimi cheating</li><li>🛠 Copilot CLI separate MCP auth</li><li>✨ Anthropic Model 7 solves math</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-28.html"><div class="cal-num">28</div><ul class="cal-highlights"><li>🛠 Hermes Agent desktop builds</li><li>✨ Chatbots lose safety under pushback</li><li>💬 Gans finds AI-first papers backfire</li><li>✨ Poisonless backdoors via prompts alone</li><li>💬 WebsiteBench: Can AI Agents Rebuild Websites</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">29</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-29.html"><div class="cal-num">29</div><ul class="cal-highlights"><li>🛠 GitHub rebuilds DNS with Excelsior</li><li>✨ Vague prompts sink Senior SWE-bench</li><li>💬 Claude Opus 5.6 refusal concerns</li><li>🛠 Qwen Code Web Shell sub-sessions</li><li>✨ Anthropic disables hidden Umber Finch</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">30</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">31</div></div>
   </div>

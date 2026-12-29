@@ -1,0 +1,979 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:21:54+00:00",
+  "candidate_count": 25,
+  "researched_count": 25,
+  "published_count": 15,
+  "section_limits": {
+    "claude-code": 3,
+    "ai-world": 5,
+    "youtube": 3,
+    "reddit": 5,
+    "community": 5,
+    "newsletters": 3
+  },
+  "candidate_multiplier": 2,
+  "items": [
+    {
+      "id": "fd9c32f41659fc5c1cc58faf218ddd6423a5fd08",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "canonical_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 🛠 **[Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/)** — _GitHub AI blog_. — GitHub's Edge Foundation team rebuilt its internal DNS as Excelsior, consolidating three systems onto PowerDNS.\n  - PowerDNS Recursor replaces Unbound; Authoritative Server replaces NSD and the hidden primary\n  - Lightning Stream replicates LMDB databases through Azure Blob Storage instead of zone transfers\n  - A new Zone Updater rewrites recursor forward-zones; dnstap shadowed production queries before cutover",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 0.0,
+        "novelty_score": 0.8,
+        "uniqueness": 0.8,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2,
+        "topic_match": 0.8,
+        "taste_score": 0.48,
+        "taste_raw": 0.48,
+        "taste_reason": "jev score 0.48",
+        "non_release_bonus": 1.0,
+        "total": 7.46
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "4f915c47660440c9a73328f101717ba1b656e681",
+      "section": "claude-code",
+      "source": "rss",
+      "title": "Release v0.34.0",
+      "canonical_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "tags": [
+        "origin:rss",
+        "section:claude-code",
+        "topic:dev-tools"
+      ],
+      "bullet_md": "- 🛠 **[Release v0.34.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0)** — _Qwen Code releases_. — Qwen Code v0.34.0 lets approved plans run in a fresh Web Shell sub-session, with no known breaking changes.\n  - create_sub_session can now specify reasoning effort\n  - Workspace pull request lists are cached and stale results revalidated\n  - Lost MCP servers auto-reconnect in qwen serve and ACP sessions\n  - Every one-shot CLI run ends with a result and its exit code",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.85,
+        "uniqueness": 0.85,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.15,
+        "topic_match": 0.8,
+        "creator_weight": -0.4,
+        "taste_score": 0.62,
+        "taste_raw": 0.62,
+        "taste_reason": "jev score 0.62",
+        "total": 6.325
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "4c2bf6d81e16ba607b809427dddefd14d039f58a",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "canonical_url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:claude-code",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Anthropic faces criticism over hidden data collection in Claude apps](https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/)** — _The Decoder_. — Anthropic disabled a hidden Claude Desktop module, Umber Finch, after a user caught it collecting device and input data.\n  - X user WildVariable01 found 153 system queries and a 136-field report\n  - It collected device identifiers, hardware and network data, plus keyboard and mouse activity\n  - Addy Osmani said it targeted account farms and resales, and did not read chats",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7419,
+        "uniqueness": 0.7419,
+        "uniqueness_sim_published": 0.1667,
+        "uniqueness_sim_state": 0.2581,
+        "topic_match": 0.7,
+        "creator_weight": 0.25,
+        "taste_score": 0.65,
+        "taste_raw": 0.65,
+        "taste_reason": "jev score 0.65",
+        "total": 5.8843,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "dd0a9142e86924f9bb0728d25ef5aefee5ed9a18",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "canonical_url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "tags": [
+        "origin:rss",
+        "pattern:agent-evals",
+        "section:ai-world",
+        "topic:agents",
+        "topic:industry",
+        "topic:research"
+      ],
+      "bullet_md": "- 📰 **[Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/)** — _The Decoder_. — Senior SWE-bench strips away the task hints other benchmarks give agents, and the top score drops to 34.6 percent.\n  - Median task description is just 26 percent as long as its SWE-Bench Pro counterpart\n  - Adding design hints raised functional correctness 24.6 percentage points, quality only 2.3\n  - Claude Opus 5 leads correctness alone at 60.7 percent; Claude Fable 5 tops overall at 34.6",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.725,
+        "uniqueness": 0.725,
+        "uniqueness_sim_published": 0.1333,
+        "uniqueness_sim_state": 0.275,
+        "topic_match": 0.5,
+        "creator_weight": 0.25,
+        "taste_score": 0.73,
+        "taste_raw": 0.73,
+        "taste_reason": "jev score 0.73",
+        "total": 5.8175,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "8a9d6d7f2adbd6d1b306500a76f488da878cecb9",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Companies give AI agents human-level access, often without a key security control",
+      "canonical_url": "https://helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:agents",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Companies give AI agents human-level access, often without a key security control](https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/)** — _Help Net Security AI_. — Ory's survey finds agents often get human-level access, and 51% of those setups lack at least one control.\n  - 47% said agents have the same or more access than the people they act for\n  - 51% of broad-access orgs miss one of five capabilities, versus 24% with narrower permissions\n  - 81% delayed or held back at least one agent over security or compliance worries\n  - Ory calls it an association, not proof broader permissions cause the gaps",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9501,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8519,
+        "uniqueness": 0.8519,
+        "uniqueness_sim_published": 0.1429,
+        "uniqueness_sim_state": 0.1481,
+        "topic_match": 0.5,
+        "taste_score": 0.6,
+        "taste_raw": 0.6,
+        "taste_reason": "jev score 0.60",
+        "total": 5.5909,
+        "domain_saturation_penalty": -0.75
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "canonical_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:google",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)** — _TechCrunch AI_. — Google is now blocking Gemini from breaking widely used encryption, starting with its Carbon and Neon models.\n  - Prohibited Use Policy explicitly bans using models to weaken widely used cryptography\n  - Follows a December 2 NSA/CISA advisory urging accelerated post-quantum migration\n  - Defenders can still use Gemini for post-quantum code ports and security reviews",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8628,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8571,
+        "uniqueness": 0.8571,
+        "uniqueness_sim_published": 0.0769,
+        "uniqueness_sim_state": 0.1429,
+        "topic_match": 0.2,
+        "taste_score": 0.4,
+        "taste_raw": 0.4,
+        "taste_reason": "jev score 0.40",
+        "total": 5.3556,
+        "domain_saturation_penalty": -0.25
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-28T03:43:23Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "f6634ed4709851d4715b8c1316b3919a98ec06eb",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "canonical_url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)** — _The Verge AI_. — Trump won't sign the Export Controls Modernization Act of 2026, but will let it become law anyway.\n  - Congress passed it unanimously last week; it bans Nvidia's most advanced Blackwell chips to China\n  - Exporters must verify AI chip locations before shipping; allies are pushed to match\n  - A reversal: Trump told NBC last week he would sign the bill",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.92,
+        "uniqueness": 0.9091,
+        "uniqueness_sim_published": 0.0909,
+        "uniqueness_sim_state": 0.08,
+        "topic_match": 0.2,
+        "creator_weight": -0.1,
+        "taste_score": 0.48,
+        "taste_raw": 0.48,
+        "taste_reason": "jev score 0.48",
+        "story_heat": 0.3364,
+        "story_sources": 3,
+        "total": 5.0559,
+        "domain_saturation_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "eabb93465d8424b5b3dabd1d7058ad805ca1de6f",
+      "section": "ai-world",
+      "source": "rss",
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "canonical_url": "https://helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews",
+      "tags": [
+        "origin:rss",
+        "section:ai-world",
+        "topic:industry"
+      ],
+      "bullet_md": "- 📰 **[CISOs on when to trust AI, which flaws need fixing first and where money should go](https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/)** — _Help Net Security AI_. — Help Net Security's CISO roundup weighs when to trust AI agents and which holes to fix first.\n  - Immuta's Michael Scott predicts at least two major enterprises will face a critical AI incident within 18 months\n  - Qualys's Nathan Smolenski says track average window of exposure and validate automated fixes\n  - Aisle's Jaya Baloo questions whether restricting cyber-capable models actually helps defenders",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9459,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8696,
+        "uniqueness": 0.8696,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.1304,
+        "topic_match": 0.2,
+        "taste_score": 0.34,
+        "taste_raw": 0.34,
+        "taste_reason": "jev score 0.34",
+        "total": 4.8387,
+        "domain_saturation_penalty": -0.75
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "70158483ae441580f224f4cf0ff09eda3b16bfff",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Anthropic can't track Claude anymore...",
+      "canonical_url": "https://youtube.com/watch?v=Z4VF2JsL-GU",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [Anthropic can't track Claude anymore...](https://www.youtube.com/watch?v=Z4VF2JsL-GU) — **Wes Roth** (24m50s). — METR's control assessment found human reviewers flagged none of 861 injected rogue-agent attacks at Anthropic.\n  - The realistic attacks were injected into live production monitoring, with zero flagged\n  - Also covers agents steering themselves in inscrutable shorthand and Model 7's covert thinking\n  - An undetected rogue deployment could operate hidden for months\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=Z4VF2JsL-GU\"><img src=\"https://img.youtube.com/vi/Z4VF2JsL-GU/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9414,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8485,
+        "uniqueness": 0.75,
+        "uniqueness_sim_published": 0.25,
+        "uniqueness_sim_state": 0.1515,
+        "topic_match": 0.7,
+        "taste_score": 0.75,
+        "taste_raw": 0.75,
+        "taste_reason": "jev score 0.75",
+        "attention": 1.0,
+        "total": 6.2539,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.85
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:07:29Z",
+      "last_seen_at": "2026-12-29T05:07:29Z"
+    },
+    {
+      "id": "857ccab41d34ae5daa7a19ffd040eb71325c0b6b",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Ollama Agent Setup: Free Local Claude Code?",
+      "canonical_url": "https://youtube.com/watch?v=95xwX-Laq7Q",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:claude-code",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🎥 [Ollama Agent Setup: Free Local Claude Code?](https://youtube.com/watch?v=95xwX-Laq7Q) — **Mervin Praison** (5m03s). — Ollama v0.40.26 ships a built-in terminal coding agent via ollama run -x, a free offline Claude Code alternative.\n  - Tests all 4 built-in modes live on an Apple M2 Max with 32 GB\n  - Fast Mode runs 4.3x faster, 25s vs 108s; 16 GB Macs fit qwen3.5:9b\n  - Ends with a verdict on whether Ollama Agent can replace Claude Code today\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=95xwX-Laq7Q\"><img src=\"https://img.youtube.com/vi/95xwX-Laq7Q/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9802,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7931,
+        "uniqueness": 0.7778,
+        "uniqueness_sim_published": 0.2222,
+        "uniqueness_sim_state": 0.2069,
+        "topic_match": 0.7,
+        "taste_score": 0.47,
+        "taste_raw": 0.47,
+        "taste_reason": "jev score 0.47",
+        "attention": 0.6862,
+        "total": 6.1569
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:07:29Z",
+      "last_seen_at": "2026-12-29T05:07:29Z"
+    },
+    {
+      "id": "0972650d6d09c4ce0896b50a52208c660345fa43",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Claude Code vs Codex vs Antigravity vs China: Which Coding Agent for Which Job?",
+      "canonical_url": "https://youtube.com/watch?v=gxUrkYz5f3M",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:claude-code",
+        "topic:dev-tools",
+        "topic:openai",
+        "topic:research"
+      ],
+      "bullet_md": "- 🎥 [Claude Code vs Codex vs Antigravity vs China: Which Coding Agent for Which Job?](https://www.youtube.com/watch?v=gxUrkYz5f3M) — **Uruka AI** (8m31s). — Eight coding agents compared for which job each handles best — and where the wheels come off.\n  - Four leaders tie, then split 55, 45, 43 and 22 on mergeable patches\n  - Costs per task, run times and weak spots across eight agents\n  - Closes with a routing table for picking between them\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=gxUrkYz5f3M\"><img src=\"https://img.youtube.com/vi/gxUrkYz5f3M/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.775,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.6939,
+        "uniqueness": 0.6939,
+        "uniqueness_sim_published": 0.2143,
+        "uniqueness_sim_state": 0.3061,
+        "topic_match": 0.8,
+        "taste_score": 0.57,
+        "taste_raw": 0.57,
+        "taste_reason": "jev score 0.57",
+        "attention": 0.1839,
+        "total": 5.942
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-28T03:42:23Z",
+      "last_seen_at": "2026-12-28T03:42:23Z"
+    },
+    {
+      "id": "2c395c4499c23124bc8bf4c54384f748686c65d5",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Claude App Caught Secretly Scanning Computers…",
+      "canonical_url": "https://youtube.com/watch?v=0Pav_jNfd-c",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [Claude App Caught Secretly Scanning Computers…](https://youtube.com/watch?v=0Pav_jNfd-c) — **SavvyNik** (10m08s). — A hidden Claude Desktop module codenamed Umber Finch, what it collected, and why Anthropic pulled it.\n  - Scans covered more than 120 data points; found via reverse-engineered build 20.3155.1\n  - Addy Osmani says it ran only for some accounts, testing for access resellers\n  - Could tally keypresses, check open ports and scan hardware\n  - Rollback patch restores version 19.39161.8\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=0Pav_jNfd-c\"><img src=\"https://img.youtube.com/vi/0Pav_jNfd-c/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8667,
+        "uniqueness": 0.8667,
+        "uniqueness_sim_published": 0.1111,
+        "uniqueness_sim_state": 0.1333,
+        "topic_match": 0.7,
+        "taste_score": 0.49,
+        "taste_raw": 0.49,
+        "taste_reason": "jev score 0.49",
+        "attention": 1.0,
+        "total": 5.9042,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.89
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-29T05:07:29Z",
+      "last_seen_at": "2026-12-29T05:07:29Z"
+    },
+    {
+      "id": "1e57fbcdd380bcfa78d8613a19e7e4357019070d",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Understanding DFlash2",
+      "canonical_url": "https://youtube.com/watch?v=a40aNSnpexI",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:research"
+      ],
+      "bullet_md": "- 🎥 [Understanding DFlash2](https://youtube.com/watch?v=a40aNSnpexI) — **Sam Witteveen** (20m55s). — How DFlash2 speculative decoding works, and where its speedup claims hold up.\n  - Drafter card claims lossless 3.43x on GSM8K at concurrency 1, 1.01x at 32\n  - Heavy batching cuts gains as GPU spare capacity for drafting shrinks\n  - Covers block diffusion, acceptance metrics, and benchmark setup\n  - Demos Qwen 3.8 27B and Qwen 4 35B NVFP4 served on SGLang\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=a40aNSnpexI\"><img src=\"https://img.youtube.com/vi/a40aNSnpexI/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.8417,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.88,
+        "uniqueness": 0.88,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.12,
+        "topic_match": 0.5,
+        "taste_score": 0.37,
+        "taste_raw": 0.37,
+        "taste_reason": "jev score 0.37",
+        "attention": 0.9256,
+        "total": 5.804
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-28T03:42:23Z",
+      "last_seen_at": "2026-12-28T03:42:23Z"
+    },
+    {
+      "id": "5571a60bfb6a9906b3cccac11daa9c083600081d",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "Building with Agent Swarms - Cloud & Local",
+      "canonical_url": "https://youtube.com/watch?v=E1m-lg9q7Jo",
+      "tags": [
+        "origin:youtube",
+        "section:youtube"
+      ],
+      "bullet_md": "- 🎥 [Building with Agent Swarms - Cloud & Local](https://youtube.com/watch?v=E1m-lg9q7Jo) — **Sam Witteveen** (17m02s). — How Factory's Workstreams lets you run a local agent swarm mixing cloud and local models per agent.\n  - Picks an orchestrator model and separate agent models\n  - Supports connectors, BYOK, side chats, and adding tasks mid-run\n  - Agents can push branches and open GitHub PRs\n  - Walkthrough also shows local model setup; video is sponsored by Factory\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=E1m-lg9q7Jo\"><img src=\"https://img.youtube.com/vi/E1m-lg9q7Jo/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8077,
+        "uniqueness": 0.8077,
+        "uniqueness_sim_published": 0.1429,
+        "uniqueness_sim_state": 0.1923,
+        "taste_score": 0.53,
+        "taste_raw": 0.53,
+        "taste_reason": "jev score 0.53",
+        "attention": 0.9232,
+        "total": 5.7122
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-29T05:07:29Z",
+      "last_seen_at": "2026-12-29T05:07:29Z"
+    },
+    {
+      "id": "f350640830f21f7931ebd1aab81aba3149e3ecdc",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "The AI Agent Project I'd Put on My Resume in 2027 | LangGraph + MCP",
+      "canonical_url": "https://youtube.com/watch?v=6ZfDjV__1uM",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:claude-code"
+      ],
+      "bullet_md": "- 🎥 [The AI Agent Project I'd Put on My Resume in 2027 | LangGraph + MCP](https://youtube.com/watch?v=6ZfDjV__1uM) — **Sreemanti Dey** (20m38s). — A beginner-friendly walkthrough of building and deploying a LangGraph/MCP flight-rebooking agent on Kubernetes.\n  - Models IndiGo's December 2025 cancellation of more than 2,500 flights in three days\n  - Adds JWT auth, RAG, output validation, human-in-the-loop and crash recovery\n  - Load-tested with 300 passengers and a killed server: no double payments or double-sold seats\n  - Uses four MCP servers, Postgres, FastAPI and LLM evals\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=6ZfDjV__1uM\"><img src=\"https://img.youtube.com/vi/6ZfDjV__1uM/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.6519,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8491,
+        "uniqueness": 0.8491,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.1509,
+        "topic_match": 0.7,
+        "taste_score": 0.31,
+        "taste_raw": 0.31,
+        "taste_reason": "jev score 0.31",
+        "attention": 0.7739,
+        "total": 5.621
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-28T03:42:23Z",
+      "last_seen_at": "2026-12-28T03:42:23Z"
+    },
+    {
+      "id": "80ab9d2587fcd2ff9a28ffee56a0533183161a5d",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "This Made My Ryzen AI Box 3x Faster",
+      "canonical_url": "https://youtube.com/watch?v=7bZ2o3K7_Kw",
+      "tags": [
+        "origin:youtube",
+        "section:youtube"
+      ],
+      "bullet_md": "- 🎥 [This Made My Ryzen AI Box 3x Faster](https://youtube.com/watch?v=7bZ2o3K7_Kw) — **Lawrence Systems** (6m47s). — On the same Ryzen AI Max+ 395 box and model, Gufo tripled prompt-reading speed over llama.cpp and lifted writing 1.7x.\n  - Qwen4-35B-A3B on a 32K prompt: reading jumped from 1,143 to 3,659 tokens/sec\n  - Writing rose from 66 to 111 tokens/sec on the same model file\n  - Also walks through the tradeoffs, how slots and caching differ, and extension support\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=7bZ2o3K7_Kw\"><img src=\"https://img.youtube.com/vi/7bZ2o3K7_Kw/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.6813,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7619,
+        "uniqueness": 0.7619,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.2381,
+        "taste_score": 0.81,
+        "taste_raw": 0.81,
+        "taste_reason": "jev score 0.81",
+        "attention": 0.9776,
+        "total": 5.3924,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.85
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-28T03:42:23Z",
+      "last_seen_at": "2026-12-28T03:42:23Z"
+    },
+    {
+      "id": "2d2410a0f49ffb312f083175a4895982c0d19020",
+      "section": "youtube",
+      "source": "youtube",
+      "title": "560B Open-Source AI Beats DeepSeek! + Free Ling-Harness Coding Agent",
+      "canonical_url": "https://youtube.com/watch?v=9iz2C5Uii7k",
+      "tags": [
+        "origin:youtube",
+        "section:youtube",
+        "topic:agents",
+        "topic:opensource"
+      ],
+      "bullet_md": "- 🎥 [560B Open-Source AI Beats DeepSeek! + Free Ling-Harness Coding Agent](https://www.youtube.com/watch?v=9iz2C5Uii7k) — **Pro Coder** (9m43s). — Ling 3.3 Flash edges DeepSeek V4.1 Flash by one point on Artificial Analysis, 41 to 40.\n  - 560B multimodal model is MIT-licensed, with 25B active parameters and a 1M context window\n  - Companion Ling-Harness has no built-in permission system and runs with the launching user's permissions\n\n  <p align=\"center\"><a href=\"https://youtube.com/watch?v=9iz2C5Uii7k\"><img src=\"https://img.youtube.com/vi/9iz2C5Uii7k/mqdefault.jpg\" alt=\"thumb\"></a></p>",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.5984,
+        "origin_weight": 1.0,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8095,
+        "uniqueness": 0.8095,
+        "uniqueness_sim_published": 0.1667,
+        "uniqueness_sim_state": 0.1905,
+        "topic_match": 0.5,
+        "taste_score": 0.56,
+        "taste_raw": 0.56,
+        "taste_reason": "jev score 0.56",
+        "attention": 0.5352,
+        "total": 5.1698,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.91
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-27T03:09:40Z",
+      "last_seen_at": "2026-12-28T03:42:23Z"
+    },
+    {
+      "id": "cf374adc35b2becc7547003c802a6425d8899724",
+      "section": "community",
+      "source": "rss",
+      "title": "Claude Opus 5.6 Is Capable But Troubled",
+      "canonical_url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:claude-code",
+        "topic:research"
+      ],
+      "bullet_md": "- 📝 **[Claude Opus 5.6 Is Capable But Troubled](https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled)** — _Don't Worry About the Vase (Zvi)_. — Zvi Mowshowitz defaults to Opus 5.6 but flags refusals, self-invented rules, and severe issues underneath the surface needing a rapid course correction.\n  - Says reactions are a lot less enthusiastic than to Astra 6.3\n  - Classifier impact is at most 1.2% of typical use cases",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.625,
+        "uniqueness": 0.625,
+        "uniqueness_sim_published": 0.2857,
+        "uniqueness_sim_state": 0.375,
+        "topic_match": 0.7,
+        "taste_score": 0.31,
+        "taste_raw": 0.31,
+        "taste_reason": "jev score 0.31",
+        "story_heat": 0.6407,
+        "story_sources": 3,
+        "total": 6.223,
+        "domain_saturation_penalty": -0.25
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "3f6aa41d4f6122c8a91f2b752fe38cf3b35adbaa",
+      "section": "community",
+      "source": "bsky",
+      "title": "Gartner put out this very weird Hype Cycle for AI.",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u",
+      "tags": [
+        "origin:bsky",
+        "section:community"
+      ],
+      "bullet_md": "- 🦋 **[Gartner put out this very weird Hype Cycle for AI.](https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u)** — _@emollick.bsky.social on Bluesky_. — Ethan Mollick asked Astra whether Gartner's Hype Cycle holds up; across 32 charts and 1,061 placements none completed all five stages in order.\n  - Only knowledge graphs made it through the first four stages in order\n  - Stage alone picked the better UK job-ad technology 55% of the time; base rate 81.6%",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 1.0,
+        "origin_weight": 1.25,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.963,
+        "uniqueness": 0.9333,
+        "uniqueness_sim_published": 0.0667,
+        "uniqueness_sim_state": 0.037,
+        "taste_score": 0.4,
+        "taste_raw": 0.4,
+        "taste_reason": "jev score 0.40",
+        "total": 5.3233
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:09:10Z",
+      "last_seen_at": "2026-12-29T05:09:10Z"
+    },
+    {
+      "id": "b682e679cb2c483260eb53018175119eb852eabb",
+      "section": "community",
+      "source": "rss",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "canonical_url": "https://huggingface.co/papers/2612.41456",
+      "tags": [
+        "origin:rss",
+        "section:community",
+        "topic:research"
+      ],
+      "bullet_md": "- 🧪 **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://huggingface.co/papers/2612.41456)** — _HF Daily Papers_. — Uspace is a native MLLM that decodes per-frame depth and camera pose in one causal pass, no separate 3D module needed.\n  - Uspace-4B matches CUT3R on Co3Dv2 pose and beats it on KITTI video depth\n  - Hits 74.2 on VSI-Bench and 96.1% answer-timing accuracy on Stream3D-Bench\n  - Processes each streamed frame in about 33 ms on a single GPU",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.95,
+        "uniqueness": 0.8462,
+        "uniqueness_sim_published": 0.1538,
+        "uniqueness_sim_state": 0.05,
+        "topic_match": 0.5,
+        "creator_weight": 0.1,
+        "taste_score": 0.66,
+        "taste_raw": 0.66,
+        "taste_reason": "jev score 0.66",
+        "total": 4.4935,
+        "domain_saturation_penalty": -1.0,
+        "cooldown_penalty": -1.0
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:08:37Z",
+      "last_seen_at": "2026-12-29T05:08:37Z"
+    },
+    {
+      "id": "26eafa64d187ce2ae1afa6900bbedf53781b7365",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Claude Opus 5.6",
+      "canonical_url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6?_bhlid=cb970c184a137dec2197b9f79160e351a5686a38",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:claude-code",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?_bhlid=cb970c184a137dec2197b9f79160e351a5686a38)** — _The Rundown AI · Dec 28_. — Anthropic launched Opus 5.6 and Sonnet 5.6 at the same prices as their predecessors, with Opus 5.6 gaining vision and spatial-reasoning improvements.\n  - Sonnet 5.6 is now the default model on claude.ai's Free plan\n  - Safeguards redirect biology, cybersecurity, cryptography and LLM-pretraining queries\n  - Paid-plan usage limits up to twice as high from December 21 to January 3\n  - FrontierCode 2.0 Main: Opus 5.6 57.6% vs GPT-6.3 Astra 44.1%",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9927,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7692,
+        "uniqueness": 0.7692,
+        "uniqueness_sim_published": 0.0,
+        "uniqueness_sim_state": 0.2308,
+        "topic_match": 0.7,
+        "creator_weight": -0.1,
+        "taste_score": 0.22,
+        "taste_raw": 0.22,
+        "taste_reason": "jev score 0.22",
+        "story_heat": 0.6407,
+        "story_sources": 3,
+        "total": 6.2659
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:09:06Z",
+      "last_seen_at": "2026-12-29T05:09:06Z"
+    },
+    {
+      "id": "06da3db449f3ed4c9d705656474d2309fef02c4a",
+      "section": "newsletters",
+      "source": "email",
+      "title": "87% of teams run agent evals. 12% trust them in prod.",
+      "canonical_url": "https://info.langchain.com/guide/state-of-agent-engineering-2027?_bhlid=d061939a92f5b2fe197e368d9a6057ad89c30818",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[87% of teams run agent evals. 12% trust them in prod.](https://info.langchain.com/guide/state-of-agent-engineering-2027/?_bhlid=d061939a92f5b2fe197e368d9a6057ad89c30818)** — _The Rundown AI · Dec 28_. — LangChain's 2027 State of Agent Engineering report polled 1,106 engineers and executives, fielded November 3 to December 7.\n  - Eval adoption rose to 87%, up from 71% the previous year\n  - 70% of teams now use LLM judges\n  - 36% are not confident they could catch production quality regressions",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9927,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.7647,
+        "uniqueness": 0.7647,
+        "uniqueness_sim_published": 0.125,
+        "uniqueness_sim_state": 0.2353,
+        "topic_match": 0.5,
+        "creator_weight": -0.1,
+        "taste_score": 0.42,
+        "taste_raw": 0.42,
+        "taste_reason": "jev score 0.42",
+        "total": 5.9336
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": true
+      },
+      "first_seen_at": "2026-12-29T05:09:06Z",
+      "last_seen_at": "2026-12-29T05:09:06Z"
+    },
+    {
+      "id": "b9afa5ee43e89c639faee214836c858b4a6c4a8c",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Mythos saga, April–July: Anthropic Mythos as too dangerous to release, then the safeguarded Fable 5, which a U.S. order…",
+      "canonical_url": "https://therundown.ai/articles/anthropic-hands-the-public-mythos-class-ai?_bhlid=b9dbad1475605490209066439a197b67abffb026",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:claude-code",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[Mythos saga, April–July: Anthropic Mythos as too dangerous to release, then the safeguarded Fable 5, which a U.S. order…](https://www.therundown.ai/articles/anthropic-hands-the-public-mythos-class-ai?_bhlid=b9dbad1475605490209066439a197b67abffb026)** — _The Rundown AI · Dec 28_. — Anthropic disclosed Mythos on April 7, limited it to Project Glasswing partners, then a June 12 U.S. directive took both models offline.\n  - The order suspended access for any foreign national, including Anthropic's employees\n  - Government approval on June 26 restored access",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9927,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.76,
+        "uniqueness": 0.76,
+        "uniqueness_sim_published": 0.0909,
+        "uniqueness_sim_state": 0.24,
+        "topic_match": 0.7,
+        "creator_weight": -0.1,
+        "taste_score": 0.25,
+        "taste_raw": 0.25,
+        "taste_reason": "jev score 0.25",
+        "total": 5.8342
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-29T05:09:06Z",
+      "last_seen_at": "2026-12-29T05:09:06Z"
+    },
+    {
+      "id": "b96c8d0dcb4117fbf2710c25c8237688816c2bbb",
+      "section": "newsletters",
+      "source": "email",
+      "title": "Encryption scare and slowdown calls, Dec.: AI math discoveries a Big Tech encryption alarm as top labs revived calls to…",
+      "canonical_url": "https://therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm?_bhlid=d8a1fa54146d11cdc544404d74942c1be51607c1",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[Encryption scare and slowdown calls, Dec.: AI math discoveries a Big Tech encryption alarm as top labs revived calls to…](https://www.therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm?_bhlid=d8a1fa54146d11cdc544404d74942c1be51607c1)** — _The Rundown AI · Dec 28_. — A Tsinghua researcher used OpenAI's GPT-6.3 Astra to find new approaches to the math behind modern cryptography.\n  - The work targets elliptic curve cryptography used in messaging and software updates\n  - OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare urge post-quantum cryptography\n  - Anthropic and OpenAI added safeguards restricting high-powered cryptanalysis tools on Dec 8",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9927,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8333,
+        "uniqueness": 0.8333,
+        "uniqueness_sim_published": 0.0714,
+        "uniqueness_sim_state": 0.1667,
+        "topic_match": 0.5,
+        "creator_weight": -0.1,
+        "taste_score": 0.38,
+        "taste_raw": 0.38,
+        "taste_reason": "jev score 0.38",
+        "total": 5.391,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.86
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-29T05:09:06Z",
+      "last_seen_at": "2026-12-29T05:09:06Z"
+    },
+    {
+      "id": "087d5291e6bb0c1c09138854a34670c6d231aaf2",
+      "section": "newsletters",
+      "source": "email",
+      "title": "OpenClaw and Anthropic’s Pentagon fight, Jan.–March: OpenClaw agent as Anthropic to drop Claude’s military limits, was…",
+      "canonical_url": "https://therundown.ai/articles/pentagon-hits-claude-with-scary-ai-ultimatum?_bhlid=df8ef38988c4399045fd9da56adb3c5a15c44938",
+      "tags": [
+        "origin:email",
+        "section:newsletters",
+        "topic:claude-code",
+        "topic:openai",
+        "topic:research"
+      ],
+      "bullet_md": "- 📧 **[OpenClaw and Anthropic’s Pentagon fight, Jan.–March: OpenClaw agent as Anthropic to drop Claude’s military limits, was…](https://therundown.ai/articles/pentagon-hits-claude-with-scary-ai-ultimatum?_bhlid=df8ef38988c4399045fd9da56adb3c5a15c44938)** — _The Rundown AI · Dec 28_. — Anthropic refused to drop Claude safeguards against autonomous weapons and domestic surveillance, losing the Pentagon deal to OpenAI.\n  - The OpenClaw agent went viral during the dispute\n  - The Pentagon labeled Anthropic a supply chain risk\n  - A federal judge blocked most of that designation as punitive",
+      "score_components": {
+        "cross_source_count": 1,
+        "cross_score": 1,
+        "recency_decay": 0.9927,
+        "origin_weight": 1.5,
+        "has_concrete_fact": 1.0,
+        "novelty_score": 0.8148,
+        "uniqueness": 0.8148,
+        "uniqueness_sim_published": 0.1333,
+        "uniqueness_sim_state": 0.1852,
+        "topic_match": 0.7,
+        "creator_weight": -0.1,
+        "taste_score": 0.22,
+        "taste_raw": 0.22,
+        "taste_reason": "jev score 0.22",
+        "total": 5.3036,
+        "jev_clickbait_penalty": -0.5,
+        "jev_clickbait_p": 0.83
+      },
+      "flags": {
+        "enriched": true,
+        "researched": true,
+        "published_today": false
+      },
+      "first_seen_at": "2026-12-29T05:09:06Z",
+      "last_seen_at": "2026-12-29T05:09:06Z"
+    }
+  ]
+}
