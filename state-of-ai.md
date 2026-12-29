@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-28 -->
+<!-- Last updated: 2026-12-29 -->
 
 # State of AI
 
@@ -43,7 +43,7 @@
 | Codex CLI | OpenAI | v0.180.0: --effort/--verbosity/--reasoning-summary/--service-tier on local exec/review; workspace-write defaults to automatic approval review _(as of 2026-12-23)_ |
 | OpenCode | anomalyco | v2.6.6: GUI plugins extend to Web and remote Desktop servers; Rust-on-Rune rewrite, claims up to 100x faster, 40% smaller installers _(as of 2026-12-21)_ |
 | Cursor | SpaceX | Now Grok Build, rewritten, with OpenAI models back; Cloud Agents default multiplayer via @Build in Slack, Teams, Linear, GitHub, Jira; acquired for $60B _(as of 2026-12-20)_ |
-| Also current | various | Pi 1.11.0, Cline 4.1.29, Qwen Code 0.32.0, OpenHands 1.60.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.130-10, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-27)_ |
+| Also current | various | Pi 1.11.0, Cline 4.1.29, Qwen Code 0.34.0, OpenHands 1.60.0, Goose 1.53.0, Gemini CLI 0.69.0, Copilot CLI 1.0.130-10, OpenClaw 2026.12.10; JetBrains Air 2026.3 _(as of 2026-12-29)_ |
 | Microsoft Copilot | Microsoft | Fusion GA routes each turn to a model, workflow, effort, #1 at one-third the cost; review Max 8 reviewers, 57%-67% recall, $7.90 median _(as of 2026-12-08)_ |
 
 ## Infrastructure / inference
