@@ -54,7 +54,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <a class="cal-cell cal-filled" href="content/2026-12-28.html"><div class="cal-num">28</div><ul class="cal-highlights"><li>🛠 Hermes Agent desktop builds</li><li>✨ Chatbots lose safety under pushback</li><li>💬 Gans finds AI-first papers backfire</li><li>✨ Poisonless backdoors via prompts alone</li><li>💬 WebsiteBench: Can AI Agents Rebuild Websites</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-29.html"><div class="cal-num">29</div><ul class="cal-highlights"><li>🛠 GitHub rebuilds DNS with Excelsior</li><li>✨ Vague prompts sink Senior SWE-bench</li><li>💬 Claude Opus 5.6 refusal concerns</li><li>🛠 Qwen Code Web Shell sub-sessions</li><li>✨ Anthropic disables hidden Umber Finch</li></ul></a>
     <a class="cal-cell cal-filled" href="content/2026-12-30.html"><div class="cal-num">30</div><ul class="cal-highlights"><li>🛠 OpenCode moves web fetching</li><li>✨ Microsoft agents recruit teammates</li><li>💬 PyTorch AMD backward 119x speedup</li><li>🛠 Provos builds Iron Curtain agent</li><li>✨ Hacker steals Gemini 4 code</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">31</div></div>
+    <a class="cal-cell cal-filled" href="content/2026-12-31.html"><div class="cal-num">31</div><ul class="cal-highlights"><li>🛠 GitHub highlights shared agent memory</li><li>✨ Anthropic limits Zero Data Retention</li><li>💬 AMD speeds Muse Spark Open</li><li>🛠 Qwen Code idle runtime management</li><li>✨ HyperCLOVA X OMNI hits 88.3%</li></ul></a>
   </div>
 </section>
 
