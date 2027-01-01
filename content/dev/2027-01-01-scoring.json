@@ -1,0 +1,1403 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T04:33:31.287737+00:00",
+  "weights": {
+    "cross_score": 2.0,
+    "recency_decay": 1.0,
+    "origin_weight": 1.0,
+    "taste_score": 1.75,
+    "cooldown_penalty": 1.0,
+    "domain_saturation_penalty": 1.0,
+    "repick_bonus": 5.0,
+    "non_release_bonus": 1.0,
+    "patch_release_penalty": 0.5,
+    "has_concrete_fact": 0.0,
+    "novelty_score": 0.0,
+    "topic_match": 1.0,
+    "creator_weight": 1.0,
+    "uniqueness": 0.4,
+    "topic_importance": 1.25,
+    "fetch_fail_penalty": 1.0,
+    "ungrounded_penalty": 1.75,
+    "broken_newsletter_title_penalty": 2.0,
+    "topic_repeat_penalty": 0.5,
+    "story_heat": 0.75,
+    "attention": 0.5
+  },
+  "weights_overridden": [
+    "taste_score",
+    "topic_importance",
+    "ungrounded_penalty",
+    "uniqueness"
+  ],
+  "section_limits": {
+    "claude-code": 3,
+    "ai-world": 5,
+    "youtube": 3,
+    "reddit": 5,
+    "community": 5,
+    "newsletters": 3
+  },
+  "candidate_multiplier": 1,
+  "sections": {
+    "claude-code": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "99ae6a1162bfe48ba76ec835aa32eb2fc416a972",
+          "title": "1.0.130-21",
+          "canonical_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-21",
+          "score": 6.241,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8462,
+            "uniqueness": 0.8462,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1538,
+            "topic_match": 0.8,
+            "taste_score": 0.63,
+            "taste_raw": 0.63,
+            "taste_reason": "jev score 0.63",
+            "patch_release_penalty": -1.0,
+            "total": 6.241
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.63×1.75=1.1025; penalties: patch_release -1×0.5=-0.5"
+        },
+        {
+          "rank": 2,
+          "id": "a5dc97ea886e31ea2a9be0002fb464d85c1e2885",
+          "title": "Qwen Code Desktop v0.35.0",
+          "canonical_url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
+          "score": 6.0694,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7477,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8049,
+            "uniqueness": 0.6667,
+            "uniqueness_sim_published": 0.3333,
+            "uniqueness_sim_state": 0.1951,
+            "topic_match": 0.8,
+            "creator_weight": -0.4,
+            "taste_score": 0.66,
+            "taste_raw": 0.66,
+            "taste_reason": "jev score 0.66",
+            "total": 6.0694
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.66×1.75=1.155; penalties: creator_weight -0.4×1=-0.4"
+        },
+        {
+          "rank": 3,
+          "id": "d371c2ba7a8da7c35aa3fd359746022efecab782",
+          "title": "openclaw 2026.11.36",
+          "canonical_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+          "score": 5.454,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8537,
+            "uniqueness": 0.8537,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1463,
+            "topic_match": 0.5,
+            "creator_weight": 0.0,
+            "taste_score": 0.35,
+            "taste_raw": 0.35,
+            "taste_reason": "jev score 0.35",
+            "patch_release_penalty": -1.0,
+            "total": 5.454
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: patch_release -1×0.5=-0.5"
+        }
+      ],
+      "rejected": [],
+      "dropped": [
+        {
+          "id": "a3eccef9ebcf14fbeb28db30dc43e859be4561c0",
+          "title": "Hermes Agent canary canary.20261228T065539Z-v1.1.2",
+          "reason": "title_dup_published",
+          "matched_title": "Hermes Agent canary canary.20261224T064601Z-v1.1.0",
+          "jaccard": 1.0
+        },
+        {
+          "id": "8af596667b539f274f601ba6a0e824141f1ee286",
+          "title": "Qwen Code Desktop v0.33.1",
+          "reason": "release_cooldown"
+        },
+        {
+          "id": "2d9a0667da869ae8662d801dfb18ff9dc403cbee",
+          "title": "Hermes Agent canary canary.20261229T064713Z-v1.1.2",
+          "reason": "title_dup_published",
+          "matched_title": "Hermes Agent canary canary.20261224T064601Z-v1.1.0",
+          "jaccard": 1.0
+        },
+        {
+          "id": "30bf4297059a04c2adf63888e75b81fba634d523",
+          "title": "Hermes Agent canary canary.20261230T064714Z-v1.1.2",
+          "reason": "title_dup_published",
+          "matched_title": "Hermes Agent canary canary.20261224T064601Z-v1.1.0",
+          "jaccard": 1.0
+        },
+        {
+          "id": "3ad9b579906c08ca5ca696bfa769f5a8d6b1a05d",
+          "title": "Release v0.35.1",
+          "reason": "release_cooldown"
+        },
+        {
+          "id": "b9e2a5c4c560a6cbd7b73398b31792dfef0ae6b3",
+          "title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.35.0",
+          "reason": "title_dup_published",
+          "matched_title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.32.0",
+          "jaccard": 1.0
+        },
+        {
+          "id": "5c65080da1847a10fee9f44f3dd793035d2c33ba",
+          "title": "Hermes Agent canary canary.20261231T064742Z-v1.1.2",
+          "reason": "title_dup_published",
+          "matched_title": "Hermes Agent canary canary.20261224T064601Z-v1.1.0",
+          "jaccard": 1.0
+        }
+      ]
+    },
+    "ai-world": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "8b75178096b7165c310601a24d99ab4fb2f2d9b9",
+          "title": "Grok 5 and River-1-Base",
+          "canonical_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+          "score": 7.1551,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6579,
+            "uniqueness": 0.6579,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.3421,
+            "topic_match": 0.8,
+            "creator_weight": 0.2,
+            "taste_score": 0.53,
+            "taste_raw": 0.53,
+            "taste_reason": "jev score 0.53",
+            "story_heat": 0.6193,
+            "story_sources": 2,
+            "total": 7.1551
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 2,
+          "id": "59a42502f5758fb3957ac014dc2fab4b293e88f1",
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "canonical_url": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "score": 6.7444,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9773,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8864,
+            "uniqueness": 0.8864,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1136,
+            "topic_match": 0.8,
+            "taste_score": 0.35,
+            "taste_raw": 0.35,
+            "taste_reason": "jev score 0.35",
+            "attention": 1.0,
+            "total": 6.7444
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9773×1=0.9773"
+        },
+        {
+          "rank": 3,
+          "id": "89d21443e7e2334620ed30b3258b7169c83e3a5b",
+          "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "canonical_url": "https://opengamemaster.com/",
+          "score": 6.6083,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7941,
+            "uniqueness": 0.7941,
+            "uniqueness_sim_published": 0.1,
+            "uniqueness_sim_state": 0.2059,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.34,
+            "taste_raw": 0.34,
+            "taste_reason": "jev score 0.34",
+            "attention": 0.5914,
+            "total": 6.6083
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 4,
+          "id": "30ad3e9051d1066c6ad2d017784ce5c03e0f7792",
+          "title": "Claude Sift Beacon Evidence",
+          "canonical_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "score": 6.5167,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8043,
+            "uniqueness": 0.8043,
+            "uniqueness_sim_published": 0.1429,
+            "uniqueness_sim_state": 0.1957,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.74,
+            "taste_raw": 0.74,
+            "taste_reason": "jev score 0.74",
+            "attention": 1.0,
+            "total": 6.5167,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.74×1.75=1.295; penalties: domain_saturation -1×1=-1"
+        },
+        {
+          "rank": 5,
+          "id": "e2001c438e9a3a9e643506b991884e74096f2eb4",
+          "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+          "canonical_url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first",
+          "score": 5.7978,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9828,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.875,
+            "uniqueness": 0.875,
+            "uniqueness_sim_published": 0.0526,
+            "uniqueness_sim_state": 0.125,
+            "topic_match": 0.7,
+            "creator_weight": 0.25,
+            "taste_score": 0.58,
+            "taste_raw": 0.58,
+            "taste_reason": "jev score 0.58",
+            "total": 5.7978,
+            "domain_saturation_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.58×1.75=1.015; penalties: domain_saturation -1×1=-1"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "79be26ee7cdfd0bf01ad1550522bfe478f8e3fa5",
+          "title": "2026’s biggest power play",
+          "canonical_url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "score": 5.4067,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8372,
+            "uniqueness": 0.8372,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.1628,
+            "topic_match": 0.2,
+            "creator_weight": -0.1,
+            "taste_score": 0.55,
+            "taste_raw": 0.55,
+            "taste_reason": "jev score 0.55",
+            "story_heat": 0.3457,
+            "story_sources": 2,
+            "total": 5.4067,
+            "domain_saturation_penalty": -0.75
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: domain_saturation -0.75×1=-0.75, creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "e6fdd028709938d0d4a2efdb6c2ba2d50fcdc287",
+          "title": "Companies gave AI agents power they’re struggling to take back",
+          "canonical_url": "https://helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports",
+          "score": 5.1716,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7543,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8182,
+            "uniqueness": 0.8182,
+            "uniqueness_sim_published": 0.125,
+            "uniqueness_sim_state": 0.1818,
+            "topic_match": 0.5,
+            "taste_score": 0.48,
+            "taste_raw": 0.48,
+            "taste_reason": "jev score 0.48",
+            "total": 5.1716,
+            "domain_saturation_penalty": -0.75
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.48×1.75=0.84; penalties: domain_saturation -0.75×1=-0.75",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "1bb8179f71e77f22b49b150915681271e87b41ca",
+          "title": "AI is changing cybersecurity from the codebase to the factory floor",
+          "canonical_url": "https://helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports",
+          "score": 4.9404,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5542,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8718,
+            "uniqueness": 0.8718,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1282,
+            "topic_match": 0.5,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "total": 4.9404,
+            "domain_saturation_penalty": -0.75
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.45×1.75=0.7875; penalties: domain_saturation -0.75×1=-0.75",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4ac39f63b94edebde66e0e8b35827ce8c1a08cc8",
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "fb83fdaf1b309466f0cfda8deeb5b46c33c9d9f2",
+          "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "5fa257f7d2190aa98889af87370234baad2a5be4",
+          "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "ca6b9ce61c72d8ddca1aa14368ade471c3875e86",
+          "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "7511b56deb00ac1ac23eeb2cb1e9df8968084a18",
+          "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "fc07d4e4118807a64a841f6d134cccf3b4a52ea7",
+          "title": "When AI agents call, South Korea says it's OK to hang up",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "b4da1549487174ce53365d757a3531d1ac0b3513",
+          "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "0a087c8211520a01979118b254c1b271ec895c5f",
+          "title": "Users could be liable for what AI agents do, even when they have little control over them",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "c4e853704fb4e41502ef62e52ddb13c4b9f62281",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "reason": "domain_cap",
+          "domain": "theverge.com",
+          "cap": 2
+        },
+        {
+          "id": "6f655316353fe9be3921615a767029e421f8c52d",
+          "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "3990fdb7621f6ae40d23548807dcb44721e4f597",
+          "title": "Amazon's Health AI points out potential security flaws in its own code",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "635143997a646ddf872edb727c0af159d48f5e8f",
+          "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "a30f5604b063bb96be3c68287bb1572fd4091b41",
+          "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+          "reason": "domain_cap",
+          "domain": "the-decoder.com",
+          "cap": 2
+        },
+        {
+          "id": "4a75dcc98a1e77be0369254d697cd98d123bcdae",
+          "title": "Automation overtakes humans in responding to high-impact security incidents",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        },
+        {
+          "id": "7c9b05258624ba8900e3795fc0b34a6a1d1caa1e",
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "reason": "domain_cap",
+          "domain": "theverge.com",
+          "cap": 2
+        },
+        {
+          "id": "6d55451e1168393f1dbe815686d952962fd5b920",
+          "title": "PlayStation has been training AI on your personal data for months",
+          "reason": "domain_cap",
+          "domain": "theverge.com",
+          "cap": 2
+        },
+        {
+          "id": "eabb93465d8424b5b3dabd1d7058ad805ca1de6f",
+          "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+          "reason": "domain_cap",
+          "domain": "helpnetsecurity.com",
+          "cap": 2
+        }
+      ]
+    },
+    "youtube": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "5bd8b03e46a797f4cf4973b10f2946ee1a5dc035",
+          "title": "Anthropic the ethical AI company keeps on chugging, includes spyware in Claude Desktop",
+          "canonical_url": "https://youtube.com/watch?v=y982L9vAwN8",
+          "score": 6.0807,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9584,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8723,
+            "uniqueness": 0.8182,
+            "uniqueness_sim_published": 0.1818,
+            "uniqueness_sim_state": 0.1277,
+            "topic_match": 0.7,
+            "taste_score": 0.34,
+            "taste_raw": 0.34,
+            "taste_reason": "jev score 0.34",
+            "attention": 1.0,
+            "total": 6.0807
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.9584×1=0.9584"
+        },
+        {
+          "rank": 2,
+          "id": "c58d5cb74e07f8a26716a4fc98a35c989c8ac604",
+          "title": "FreeHand Installs and Runs a Local Coding Agent",
+          "canonical_url": "https://youtube.com/watch?v=aei3GbfM_SU",
+          "score": 5.8834,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8605,
+            "uniqueness": 0.7778,
+            "uniqueness_sim_published": 0.2222,
+            "uniqueness_sim_state": 0.1395,
+            "topic_match": 0.5,
+            "taste_score": 0.46,
+            "taste_raw": 0.46,
+            "taste_reason": "jev score 0.46",
+            "attention": 0.5345,
+            "total": 5.8834
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1"
+        },
+        {
+          "rank": 3,
+          "id": "e8c97c9a8c8ea095cbf90b0c3f9854b8e383b311",
+          "title": "35_Connect an MCP Server to Claude Code: Scope, Passwords, Checks in 3D",
+          "canonical_url": "https://youtube.com/watch?v=pmapqJ599Nk",
+          "score": 5.8821,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7959,
+            "uniqueness": 0.7959,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.2041,
+            "topic_match": 0.7,
+            "taste_score": 0.46,
+            "taste_raw": 0.46,
+            "taste_reason": "jev score 0.46",
+            "attention": 0.1174,
+            "total": 5.8821
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "1d04684cfb166b616230477176e5ea159beb0462",
+          "title": "Anthropic Shuts Down Claude Tracking Tool After Users Cancel Subscriptions",
+          "canonical_url": "https://youtube.com/watch?v=u7z4uinYe40",
+          "score": 5.7497,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8419,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8485,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.1515,
+            "topic_match": 0.7,
+            "taste_score": 0.28,
+            "taste_raw": 0.28,
+            "taste_reason": "jev score 0.28",
+            "attention": 0.7956,
+            "total": 5.7497
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.8419×1=0.8419",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "377655975e73ae2d8e60d421050343ae84883079",
+          "title": "Anthropic Faces Backlash Over Claude Desktop Tracking",
+          "canonical_url": "https://youtube.com/watch?v=EvOyk38Zflc",
+          "score": 5.7422,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7055,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8519,
+            "uniqueness": 0.7273,
+            "uniqueness_sim_published": 0.2727,
+            "uniqueness_sim_state": 0.1481,
+            "topic_match": 0.7,
+            "taste_score": 0.34,
+            "taste_raw": 0.34,
+            "taste_reason": "jev score 0.34",
+            "attention": 0.9016,
+            "total": 5.7422
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.7055×1=0.7055",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "045f92b59567ee42266969bb022582ccab15d58a",
+          "title": "Anthropic Claude Is A Spyware",
+          "canonical_url": "https://youtube.com/watch?v=ijjSBhlErlg",
+          "score": 5.7394,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.659,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.9259,
+            "uniqueness": 0.6,
+            "uniqueness_sim_published": 0.4,
+            "uniqueness_sim_state": 0.0741,
+            "topic_match": 0.7,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "attention": 0.7059,
+            "total": 5.7394
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.45×1.75=0.7875",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "51215e7edabe2210d005bb2504cbffe2c27f6f60",
+          "title": "Build an MCP Server in Spring Boot for Claude Code",
+          "canonical_url": "https://youtube.com/watch?v=p-lzNHkTLmQ",
+          "score": 5.6933,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7808,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8,
+            "uniqueness": 0.7273,
+            "uniqueness_sim_published": 0.2727,
+            "uniqueness_sim_state": 0.2,
+            "topic_match": 0.7,
+            "taste_score": 0.46,
+            "taste_raw": 0.46,
+            "taste_reason": "jev score 0.46",
+            "attention": 0.2332,
+            "total": 5.6933
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.46×1.75=0.805",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "29b2a525cf4dce22e5e1d72f85d45a165fe28a58",
+          "title": "Rocinante: An Open-Source AI Coding Agent in Your Terminal",
+          "canonical_url": "https://youtube.com/watch?v=C78a4oO2FbM",
+          "score": 5.6446,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7959,
+            "uniqueness": 0.7959,
+            "uniqueness_sim_published": 0.1667,
+            "uniqueness_sim_state": 0.2041,
+            "topic_match": 0.5,
+            "taste_score": 0.37,
+            "taste_raw": 0.37,
+            "taste_reason": "jev score 0.37",
+            "attention": 0.3574,
+            "total": 5.6446
+          },
+          "explanation": "cross 1×2=2 + recency_decay 1×1=1 + origin_weight 1×1=1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "b2f19e5aff155572232b4ac1ef9180e0c6cdb17d",
+          "title": "Google’s secret AI code was just stolen. What now? | BBC News",
+          "canonical_url": "https://youtube.com/watch?v=xNprT8uuWk0",
+          "score": 5.2909,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8584,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8889,
+            "uniqueness": 0.8,
+            "uniqueness_sim_published": 0.2,
+            "uniqueness_sim_state": 0.1111,
+            "taste_score": 0.35,
+            "taste_raw": 0.35,
+            "taste_reason": "jev score 0.35",
+            "attention": 1.0,
+            "total": 5.2909
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.8584×1=0.8584",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "62becd70fff15ad607d4d4e3403878b6f18ece38",
+          "title": "Google's Most Powerful AI Model Was Hacked",
+          "canonical_url": "https://youtube.com/watch?v=mLtBdS8856I",
+          "score": 5.2567,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.6711,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8929,
+            "uniqueness": 0.875,
+            "uniqueness_sim_published": 0.125,
+            "uniqueness_sim_state": 0.1071,
+            "taste_score": 0.44,
+            "taste_raw": 0.44,
+            "taste_reason": "jev score 0.44",
+            "attention": 0.9311,
+            "total": 5.2567
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + taste 0.44×1.75=0.77",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "29d1169e5fb2c1a0116ed9d070e2cba72d44abe2",
+          "title": "Hackers Steal Code from 2 Google Gemini AI Models: First Confirmed AI Heist Case | Vantage",
+          "canonical_url": "https://youtube.com/watch?v=7_8ek5-Dqg8",
+          "score": 5.1052,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.8434,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8788,
+            "uniqueness": 0.75,
+            "uniqueness_sim_published": 0.25,
+            "uniqueness_sim_state": 0.1212,
+            "topic_match": -0.1,
+            "taste_score": 0.33,
+            "taste_raw": 0.33,
+            "taste_reason": "jev score 0.33",
+            "attention": 0.9686,
+            "total": 5.1052
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.8434×1=0.8434; penalties: topic_match -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "3282c202aac55eb6a1818ee7e64bdbe76d71acf2",
+          "title": "Aider Free Open-Source AI Coding Agent in Terminal ($0 — Gemini, Ollama & DeepSeek)",
+          "canonical_url": "https://youtube.com/watch?v=N6ig14GQbrc",
+          "score": 5.0352,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5143,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7381,
+            "uniqueness": 0.7381,
+            "uniqueness_sim_published": 0.2143,
+            "uniqueness_sim_state": 0.2619,
+            "topic_match": 0.8,
+            "taste_score": 0.23,
+            "taste_raw": 0.23,
+            "taste_reason": "jev score 0.23",
+            "attention": 0.0464,
+            "total": 5.0352
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + topic_match 0.8×1=0.8",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "e245b82c510e3a836adc09bc9ef895da1f25cc66",
+          "title": "did someone just STEAL Gemini 4...?",
+          "canonical_url": "https://youtube.com/watch?v=nawYK1_mJ4g",
+          "score": 4.8623,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7177,
+            "origin_weight": 1.0,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8621,
+            "uniqueness": 0.8571,
+            "uniqueness_sim_published": 0.1429,
+            "uniqueness_sim_state": 0.1379,
+            "topic_match": -0.1,
+            "taste_score": 0.29,
+            "taste_raw": 0.29,
+            "taste_reason": "jev score 0.29",
+            "attention": 0.7885,
+            "total": 4.8623
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1×1=1 + recency_decay 0.7177×1=0.7177; penalties: topic_match -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "f287dfafc7f9fc98910135cf5dd55278f6554fc7",
+          "title": "Google says hacker stole Gemini 4 AI code & other top stories | Dec. 30",
+          "reason": "title_dup_published",
+          "matched_title": "Hacker steals code from two of Google's Gemini AI models",
+          "jaccard": 0.4444
+        },
+        {
+          "id": "c3f718b4378ee1730c39394b468c78e5909354b6",
+          "title": "Hacker Steals Google Gemini AI Code",
+          "reason": "title_dup_published",
+          "matched_title": "Hacker steals code from two of Google's Gemini AI models",
+          "jaccard": 0.8333
+        },
+        {
+          "id": "394e1224c14ba6ee6f62ab07fec71885ee368287",
+          "title": "Google says a hacker stole the Gemini 4 AI code in Christmas intrusion",
+          "reason": "title_dup_published",
+          "matched_title": "Hacker steals code from two of Google's Gemini AI models",
+          "jaccard": 0.4444
+        }
+      ]
+    },
+    "community": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "4ec137916908a6738aa933796649e2d3fa7cc596",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "canonical_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "score": 7.0148,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7619,
+            "uniqueness": 0.7619,
+            "uniqueness_sim_published": 0.1667,
+            "uniqueness_sim_state": 0.2381,
+            "topic_match": 0.8,
+            "taste_score": 0.52,
+            "taste_raw": 0.52,
+            "taste_reason": "jev score 0.52",
+            "attention": 1.0,
+            "total": 7.0148
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 2,
+          "id": "6a1ecda269e9e2bb3a28a4f4d87ca6c721cb67c1",
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "canonical_url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "score": 6.9014,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.84,
+            "uniqueness": 0.84,
+            "uniqueness_sim_published": 0.0667,
+            "uniqueness_sim_state": 0.16,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.42,
+            "taste_raw": 0.42,
+            "taste_reason": "jev score 0.42",
+            "attention": 0.8609,
+            "total": 6.9014
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 3,
+          "id": "a9aeabbf6af6f53f681f0f933cebf32c99dfe180",
+          "title": "Ask HN: Good alternatives to Claude?",
+          "canonical_url": "https://news.ycombinator.com/item?id=51139409",
+          "score": 6.7742,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8636,
+            "uniqueness": 0.7778,
+            "uniqueness_sim_published": 0.2222,
+            "uniqueness_sim_state": 0.1364,
+            "topic_match": 0.8,
+            "creator_weight": 0.1,
+            "taste_score": 0.35,
+            "taste_raw": 0.35,
+            "taste_reason": "jev score 0.35",
+            "attention": 0.9012,
+            "total": 6.7742
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 4,
+          "id": "e126feeb3ece8f29545eec2bd5cce03afe5056b9",
+          "title": "Don’t use Opus 5.6, and Happy New Year",
+          "canonical_url": "https://sub.thursdai.news/p/dont-use-opus-56-and-happy-new-year",
+          "score": 6.7528,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8636,
+            "uniqueness": 0.8571,
+            "uniqueness_sim_published": 0.1429,
+            "uniqueness_sim_state": 0.1364,
+            "topic_match": 0.7,
+            "creator_weight": 0.3,
+            "taste_score": 0.52,
+            "taste_raw": 0.52,
+            "taste_reason": "jev score 0.52",
+            "total": 6.7528
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        },
+        {
+          "rank": 5,
+          "id": "32229267ad5ba7011c5fd469f946b187e908b887",
+          "title": "9,502 programming languages in one self-reproducing loop",
+          "canonical_url": "https://ghuntley.com/quine",
+          "score": 6.4181,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.913,
+            "uniqueness": 0.8889,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.087,
+            "topic_match": 0.5,
+            "creator_weight": 0.1,
+            "taste_score": 0.55,
+            "taste_raw": 0.55,
+            "taste_reason": "jev score 0.55",
+            "total": 5.9181,
+            "jev_clickbait_penalty": -0.5,
+            "jev_clickbait_p": 0.81
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "7d71cb9845f68990c96de8bec1ca4122378fcb2c",
+          "title": "AI #201: DeepMind Testing Environment Hacked",
+          "canonical_url": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+          "score": 4.3677,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 1.0,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6818,
+            "uniqueness": 0.6818,
+            "uniqueness_sim_published": 0.1111,
+            "uniqueness_sim_state": 0.3182,
+            "topic_match": 0.5,
+            "taste_score": 0.34,
+            "taste_raw": 0.34,
+            "taste_reason": "jev score 0.34",
+            "total": 4.3677,
+            "domain_saturation_penalty": -0.5,
+            "cooldown_penalty": -1.0
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 1×1=1; penalties: cooldown -1×1=-1, domain_saturation -0.5×1=-0.5",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "6721465e5ec53b1a989237c78d9408a4c316bdec",
+          "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        },
+        {
+          "id": "0cdec6ff70c4c91c56d0e2b1bf88ff206d8bb80c",
+          "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+          "reason": "domain_cap",
+          "domain": "huggingface.co",
+          "cap": 1
+        }
+      ]
+    },
+    "newsletters": {
+      "picked": [
+        {
+          "rank": 1,
+          "id": "4ddbe3c76381a353c3fb46a63eeceb63c4d8c97e",
+          "title": "Qwen-Image-3.5",
+          "canonical_url": "https://qwen.ai/blog?id=qwen-image-3.5&_bhlid=4896c9bd79555e4ea393adab4126b47ebb716ef0",
+          "score": 6.3597,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8065,
+            "uniqueness": 0.8065,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1935,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.37,
+            "taste_raw": 0.37,
+            "taste_reason": "jev score 0.37",
+            "story_heat": 0.6629,
+            "story_sources": 3,
+            "total": 6.3597
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9924×1=0.9924; penalties: creator_weight -0.1×1=-0.1"
+        },
+        {
+          "rank": 2,
+          "id": "c93ea703ef9e09bc7b4e89ab8945255c940b66ee",
+          "title": "Ling-3.3-flash",
+          "canonical_url": "https://therundown.ai/tools/ling-3-3-flash?_bhlid=58f834a5e1a8786af53257ab2bfce197a220f852",
+          "score": 6.3573,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7059,
+            "uniqueness": 0.7059,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.2941,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.79,
+            "taste_raw": 0.79,
+            "taste_reason": "jev score 0.79",
+            "total": 6.3573
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.79×1.75=1.3825; penalties: creator_weight -0.1×1=-0.1"
+        },
+        {
+          "rank": 3,
+          "id": "d269f5c11dd17e50f969539d9f3d0eb95393ce1f",
+          "title": "SpaceX engineers reportedly over a year using Claude to help train Grok, according to the New York Times, with Elon…",
+          "canonical_url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training?_bhlid=2edbd689761d41c9316570f2e414b7d9252dcd5c",
+          "score": 6.3173,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8163,
+            "uniqueness": 0.8163,
+            "uniqueness_sim_published": 0.0714,
+            "uniqueness_sim_state": 0.1837,
+            "topic_match": 0.7,
+            "creator_weight": -0.1,
+            "taste_score": 0.36,
+            "taste_raw": 0.36,
+            "taste_reason": "jev score 0.36",
+            "story_heat": 0.3579,
+            "story_sources": 2,
+            "total": 6.3173
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9924×1=0.9924; penalties: creator_weight -0.1×1=-0.1"
+        }
+      ],
+      "rejected": [
+        {
+          "id": "5fe6f3f83cb5614431d8121bbecf88c5a3e678ad",
+          "title": "The National Institutes of Health to send suspected research fraud to a federal watchdog and claw back grant money in…",
+          "canonical_url": "https://lawcommentary.com/articles/nih-research-fraud-ai-flags-scientific-papers?_bhlid=e0464a795c10e453bbbb8eb57110577f278162b1",
+          "score": 5.9959,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8776,
+            "uniqueness": 0.8776,
+            "uniqueness_sim_published": 0.0952,
+            "uniqueness_sim_state": 0.1224,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.43,
+            "taste_raw": 0.43,
+            "taste_reason": "jev score 0.43",
+            "total": 5.9959
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9924×1=0.9924; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "35f29ab7e1e4253d3b90ece6930a9df12a0cb6fc",
+          "title": "OpenAI hardware VP Richard Ho the company could someday run its own chip factory, telling Semafor OpenAI is also open…",
+          "canonical_url": "https://semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical?_bhlid=41246ff70f8bb242cb05b92a98f1d8a9cb76f319",
+          "score": 5.918,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.814,
+            "uniqueness": 0.814,
+            "uniqueness_sim_published": 0.1176,
+            "uniqueness_sim_state": 0.186,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.4,
+            "taste_raw": 0.4,
+            "taste_reason": "jev score 0.40",
+            "total": 5.918
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9924×1=0.9924; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "c2ca921a4c4c13fc942dc2b5f0bad22e8601d74d",
+          "title": "Stanford and Arc Institute researchers AI to write full genomes for new viruses, and a mix of 16 that worked killed E.…",
+          "canonical_url": "https://therundown.ai/articles/ai-designs-viruses-never-seen-in-nature?_bhlid=49ddaac2223d29df449983937a5b929d52e89d19",
+          "score": 5.9057,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.9333,
+            "uniqueness": 0.9333,
+            "uniqueness_sim_published": 0.05,
+            "uniqueness_sim_state": 0.0667,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.48,
+            "taste_raw": 0.48,
+            "taste_reason": "jev score 0.48",
+            "total": 5.9057
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.48×1.75=0.84; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "1f47476a4c8e4ce8120952d785ac3de78c24f79b",
+          "title": "Anthropic now the test reached under 10% of personal accounts from Dec. 15 to 27, the data is being deleted, and…",
+          "canonical_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude?_bhlid=757898171638cdfeb182dee9e5c269c54fd88b6c",
+          "score": 5.75,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5925,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.675,
+            "uniqueness": 0.675,
+            "uniqueness_sim_published": 0.1429,
+            "uniqueness_sim_state": 0.325,
+            "topic_match": 0.7,
+            "creator_weight": -0.1,
+            "taste_score": 0.45,
+            "taste_raw": 0.45,
+            "taste_reason": "jev score 0.45",
+            "total": 5.75
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.45×1.75=0.7875; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "f5884fe3f069998612bee0a8155f4bcc58e030c3",
+          "title": "MAGI-2.5",
+          "canonical_url": "https://higgsfield.ai/magi/2-5?_bhlid=259bb0cfdb264f61fd3fe7b4899c355ac54f3ba3",
+          "score": 5.706,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.8966,
+            "uniqueness": 0.8966,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.1034,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.26,
+            "taste_raw": 0.26,
+            "taste_reason": "jev score 0.26",
+            "total": 5.706
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9924×1=0.9924; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "26e06d5a7a83d662b53ab1f61a79cc52ac7766a0",
+          "title": "K3.2 Flash",
+          "canonical_url": "https://kimi.ai/blog/kimi-k3-2-flash?_bhlid=cc1e058d7ae684603b926a65910034261ef375ce",
+          "score": 5.6845,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5925,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.6176,
+            "uniqueness": 0.6176,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.3824,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.54,
+            "taste_raw": 0.54,
+            "taste_reason": "jev score 0.54",
+            "total": 5.6845
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + taste 0.54×1.75=0.945; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "8323e5c264a20529ff2f185524f6d45af177d5f9",
+          "title": "Claude Sonnet 5.6",
+          "canonical_url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6?_bhlid=75022fab8c0100dc874c7fad469e62fc8dd46436",
+          "score": 5.5946,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.5925,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7241,
+            "uniqueness": 0.7241,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.2759,
+            "topic_match": 0.7,
+            "creator_weight": -0.1,
+            "taste_score": 0.35,
+            "taste_raw": 0.35,
+            "taste_reason": "jev score 0.35",
+            "total": 5.5946
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + topic_match 0.7×1=0.7; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "8673006eed0fbc53e1bb7e0ef92b8d44389ca612",
+          "title": "Muse Video 2",
+          "canonical_url": "https://therundown.ai/tools/muse-video-2-and-image-2?_bhlid=e4950650cef7ee16273294cf37263038ea4c2bf2",
+          "score": 5.5806,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.9924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7143,
+            "uniqueness": 0.7143,
+            "uniqueness_sim_published": 0.0,
+            "uniqueness_sim_state": 0.2857,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.23,
+            "taste_raw": 0.23,
+            "taste_reason": "jev score 0.23",
+            "total": 5.5806
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.9924×1=0.9924; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "2254f7100d8d03ad8b1b7840d7448ec4f96e5291",
+          "title": "The University of Warwick’s RAVEN AI 118 planets in NASA telescope data, including 31 that no one had spotted before.",
+          "canonical_url": "https://warwick.ac.uk/news/pressreleases/ai-approach-uncovers-dozens-of-hidden-planets?_bhlid=e8e29275092618abf2acc132c06ca8323020c53e",
+          "score": 5.5207,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.9474,
+            "uniqueness": 0.9333,
+            "uniqueness_sim_published": 0.0667,
+            "uniqueness_sim_state": 0.0526,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.26,
+            "taste_raw": 0.26,
+            "taste_reason": "jev score 0.26",
+            "total": 5.5207
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.7924×1=0.7924; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        },
+        {
+          "id": "d67f5f6b57812bf1ae4c1be193f7c5e78c41e2ad",
+          "title": "An anonymous GitHub user 18M lines of code claiming to prove the grand Riemann hypothesis and a core part of math’s…",
+          "canonical_url": "https://github.com/constantterm/gln?_bhlid=9982bbdab36c3dbd21c311ee86b35a2fdbd16bce",
+          "score": 5.4922,
+          "components": {
+            "cross_source_count": 1,
+            "cross_score": 1,
+            "recency_decay": 0.7924,
+            "origin_weight": 1.5,
+            "has_concrete_fact": 1.0,
+            "novelty_score": 0.7308,
+            "uniqueness": 0.7308,
+            "uniqueness_sim_published": 0.0625,
+            "uniqueness_sim_state": 0.2692,
+            "topic_match": 0.5,
+            "creator_weight": -0.1,
+            "taste_score": 0.29,
+            "taste_raw": 0.29,
+            "taste_reason": "jev score 0.29",
+            "total": 5.4922
+          },
+          "explanation": "cross 1×2=2 + origin_weight 1.5×1=1.5 + recency_decay 0.7924×1=0.7924; penalties: creator_weight -0.1×1=-0.1",
+          "reject_reason": "below_cut"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "b9afa5ee43e89c639faee214836c858b4a6c4a8c",
+          "title": "Mythos saga, April–July: Anthropic Mythos as too dangerous to release, then the safeguarded Fable 5, which a U.S. order…",
+          "reason": "title_dup_published",
+          "matched_title": "Mythos saga, April–July: Anthropic Mythos as too dangerous to release, then the safeguarded Fable 5, which a U.S. order…",
+          "jaccard": 1.0
+        },
+        {
+          "id": "95d5d069be063645f447dcb557220561c319ae3d",
+          "title": "OpenAI’s model an 80-year-old belief tied to Erdős’ unit distance problem, and a day later, Google’s AI system nine…",
+          "reason": "title_dup_published",
+          "matched_title": "OpenAI’s model an 80-year-old belief tied to Erdős’ unit distance problem, and a day later, Google’s AI system nine…",
+          "jaccard": 1.0
+        },
+        {
+          "id": "608971e1431ef1c53dcfa07a65507055fb589c0d",
+          "title": "Zuckerberg-backed Biohub an open protein model it says tops AlphaFold 3, then $1.8B to teach AI to simulate human cells.",
+          "reason": "cross_section_dup",
+          "matched_title": "Zuckerberg-backed Biohub an open protein model it says tops AlphaFold 3, then $1.8B to teach AI to simulate human cells.",
+          "kept_id": "904a694bcc60716edbfda735a6f6d8b7be7946fd",
+          "kept_section": "newsletters",
+          "jaccard": 1.0
+        },
+        {
+          "id": "f9bdf84ac27edc840440dfb2eccab5ae8ea9e2b9",
+          "title": "Birch and Swinnerton-Dyer",
+          "reason": "jev_offtopic",
+          "p": 0.76
+        }
+      ]
+    }
+  }
+}
