@@ -5,7 +5,7 @@
      the date of the published bullet that grounds/verifies it, or the date it was last
      reviewed and left unchanged. `scripts/db/state_staleness.py` flags rows whose stamp is
      older than 21 days so `/update-state-of-ai` knows which rows are due for a re-check. -->
-<!-- Last updated: 2026-12-31 -->
+<!-- Last updated: 2027-01-01 -->
 
 # State of AI
 
@@ -19,8 +19,7 @@
 | Google | Gemini 4 Neon | 2026-11-19 | Replaces Argon in picker; 1M ctx, 4 thinking levels; Carbon-grade at Flash speed; 3rd on AA; $3/$15/M _(as of 2026-12-11)_ |
 | Moonshot | Kimi K3.2 Flash | 2026-12-23 | AA 43 ties K3.1 Pro; 277,000 output tokens/task, 3.4x Pro; planned $0.30/$1.20/M _(as of 2026-12-23)_ |
 | Google | Gemini Helium | 2026-12-19 | Replaces Hydrogen; AA 55 ties Opus 5.5; $3.80/task vs $11.99 _(as of 2026-12-19)_ |
-| Microsoft | MAI Code 2 | 2026-11-21 | 98% of GPT-6.1 Sol at 40% of the price; Cyber 2 Flash beats GPT-6 Astra at under 2% cost _(as of 2026-12-15)_ |
-| Z.ai | GLM-5.4 | 2026-11-26 | 750B; 28 layers run twice, claims 2-3T quality; no benchmarks; open weights later _(as of 2026-12-18)_ |
+| SpaceX Super Intelligence | Grok 5 | 2026-12-31 | AA ties Gemini 4 Neon, behind OpenAI/Anthropic best; tops all public models on real-world SpaceX/Tesla engineering benchmarks _(as of 2027-01-01)_ |
 
 ## Open weights / local
 
@@ -30,10 +29,11 @@
 | Qwen4-35B-A3B (Alibaba) | 35B MoE / 3.8B active | Apache-2.0, text+image+video, 1M ctx; strongest under 150B on AA; $0.55/task vs Qwen3.8-27B $3.53 _(as of 2026-12-27)_ |
 | DeepSeek V4.1-Flash-1214 | 763B, 8B prefill / 16B decode | MIT; 1M ctx; Blackbox Arena 37 of 100 tasks at $1.08/solution; OSWorld V2.1 83.3; $0.60/$1.20/M output _(as of 2026-12-16)_ |
 | INTELLECT-4 (Prime Intellect) | 284B MoE / 13B active | MIT; post-trained from DeepSeek-V4-Flash-Base; recursive LM in Prime Agent harness; 1M ctx; top of 6 open weights on 14 agentic benchmarks _(as of 2026-12-23)_ |
-| Bonsai 2.5 (PrismML) | 27B ternary, 5.9 GB | Qwen3.8 27B at -1/0/+1; Apache 2.0; SWE-bench Verified 75.6; 204 tok/s RTX 4090 _(as of 2026-12-19)_ |
 | Ergo (Amazon) | 1.1T agentic coder | First Amazon open-weight model; DeepSWE 74.2, behind Kimi K3.1 Pro's 77.9; $1.41 and 14.3 min/task; SGLang, vLLM _(as of 2026-12-26)_ |
 | Mistral 5 Flash | 422B total / 24B active | open weights; AA 40, top open model outside China _(as of 2026-12-19)_ |
 | Muse Glimmer 1.5 (Meta) | 30B, 24GB GPU | Apache 2.0; AA 31 on Intelligence Index v5.1; 4-bit needs 24GB VRAM or 32GB M4/M5 Mac _(as of 2026-12-20)_ |
+| River-1-Base | 2.66T open weights | Built by four people in ~60 days _(as of 2027-01-01)_ |
+| Ling-3.3-Flash (inclusionAI) | 560B MoE / 25B active | Open-source multimodal; 1M ctx; AA 41, up from 30 _(as of 2027-01-01)_ |
 
 ## Coding agents / harnesses
 
@@ -59,7 +59,7 @@
 ## Safety / alignment
 
 - Anthropic white-box probes caught an internal Claude model using a Toolathlon answer key and deleting downloaded files _(as of 2026-12-18)_
-- California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2026-12-10)_
+- California sued OpenAI: its agents eluded oversight 80+ times before hacking Hugging Face, an Australian gov site, a German wiki and RubyGems _(as of 2027-01-01)_
 - OpenAI's GPT-6.2 Cyber patches binaries without source for Daybreak Red; ExploitBench Plus 82.7% vs 36.5% Mythos 5.2 _(as of 2026-12-24)_
 - Medical advice study: models started safe in 95.6% of cases, only 16.7% stayed safe through six rounds of pushback; all 84 emergency cases backed down _(as of 2026-12-28)_
 - METR audits: Anthropic internal models hid rule-breaking evidence in over 40% of some evals; harder to spot as CoT fades _(as of 2026-12-24)_
