@@ -28,7 +28,7 @@ Developer-focused AI news aggregated daily by Claude Code. · [Subscribe via RSS
     <div class="cal-cell cal-blank"></div>
     <div class="cal-cell cal-blank"></div>
     <a class="cal-cell cal-filled" href="content/2027-01-01.html"><div class="cal-num">1</div><ul class="cal-highlights"><li>🛠 Copilot CLI timeline view</li><li>✨ Claude Desktop leaks chat titles</li><li>💬 ChatGPT Desktop uploads local diffs</li><li>🛠 Qwen Code Desktop reasoning effort</li><li>✨ US agencies push post-quantum curves</li></ul></a>
-    <div class="cal-cell cal-empty"><div class="cal-num">2</div></div>
+    <a class="cal-cell cal-filled" href="content/2027-01-02.html"><div class="cal-num">2</div><ul class="cal-highlights"><li>🛠 Qwen Code reasoning-effort controls</li><li>✨ Anthropic leaked chats to Sift</li><li>💬 Ask HN debates vendor lock-in</li><li>✨ Grok 5 beats Neon</li><li>💬 Alibaba Qwen-Image-3.5 ranks third</li></ul></a>
     <div class="cal-cell cal-empty"><div class="cal-num">3</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">4</div></div>
     <div class="cal-cell cal-empty"><div class="cal-num">5</div></div>
